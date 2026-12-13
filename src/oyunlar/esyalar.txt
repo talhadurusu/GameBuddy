@@ -1,0 +1,321 @@
+Silah|Tabanca|Biggest Fan
+Silah|Tabanca|Little Roar
+Silah|Tabanca|Rattler
+Silah|Tabanca|Zyraniator
+Silah|Hafif makineli|AutoHacker 5000
+Silah|Taarruz tüfeği|The Bullet Blender
+Silah|Nişancı tüfeği|Death Sentence
+Silah|Nişancı tüfeği|Feedback Cannon
+Silah|Keskin nişancı|Remote Detonator
+Silah|Pompalı|Ice Breaker
+Silah|Pompalı|Last Whisper
+Silah|Pompalı|The Goomerang
+Silah|Ağır makineli|Agatha
+Silah|Ağır makineli|Cover Fire
+Silah|Fırlatıcı|Pitchball Machine
+Silah|Özel|Minigun
+Silah|Bilim silahı|Armageddon
+Silah|Bilim silahı|Big Bang
+Silah|Bilim silahı|Popup Gun
+Silah|Bilim silahı|Shrink Ray
+Silah|Bilim silahı|Spectrum Dance Saber
+Silah|Yakın dövüş|Adrenaline Edge Mk3
+Silah|Yakın dövüş|Bar Brawler's Club
+Silah|Yakın dövüş|Bred Knife
+Silah|Yakın dövüş|Caustic Waste
+Silah|Yakın dövüş|Jackpot
+Silah|Yakın dövüş|Murder's Best Friend
+Silah|Yakın dövüş|Prototype N-Radiated Scythe
+Zırh||Arbiter Vanguard Suit
+Zırh||Boa Skin
+Zırh||Bomb Suit
+Zırh||Calorie Counter
+Zırh||Dead Man's Jacket
+Zırh||Gunner's Mobile Turret Suit
+Zırh||Hugging Vest
+Zırh||Merciless Master
+Zırh||Native Species
+Zırh||Reclamation Raiment
+Zırh||Scoundrel's Aegis
+Zırh||Tossball Uniform
+Kask||Battle Helm of Ptero Bane
+Kask||Berserker's Bucket
+Kask||Bowlzerker
+Kask||Defense Dome
+Kask||Lonesome Ranger
+Kask||Manager's Tasking Hat
+Kask||Menacing Mask
+Kask||Pillferator
+Kask||Sprat Hat
+Kask||A New Point of View Mk 2
+Kask||The Black Hat
+Kask||Tossball Helmet
+Mod|Makineli Light Burst|Accelerated Bursts
+Mod|Nişancı Frontline|Accelerated Bursts
+Mod|Taarruz Mobility|Accelerated Bursts
+Mod|Tabanca Goo|Accelerated Bursts
+Mod|Tabanca Standard|Accelerated Bursts
+Mod|Makineli Light Burst|Advanced Mag
+Mod|Nişancı Frontline|Advanced Mag
+Mod|SMG Heavyburst|Advanced Mag
+Mod|SMG Wildspray|Advanced Mag
+Mod|Taarruz Mobility|Advanced Mag
+Mod|Tabanca Burst|Advanced Mag
+Mod|Tabanca Rocket|Advanced Mag
+Mod|Tabanca Standard|Advanced Mag
+Mod|Keskin n. Damage|Biomass Converter
+Mod|Makineli Slowbeam|Biomass Converter
+Mod|Nişancı Standard|Biomass Converter
+Mod|SMG Tri Bolt|Biomass Converter
+Mod|Tabanca Plasma|Biomass Converter
+Mod|Tek el Impact Hammer|Biomass Head
+Mod|Çift el Tossball Stick|Biomass Head
+Mod|Fırlatıcı Lock On|Burn Barrel
+Mod|Makineli Light Burst|Burn Barrel
+Mod|Nişancı Frontline|Burn Barrel
+Mod|Pompalı Semi Auto|Burn Barrel
+Mod|Taarruz Long Burst|Burn Barrel
+Mod|Tabanca Rocket|Burn Barrel
+Mod|Tabanca Standard|Burn Barrel
+Mod|Tabanca Versatile|Burn Barrel
+Mod|Keskin n. Damage|Charged Burst
+Mod|Makineli Slowbeam|Charged Burst
+Mod|Nişancı Tactical|Charged Burst
+Mod|Pompalı Full Auto|Charged Burst
+Mod|Pompalı Semi Auto|Charged Burst
+Mod|SMG Tri Bolt|Charged Burst
+Mod|Taarruz Standard|Charged Burst
+Mod|Tek el Impact Hammer|Combat Grip
+Mod|Tek el Tossball Blocker|Combat Grip
+Mod|Çift el Pulse Hammer|Combat Grip
+Mod|Çift el Tossball Stick|Combat Grip
+Mod|Tek el Sentry Blade|Covert Grip
+Mod|Tek el Vortex Maul|Covert Grip
+Mod|Çift el Frost Scythe|Covert Grip
+Mod|Çift el Telescoping Staff|Covert Grip
+Mod|Tek el Stun Baton|Defense Grip
+Mod|Tek el Vortex Maul|Defense Grip
+Mod|Çift el Telescoping Staff|Defense Grip
+Mod|Çift el Tripblade|Defense Grip
+Mod|Fırlatıcı Lock On|Double Barrel
+Mod|Fırlatıcı Multi|Double Barrel
+Mod|Makineli Fast Heat|Double Barrel
+Mod|Pompalı Full Auto|Double Barrel
+Mod|SMG Wildspray|Double Barrel
+Mod|Taarruz Mobility|Double Barrel
+Mod|Tabanca Burst|Double Barrel
+Mod|Keskin n. Damage|Energy Module
+Mod|Nişancı Standard|Energy Module
+Mod|Pompalı Full Auto|Energy Module
+Mod|Taarruz Standard|Energy Module
+Mod|Tabanca Goo|Energy Module
+Mod|Tabanca Plasma|Energy Module
+Mod|Özel Spinbeam|Energy Module
+Mod|Tek el Impact Hammer|Expert Grip
+Mod|Tek el Sentry Blade|Expert Grip
+Mod|Çift el Plasma Jack|Expert Grip
+Mod|Çift el Pulse Hammer|Expert Grip
+Mod|Nişancı Tactical|Explosive Rounds
+Mod|SMG Heavyburst|Explosive Rounds
+Mod|SMG Wildspray|Explosive Rounds
+Mod|Taarruz Long Burst|Explosive Rounds
+Mod|Tabanca Burst|Explosive Rounds
+Mod|Tabanca Versatile|Explosive Rounds
+Mod|Tek el Plasma Cutter|Focus Grip
+Mod|Tek el Stun Baton|Focus Grip
+Mod|Çift el Frost Scythe|Focus Grip
+Mod|Çift el Plasma Jack|Focus Grip
+Mod|SMG Heavyburst|Force Charger
+Mod|Tabanca Burst|Force Charger
+Mod|Tek el Sentry Blade|Frost Blade
+Mod|Tek el Stun Baton|Frost Blade
+Mod|Çift el Telescoping Staff|Frost Blade
+Mod|Keskin n. Damage|Frost Converter
+Mod|Makineli Fast Heat|Frost Converter
+Mod|Nişancı Standard|Frost Converter
+Mod|SMG Tri Bolt|Frost Converter
+Mod|Tabanca Goo|Frost Converter
+Mod|Tabanca Plasma|Frost Converter
+Mod|Tek el Impact Hammer|Heavy Head
+Mod|Tek el Vortex Maul|Heavy Head
+Mod|Çift el Pulse Hammer|Heavy Head
+Mod|Keskin n. Accurate|Hologram
+Mod|Nişancı Tactical|Hologram
+Mod|Pompalı Pump|Hologram
+Mod|Taarruz Mobility|Hologram
+Mod|Tabanca Long Shot|Hologram
+Mod|Tabanca Standard|Hologram
+Mod|Keskin n. Accurate|Micro-Reflex
+Mod|Makineli Slowbeam|Micro-Reflex
+Mod|Nişancı Frontline|Micro-Reflex
+Mod|Nişancı Tactical|Micro-Reflex
+Mod|SMG Heavyburst|Micro-Reflex
+Mod|Taarruz Standard|Micro-Reflex
+Mod|Tek el Stun Baton|Plasma Blade
+Mod|Tek el Vortex Maul|Plasma Blade
+Mod|Çift el Pulse Hammer|Plasma Blade
+Mod|Çift el Tripblade|Plasma Blade
+Mod|Tek el Tossball Blocker|Plasma Head
+Mod|Keskin n. Damage|Prism
+Mod|Nişancı Tactical|Prism
+Mod|SMG Heavyburst|Prism
+Mod|Taarruz Long Burst|Prism
+Mod|Taarruz Standard|Prism
+Mod|Tabanca Long Shot|Prism
+Mod|Nişancı Standard|Reflex
+Mod|Pompalı Pump|Reflex
+Mod|Taarruz Mobility|Reflex
+Mod|Tabanca Standard|Reflex
+Mod|Minigun|Reinforced Barrel
+Mod|Nişancı Standard|Reinforced Barrel
+Mod|Pompalı Full Auto|Reinforced Barrel
+Mod|SMG Tri Bolt|Reinforced Barrel
+Mod|SMG Wildspray|Reinforced Barrel
+Mod|Taarruz Standard|Reinforced Barrel
+Mod|Tabanca Goo|Reinforced Barrel
+Mod|Tabanca Long Shot|Reinforced Barrel
+Mod|Keskin n. Accurate|Sawed Off Barrel
+Mod|Makineli Fast Heat|Sawed Off Barrel
+Mod|Makineli Light Burst|Sawed Off Barrel
+Mod|Minigun|Sawed Off Barrel
+Mod|Nişancı Standard|Sawed Off Barrel
+Mod|Pompalı Semi Auto|Sawed Off Barrel
+Mod|Taarruz Standard|Sawed Off Barrel
+Mod|Tek el Plasma Cutter|Serrated Blade
+Mod|Tek el Sentry Blade|Serrated Blade
+Mod|Çift el Frost Scythe|Serrated Blade
+Mod|Çift el Tripblade|Serrated Blade
+Mod|Tek el Plasma Cutter|Shock Head
+Mod|Tek el Tossball Blocker|Shock Head
+Mod|Çift el Telescoping Staff|Shock Head
+Mod|Çift el Tossball Stick|Shock Head
+Mod|Keskin n. Accurate|Silencer
+Mod|Nişancı Tactical|Silencer
+Mod|Tabanca Burst|Silencer
+Mod|Tabanca Goo|Silencer
+Mod|Tabanca Long Shot|Silencer
+Mod|Tabanca Plasma|Silencer
+Mod|Tabanca Standard|Silencer
+Mod|Tabanca Versatile|Silencer
+Mod|Keskin n. Accurate|Telescopic
+Mod|Keskin n. Damage|Telescopic
+Mod|Makineli Slowbeam|Telescopic
+Mod|Nişancı Frontline|Telescopic
+Mod|Nişancı Standard|Telescopic
+Mod|Taarruz Long Burst|Telescopic
+Mod|Makineli Fast Heat|Tracing Unit
+Mod|Nişancı Frontline|Tracing Unit
+Mod|Pompalı Semi Auto|Tracing Unit
+Mod|Taarruz Long Burst|Tracing Unit
+Mod|Tabanca Versatile|Tracing Unit
+Mod|Özel Spinbeam|Tracing Unit
+Mod|Tek el Plasma Cutter|Utility Grip
+Mod|Tek el Tossball Blocker|Utility Grip
+Mod|Çift el Tossball Stick|Utility Grip
+Mod|Çift el Trip Blade|Utility Grip
+Mod|Fırlatıcı Multi|Zap Barrel
+Mod|Keskin n. Accurate|Zap Barrel
+Mod|Nişancı Tactical|Zap Barrel
+Mod|Pompalı Pump|Zap Barrel
+Mod|Taarruz Mobility|Zap Barrel
+Mod|Tabanca Long Shot|Zap Barrel
+Mod|Tabanca Rocket|Zap Barrel
+Mod|Tabanca Versatile|Zap Barrel
+Mod|Özel Spinbeam|Zap Barrel
+Sarf|Mermi|Bullets, Compact
+Sarf|Mermi|Bullets, Short
+Sarf|Mermi|Bullets, Long
+Sarf|Mermi|Bullets, Heavy
+Sarf|Mermi|Shotgun
+Sarf|Mermi|Plasma, Small
+Sarf|Mermi|Plasma, Large
+Sarf|Mermi|Shock
+Sarf|Mermi|Biomass
+Sarf|Mermi|Rocket
+Sarf|Bomba|Explosive Grenade
+Sarf|Bomba|Plasma Grenade
+Sarf|Bomba|Frost Grenade
+Sarf|Bomba|Shock Grenade
+Sarf|Bomba|Gas Grenade
+Sarf|Bomba|Corrosive Grenade
+Sarf|Bomba|Gloop Grenade
+Sarf|Bomba|Zyranium Grenade
+Sarf|Bomba|Storm Grenade
+Sarf|Bomba|Concussive Mine
+Sarf|Bomba|Distraction Device
+Sarf|İlaç|Adrena Time
+Sarf|İlaç|All Purpose Spray
+Sarf|İlaç|Auntie Biotics Inhalant
+Sarf|İlaç|BASIC
+Sarf|İlaç|Disinfecting Spray
+Sarf|İlaç|Immunosol
+Sarf|İlaç|Liftoff
+Sarf|İlaç|Sweet Dreams
+Sarf|İlaç|Numbing Agent7
+Sarf|İlaç|Pinnacle Pills
+Sarf|İlaç|Zenith Biotics
+Sarf|İlaç|Embiggen Antiseptic
+Sarf|İlaç|Exultation Lung Sanitizer
+Sarf|İlaç|Mercy Oxymorphone
+Sarf|Yiyecek|Boarst Rockets
+Sarf|Yiyecek|Boarst Wurst
+Sarf|Yiyecek|Crabwich
+Sarf|Yiyecek|Deep Fried Cysty Bits
+Sarf|Yiyecek|Purpleberry Bunch
+Sarf|Yiyecek|Purpleberry Krunch
+Sarf|Yiyecek|Purpleberry Lunch
+Sarf|Yiyecek|Purpleberry Munch
+Sarf|Yiyecek|Meaty Rollups
+Sarf|Yiyecek|Snack Cakes
+Sarf|Yiyecek|Sprat Crisps
+Sarf|Yiyecek|Boneless Skinless Sprat
+Sarf|Yiyecek|Cysty Tumors
+Sarf|Yiyecek|Dried Nanner Chips
+Sarf|Yiyecek|Fried Crabble Patties
+Sarf|Yiyecek|Mixed Cracker Assortment
+Sarf|Yiyecek|Mock Apple
+Sarf|Yiyecek|Pre Sliced Bred
+Sarf|Yiyecek|Pre Sliced Bred Toasted
+Sarf|Yiyecek|Salted P Free Nuts
+Sarf|Yiyecek|Fabwich
+Sarf|Yiyecek|Nutrient Bar
+Sarf|Yiyecek|Salted Chips
+Sarf|Yiyecek|Fruit Casts
+Sarf|Yiyecek|Vitamints
+Sarf|Yiyecek|Mini Rolls
+Sarf|Yiyecek|Prestige Boarstloaf
+Sarf|Yiyecek|Regal Tarts
+Sarf|Yiyecek|Frozen Dinner
+Sarf|Yiyecek|Pancakes
+Sarf|Yiyecek|Rizzos Purpleberry Crunch
+Sarf|İçecek|Dehydrated Water
+Sarf|İçecek|Rehydrated Water
+Sarf|İçecek|Citrus Related Beverage
+Sarf|İçecek|Crabble Juice
+Sarf|İçecek|Purpleberry Punch
+Sarf|İçecek|Spectrum Leavings
+Sarf|İçecek|Earls Grey Tea
+Sarf|İçecek|Sparkling Water
+Sarf|İçecek|100 Percent Crabble
+Sarf|İçecek|Ascendant Soda
+Sarf|İçecek|Pure Electrolytes
+Sarf|İçecek|Pure Sprat
+Sarf|İçecek|Pinnacle Tea
+Sarf|İçecek|Antimorbidic Soda
+Sarf|İçecek|Prestige Soda
+Sarf|İçecek|Digna Tea
+Sarf|Alkol|Brandy
+Sarf|Alkol|Numb Rum
+Sarf|Alkol|Purpleberry Liqueur
+Sarf|Alkol|Purpleberry Tequila
+Sarf|Alkol|Spectrum Vodka
+Sarf|Alkol|Raptidon Bite Cocktail
+Sarf|Alkol|Zero Gee Brew
+Sarf|Alkol|Zero Gee Whiskey
+Sarf|Alkol|Fortified Wine
+Sarf|Alkol|Bourbon
+Sarf|Alkol|Grand Plan Grain Alcohol
+Sarf|Alkol|Ethanol
+Sarf|Alkol|Vodka
+Sarf|Alkol|Gin
+Sarf|Alkol|Tribute Liqueur

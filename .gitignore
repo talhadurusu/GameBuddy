@@ -1,0 +1,18 @@
+# derleme ciktilari
+bin/
+obj/
+cikti/
+*.exe
+*.dll
+*.eski
+/Tekil/
+
+# gunlukler
+*.log
+
+# oyundan uretilen dokum
+araclar/niv/dump.cs
+
+__pycache__/
+.vs/
+.vscode/
