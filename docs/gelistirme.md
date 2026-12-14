@@ -55,7 +55,7 @@ powershell -ExecutionPolicy Bypass -File araclar/teslim.ps1  # tara, kopyala, ye
 bash test/calistir.sh                # bellek ve DLL kodu, sahte süreçlere karşı
 python test/sayfa/denet.py hepsi     # bütün sayfalar; PC ve telefon, üç dil
 python test/sayfa/kare.py mil 1,2,3  # bir sahnenin kareleri
-python test/sayfa/tanitim.py         # README görsellerini yeniden çeker (docs/gorsel)
+python test/sayfa/tanitim.py         # README görsellerini üç dilde yeniden çeker (docs/gorsel)
 ```
 
 ## Yeni oyun eklemek

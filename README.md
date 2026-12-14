@@ -1,12 +1,14 @@
-![GameBuddy: 17 oyun için hepsi bir arada trainer](docs/gorsel/afis.webp)
+![GameBuddy: 17 oyun için hepsi bir arada trainer](docs/gorsel/tr/afis.webp)
 
 # GameBuddy
+
+**Türkçe** · [English](README.en.md) · [Nederlands](README.nl.md)
 
 GameBuddy, tek kişilik oyunlarda hile açmanı sağlayan bir Windows programı. Sınırsız can, sınırsız mermi, para, eşya ve daha fazlası tek pencerede. Kod bilmen gerekmez: oyunu seç, düğmeye bas.
 
 **[⬇️ GameBuddy'yi indir](https://github.com/talhadurusu/GameBuddy/releases/latest)** · [Kurulum](#kurulum) · [Kullanım](#kullanım) · [Telefondan kontrol](#telefondan-kontrol) · [Sorun mu var?](#sorun-mu-var)
 
-![Oyunun kartuşu konsola takılıyor, hileler açılıyor](docs/gorsel/tanitim.webp)
+![Oyunun kartuşu konsola takılıyor, hileler açılıyor](docs/gorsel/tr/tanitim.webp)
 
 ## Oyunlar
 
@@ -71,7 +73,7 @@ Windows 10 ya da 11 (64 bit) gerekir.
 
 ### 1. Oyununu seç
 
-![Numaralı kütüphane ekranı](docs/gorsel/kutuphane.webp)
+![Numaralı kütüphane ekranı](docs/gorsel/tr/kutuphane.webp)
 
 | No | Ne işe yarar? |
 |---|---|
@@ -89,7 +91,7 @@ Oyun açılınca ana menüde bekleme, kaydını yükle. Programın üstünde ye�
 
 ### 3. Hileyi aç
 
-![Numaralı hile ekranı](docs/gorsel/oyun.webp)
+![Numaralı hile ekranı](docs/gorsel/tr/oyun.webp)
 
 | No | Ne işe yarar? |
 |---|---|
@@ -103,7 +105,7 @@ Oyun açılınca ana menüde bekleme, kaydını yükle. Programın üstünde ye�
 
 ## Telefondan kontrol
 
-<img align="right" src="docs/gorsel/telefon.webp" width="250" alt="Telefonda hile düğmeleri">
+<img align="right" src="docs/gorsel/tr/telefon.webp" width="250" alt="Telefonda hile düğmeleri">
 
 Telefonuna bir şey kurman gerekmez.
 
@@ -141,5 +143,7 @@ Her sürüm yayımlanmadan önce Windows Defender ile taranır. Programın büt�
 GameBuddy klasörünü sil. Ayarlarını da silmek istersen Windows tuşu + R'ye bas, `%LOCALAPPDATA%` yaz ve oradaki **GameBuddy** klasörünü sil. The Witcher 3 için oyun klasörüne dosya eklediysen önce programdaki düğmeyle kaldır.
 
 ---
+
+GameBuddy bağımsız bir hayran projesidir; oyunların yapımcılarıyla bir bağı yoktur. Oyun adları sahiplerine aittir.
 
 Kodla ilgileniyorsan: [geliştirme notları](docs/gelistirme.md) · *by Kazumayus*
