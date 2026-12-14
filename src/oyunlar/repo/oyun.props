@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>R.E.P.O. Trainer</Ad>
+    <Dosya>RepoTrainer</Dosya>
+    <Klasor>R.E.P.O.</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Silent Hill 2 Trainer</Ad>
+    <Dosya>SilentHill2Trainer</Dosya>
+    <Klasor>Silent Hill 2</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Schedule I Trainer</Ad>
+    <Dosya>ScheduleITrainer</Dosya>
+    <Klasor>Schedule I</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

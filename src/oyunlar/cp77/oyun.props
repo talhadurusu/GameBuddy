@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Cyberpunk 2077 Trainer</Ad>
+    <Dosya>CyberpunkTrainer</Dosya>
+    <Klasor>Cyberpunk 2077</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

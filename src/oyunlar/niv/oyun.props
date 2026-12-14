@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Nivalis Nights Trainer</Ad>
+    <Dosya>NivalisTrainer</Dosya>
+    <Klasor>Nivalis Nights</Klasor>
+    <Dll>niv.dll</Dll>
+  </PropertyGroup>
+</Project>

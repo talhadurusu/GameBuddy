@@ -1,12 +1,44 @@
-﻿$d=Split-Path $PSScriptRoot; $S="$d\cikti\gb_out"
-$mp=Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe" | Sort-Object FullName | Select-Object -Last 1 -ExpandProperty FullName
-& $mp -Scan -ScanType 3 -File $S -DisableRemediation | Select-Object -Last 1 | % { $_ -replace '.*\\','' }; $c=$LASTEXITCODE; "cikis=$c"; if($c -ne 0){return}
-$m0=@(@("$S\hub\GameBuddy.exe",$d),@("$S\hub\WebView2Loader.dll",$d))
-foreach($l in Get-Content "$PSScriptRoot\paketler.txt"){ if(!$l){continue}; $id,$exe,$yer,$dll=$l.Split('|'); $t="$d\Tekil\$yer"; New-Item -ItemType Directory -Force $t | Out-Null
- $m0+=,@("$S\$id\$exe.exe",$t); $m0+=,@("$S\$id\WebView2Loader.dll",$t); if($dll){ $m0+=,@("$S\$dll",$d); $m0+=,@("$S\$dll",$t) } }
-foreach($m in $m0){
- $to=Join-Path $m[1] (Split-Path $m[0] -Leaf); if((Test-Path $to) -and (Get-FileHash $m[0]).Hash -eq (Get-FileHash $to).Hash){continue}
- Remove-Item "$to.eski" -ErrorAction SilentlyContinue; try{ Copy-Item $m[0] $to -Force -ErrorAction Stop }catch{ Rename-Item -LiteralPath $to "$(Split-Path $to -Leaf).eski"; Copy-Item $m[0] $to }
- "$($to.Substring($d.Length+1)) ayni: " + ((Get-FileHash $m[0]).Hash -eq (Get-FileHash $to).Hash) }
-& $mp -Scan -ScanType 3 -File $d -DisableRemediation | Select-Object -Last 1; "D cikis=$LASTEXITCODE"
-Get-ChildItem $d -Recurse -Filter *.eski | % FullName; Get-Process GameBuddy -ErrorAction SilentlyContinue | % { "acik GameBuddy $($_.Id)" }
+﻿# cikti/ klasörünü Defender ile tarar, temizse exe ve DLL'leri yerlerine kopyalar, sonra yeniden tarar.
+# Açık bir program varsa eskisi .eski adıyla kenara alınır.
+$kok = Split-Path $PSScriptRoot
+$cikti = "$kok\cikti"
+$tarayici = Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe" |
+    Sort-Object FullName | Select-Object -Last 1 -ExpandProperty FullName
+
+function Test-Temiz($klasor) {
+    & $tarayici -Scan -ScanType 3 -File $klasor -DisableRemediation | Select-Object -Last 1 | Out-Host
+    return $LASTEXITCODE -eq 0
+}
+
+function Copy-Dosya($kaynak, $klasor) {
+    $hedef = Join-Path $klasor (Split-Path $kaynak -Leaf)
+    $ozet = (Get-FileHash -LiteralPath $kaynak).Hash
+    if ((Test-Path -LiteralPath $hedef) -and $ozet -eq (Get-FileHash -LiteralPath $hedef).Hash) { return }
+    Remove-Item -LiteralPath "$hedef.eski" -ErrorAction SilentlyContinue
+    try { Copy-Item -LiteralPath $kaynak $hedef -Force -ErrorAction Stop }
+    catch {
+        Rename-Item -LiteralPath $hedef "$(Split-Path $hedef -Leaf).eski"
+        Copy-Item -LiteralPath $kaynak $hedef -ErrorAction Stop
+    }
+    if ($ozet -ne (Get-FileHash -LiteralPath $hedef).Hash) { throw "Kopya farklı: $hedef" }
+    "Yenilendi: $($hedef.Substring($kok.Length + 1))"
+}
+
+$ErrorActionPreference = 'Stop'
+if (-not (Test-Temiz $cikti)) { Write-Output 'Tarama temiz değil, kopyalanmadı.'; exit 1 }
+
+Get-ChildItem "$cikti\hub\*" -Include *.exe, *.dll | ForEach-Object { Copy-Dosya $_.FullName $kok }
+foreach ($oyun in Get-ChildItem "$kok\src\oyunlar" -Directory) {
+    $bilgi = ([xml](Get-Content "$($oyun.FullName)\oyun.props" -Raw -Encoding UTF8)).Project.PropertyGroup
+    $hedef = "$kok\Tekil\$($bilgi.Klasor)"
+    New-Item -ItemType Directory -Force $hedef | Out-Null
+    Get-ChildItem "$cikti\tek\$($oyun.Name)\*" -Include *.exe, *.dll | ForEach-Object { Copy-Dosya $_.FullName $hedef }
+    if ($bilgi.Dll) {
+        Copy-Dosya "$cikti\dll\$($bilgi.Dll)" $kok
+        Copy-Dosya "$cikti\dll\$($bilgi.Dll)" $hedef
+    }
+}
+
+if (-not (Test-Temiz $kok)) { exit 1 }
+Get-ChildItem $kok -Recurse -Filter *.eski | ForEach-Object { "Eski dosya duruyor: $($_.FullName)" }
+Get-Process GameBuddy -ErrorAction SilentlyContinue | ForEach-Object { "Açık GameBuddy: $($_.Id)" }

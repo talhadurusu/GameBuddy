@@ -1,0 +1,17 @@
+<Project>
+  <!-- Testler uygulamanın gerçek kodunu penceresiz derler. -->
+  <PropertyGroup>
+    <Kaynak>$(MSBuildThisFileDirectory)..\src\</Kaynak>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefineConstants>ONIZLEME</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Kaynak)Pack.cs;$(Kaynak)Store.cs;$(Kaynak)Hub.cs;$(Kaynak)Native.cs;$(Kaynak)ortak\*.cs;$(Kaynak)oyunlar\**\*.cs" LinkBase="src" />
+    <EmbeddedResource Include="$(Kaynak)oyunlar\**\*.txt;$(Kaynak)oyunlar\**\*.json;$(Kaynak)oyunlar\**\*.ws" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

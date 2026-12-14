@@ -1,0 +1,278 @@
+{
+  "tow2": {
+    "ad": "The Outer Worlds 2",
+    "op": "money skill perk xp companion respec maxskills heal speed mats recipes item key",
+    "durum": {
+      "old": false,
+      "risky": false,
+      "sane": true,
+      "level": 12,
+      "skill": 10,
+      "perk": 5,
+      "xp": 3,
+      "money": 48250,
+      "hp": 182,
+      "max": 240,
+      "speed": 100,
+      "mat": 1,
+      "tog": {"god": false, "minhp": true, "ammo": false, "enc": false, "dj": true, "ttd": false, "stam": false, "inv": false}
+    }
+  },
+  "mec": {
+    "ad": "Mirror's Edge Catalyst",
+    "op": "mxp msave mup mgoto mundo",
+    "durum": {
+      "hp": 72,
+      "max": 100,
+      "focus": 64,
+      "xp": 3400,
+      "used": 2100,
+      "pos": [412.6,86.2,-1290.4],
+      "saved": [398.1,74,-1266.9],
+      "tog": {"mhp": false, "mfocus": false}
+    }
+  },
+  "wit3": {
+    "ad": "The Witcher 3",
+    "op": "wmoney wskill wxp wlvl",
+    "durum": {
+      "hp": 3150,
+      "max": 4200,
+      "st": 78,
+      "stmax": 100,
+      "tox": 22,
+      "toxmax": 100,
+      "money": 12480,
+      "level": 24,
+      "sp": 3,
+      "xp": 21600,
+      "ach": 1,
+      "tog": {"whp": true, "wst": false, "wtx": false, "wmg": true, "wad": false}
+    }
+  },
+  "niv": {
+    "ad": "Nivalis Nights",
+    "op": "nmoney ninsp nff nspeed nrec nfish nfurn nx0 nx1 nx2 nx3 nx4 nx5",
+    "durum": {
+      "money": 18450,
+      "en": 82,
+      "day": 34,
+      "hour": 21,
+      "min": 40,
+      "insp": 12,
+      "rank": 3,
+      "speed": 100,
+      "xp": [240,90,410,780,150,320],
+      "lv": [3,1,4,6,2,4],
+      "tog": {"nen": true, "nmon": false, "ntime": false, "ncurf": true, "nfuel": false, "ngrow": false}
+    }
+  },
+  "st2": {
+    "ad": "S.T.A.L.K.E.R. 2",
+    "op": "smoney sitem sskip swea sstop sheal ssave sspeed",
+    "esya": "st2_esya.txt",
+    "adet": {
+      "mermi": 999,
+      "sarf": 50,
+      "artefakt": 10,
+      "": 5
+    },
+    "durum": {
+      "money": 24650,
+      "hp": 86,
+      "max": 100,
+      "kg": 47.3,
+      "rad": 12,
+      "hun": 20,
+      "bleed": 0,
+      "speed": 100,
+      "pos": false,
+      "tog": {"sgod": true, "sstam": false, "sammo": true, "smag": false, "sgun": false, "skg": true, "sneed": false, "srad": false}
+    }
+  },
+  "dxmd": {
+    "ad": "Deus Ex: Mankind Divided",
+    "op": "dmoney dpraxis dxp dheal",
+    "durum": {
+      "money": 12840,
+      "hp": 78,
+      "max": 100,
+      "en": 64,
+      "px": 3,
+      "xp": 18400,
+      "tog": {"dgod": true, "den": false, "dbul": true, "dghost": false, "dsta": false, "dgren": false, "dcred": false, "dpart": false}
+    }
+  },
+  "sh2": {
+    "ad": "Silent Hill 2",
+    "op": "hbul hdrink hsyr hitem hheal hsave hgo hspeed hgame",
+    "esya": "sh2_esya.txt",
+    "durum": {
+      "hp": 62,
+      "max": 100,
+      "n0": 34,
+      "n1": 11,
+      "n2": 6,
+      "n3": 4,
+      "n4": 2,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"hgod": true, "hammo": true, "hone": false, "hfrz": false, "hmed": false}
+    }
+  },
+  "echo": {
+    "ad": "Echoes of the End",
+    "op": "eskill eheal esave ego espeed egame",
+    "durum": {
+      "hp": 84,
+      "max": 120,
+      "en": 70,
+      "dr": 45,
+      "sp": 4,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": false,
+      "tog": {"egod": true, "eent": true, "edrn": false, "eone": false, "efrz": false}
+    }
+  },
+  "sky": {
+    "ad": "Skyrim Special Edition",
+    "op": "kgold kperk ksoul kcarry kitem kheal kfine kmap ktime ksave kgo kspeed kgame",
+    "esya": "sky_esya.txt",
+    "durum": {
+      "hp": 180,
+      "max": 240,
+      "mag": 150,
+      "sta": 120,
+      "car": 300,
+      "soul": 4,
+      "px": 2,
+      "gold": 18600,
+      "lv": 17,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"kgod": true, "kmag": false, "ksta": true, "kone": false, "kshout": false, "kghost": false, "kcai": false, "kclip": false}
+    }
+  },
+  "sotr": {
+    "ad": "Shadow of the Tomb Raider",
+    "op": "lskill lxp lres litem lheal",
+    "esya": "sotr_esya.txt",
+    "durum": {
+      "hp": 74,
+      "max": 100,
+      "sp": 3,
+      "xp": 2140,
+      "ok": 18,
+      "gold": 420,
+      "tog": {"lgod": true, "lammo": true, "lmat": false, "lone": false}
+    }
+  },
+  "cp77": {
+    "ad": "Cyberpunk 2077",
+    "op": "vcash vperk vattr vrel vxp vcred vitem vheal vspeed vgame vtime",
+    "esya": "cp77_esya.txt",
+    "durum": {
+      "hp": 82,
+      "max": 100,
+      "cash": 48250,
+      "lv": 27,
+      "cred": 34,
+      "px": 4,
+      "attr": 2,
+      "speed": 100,
+      "gspeed": 100,
+      "tog": {"vgod": true, "vammo": true, "vsta": false, "vram": false, "vinv": false, "vcop": false, "vone": false, "vcarry": false}
+    }
+  },
+  "repo": {
+    "ad": "R.E.P.O.",
+    "op": "qcash qup qall qheal qrev qkill qspeed",
+    "durum": {
+      "hp": 72,
+      "max": 100,
+      "cash": 48,
+      "en": 35,
+      "level": 4,
+      "speed": 100,
+      "tog": {"qgod": true, "qrun": false, "qsee": false, "qval": true, "qone": false, "qbat": false, "qgrab": false}
+    }
+  },
+  "sch1": {
+    "ad": "Schedule I",
+    "op": "ucash ubank uxp uheal uwant uplant utrash uqual uqty uregion utime uspeed ujump uitem",
+    "esya": "sch1_esya.txt",
+    "durum": {
+      "hp": 84,
+      "max": 100,
+      "cash": 1860,
+      "bank": 12400,
+      "rank": 3,
+      "tier": 3,
+      "speed": 100,
+      "jump": 100,
+      "tog": {"ugod": true, "usta": false, "upol": true, "ugrow": false}
+    }
+  },
+  "ctrl": {
+    "ad": "CONTROL Resonant",
+    "op": "ycur yheal",
+    "durum": {
+      "hp": 310,
+      "max": 420,
+      "lv": 14,
+      "en": 62,
+      "ul": 45,
+      "cur": 7,
+      "tog": {"ygod": true, "yene": true, "yult": false, "yone": false}
+    }
+  },
+  "mil": {
+    "ad": "Militsioner",
+    "op": "zmon zfre zhou zsave zgo zspeed zgame",
+    "durum": {
+      "hp": 82,
+      "max": 100,
+      "air": 100,
+      "time": "21:40",
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"zgod": true, "zair": false, "zinv": true, "ztim": false}
+    }
+  },
+  "ind": {
+    "ad": "INDUSTRIA 2",
+    "op": "jammo jpet jbat jvia jmat jheal jsave jgo jspeed jgame",
+    "durum": {
+      "hp": 72,
+      "max": 100,
+      "en": 90,
+      "pet": 750,
+      "bat": 5,
+      "via": 2,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"jgod": true, "jene": true, "jfue": false, "jmag": false, "jinv": false, "jone": false}
+    }
+  },
+  "sin": {
+    "ad": "Sin Spire",
+    "op": "fmon fskl fkey fammo fheal fsave fgo fspeed fgame",
+    "durum": {
+      "hp": 76,
+      "max": 100,
+      "sta": 80,
+      "san": 64,
+      "mon": 1240,
+      "skl": 3,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"fgod": true, "fsta": true, "fsan": false, "fmag": false, "fdur": false, "fone": false}
+    }
+  }
+}

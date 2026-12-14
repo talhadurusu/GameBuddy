@@ -11,7 +11,7 @@ cikti/
 *.log
 
 # oyundan uretilen dokum
-araclar/niv/dump.cs
+araclar/cozumleme/niv/dump.cs
 
 __pycache__/
 .vs/

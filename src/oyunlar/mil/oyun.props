@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Militsioner Trainer</Ad>
+    <Dosya>MilitsionerTrainer</Dosya>
+    <Klasor>Militsioner</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

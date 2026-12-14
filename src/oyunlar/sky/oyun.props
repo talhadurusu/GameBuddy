@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Skyrim Special Edition Trainer</Ad>
+    <Dosya>SkyrimTrainer</Dosya>
+    <Klasor>Skyrim Special Edition</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

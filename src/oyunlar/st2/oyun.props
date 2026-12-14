@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>S.T.A.L.K.E.R. 2 Trainer</Ad>
+    <Dosya>Stalker2Trainer</Dosya>
+    <Klasor>STALKER 2</Klasor>
+    <Dll>st2.dll</Dll>
+  </PropertyGroup>
+</Project>

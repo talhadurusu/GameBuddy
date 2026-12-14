@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>INDUSTRIA 2 Trainer</Ad>
+    <Dosya>Industria2Trainer</Dosya>
+    <Klasor>INDUSTRIA 2</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

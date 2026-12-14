@@ -1,0 +1,121 @@
+:root[data-g='wit3'] {
+  --bg: #101214;
+  --card: #1a1d20;
+  --card2: #24282c;
+  --hover: #31363b;
+  --line: #33383d;
+  --ink: #ede7da;
+  --mute: #9da3a6;
+  --hot: #c9302c;
+  --hot2: #de4a40;
+  --onhot: #ffffff;
+  --rust: #a3271f;
+  --field: #0d0f11;
+  --track: #373d42;
+  --knob: #d5d8d8;
+  --tile: linear-gradient(100deg, #571713, #2e1816);
+  --tilemute: #ddbdb4;
+  --hero: #1a2430;
+  --herocap: #c3ccd3;
+  --navbg: #14171a;
+  --disp: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --st: normal;
+}
+:root[data-g='wit3'] .g-wit3 {
+  display: block;
+}
+.c-wit3 {
+  --cf: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --cs: normal;
+  --ci: #f3ecdc;
+  --cl: 2px;
+  --csh: 0 2px 3px #000, 0 0 44px #000;
+}
+.wh {
+  position: absolute;
+  inset: 0;
+  padding: 14px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-shadow: 0 1px 5px #000a;
+}
+.wh .v {
+  font: 600 36px/1 var(--disp);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+}
+.wh .v small {
+  font-size: 0.5em;
+  color: var(--herocap);
+}
+.wb {
+  width: 250px;
+  height: 6px;
+  margin-top: 6px;
+  background: #0009;
+  box-shadow: 0 0 0 1px #ffffff24;
+  overflow: hidden;
+}
+.wb i {
+  display: block;
+  height: 100%;
+  background: var(--wc);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+.wl {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+}
+.wl b {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.wst {
+  display: flex;
+  gap: 28px;
+}
+.wst b {
+  display: block;
+  font: 600 23px/1.1 var(--disp);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.wst .cap {
+  white-space: nowrap;
+}
+.wgr {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.wgr h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+@media (max-width: 759px) {
+  .wh {
+    padding: 13px 18px;
+  }
+  .wh .v {
+    font-size: 26px;
+  }
+  .wb,
+  .wl {
+    width: 170px;
+  }
+  .wst {
+    gap: 18px;
+  }
+  .wst b {
+    font-size: 19px;
+  }
+  .wst .cap {
+    font-size: 11.5px;
+  }
+  .wgr {
+    grid-template-columns: 1fr;
+  }
+}

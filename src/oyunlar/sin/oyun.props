@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Sin Spire Trainer</Ad>
+    <Dosya>SinSpireTrainer</Dosya>
+    <Klasor>Sin Spire</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

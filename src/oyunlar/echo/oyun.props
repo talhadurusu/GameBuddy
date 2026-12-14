@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Echoes of the End Trainer</Ad>
+    <Dosya>EchoesTrainer</Dosya>
+    <Klasor>Echoes of the End</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

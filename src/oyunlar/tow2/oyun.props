@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>The Outer Worlds 2 Trainer</Ad>
+    <Dosya>TOW2Trainer</Dosya>
+    <Klasor>The Outer Worlds 2</Klasor>
+    <Dll>tow2.dll</Dll>
+  </PropertyGroup>
+</Project>

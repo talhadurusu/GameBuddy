@@ -1,0 +1,105 @@
+.mh {
+  position: absolute;
+  inset: 0;
+  padding: 18px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.mh .v {
+  font: 600 42px/1 var(--disp);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.mh .v small {
+  font-size: 0.5em;
+  font-weight: 500;
+  color: var(--herocap);
+}
+.mbar {
+  width: 250px;
+  height: 6px;
+  margin-top: 6px;
+  background: #16181b1f;
+  overflow: hidden;
+}
+.mbar i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease);
+}
+.mbar.r i {
+  background: var(--hot);
+}
+.mfl {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+}
+.mfl b {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.mst {
+  display: flex;
+  gap: 28px;
+}
+.mst b {
+  display: block;
+  font: 600 23px/1.1 var(--disp);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.mst .cap {
+  white-space: nowrap;
+}
+.mtp {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.mtp .btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 12px;
+  min-width: 0;
+}
+.mtp .btn span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#s-mrun .grid {
+  margin-bottom: 12px;
+}
+@media (max-width: 759px) {
+  .mh {
+    padding: 13px 18px;
+  }
+  .mh .v {
+    font-size: 32px;
+  }
+  .mbar,
+  .mfl {
+    width: 170px;
+  }
+  .mst {
+    gap: 18px;
+  }
+  .mst b {
+    font-size: 19px;
+  }
+  .mst .cap {
+    font-size: 11.5px;
+  }
+  .mtp .btn {
+    justify-content: center;
+    white-space: normal;
+    line-height: 1.15;
+  }
+}
