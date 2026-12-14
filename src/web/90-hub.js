@@ -136,6 +136,7 @@ function cards() {
 }
 function libRender() {
   dockText();
+  katCiz();
   CARDS.forEach(c => {
     const x = M.lib[c.i];
     c.el.classList.toggle('run', x.run);

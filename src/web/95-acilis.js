@@ -91,7 +91,7 @@ async function bootGo(want) {
     ],
     { delay: 560, duration: 560 },
   );
-  an($('#s-lib h1'), [{ opacity: 0.002 }, { opacity: 1 }], { delay: 500, duration: 450 });
+  for (const e of ['#s-lib h1', '#kat']) an($(e), [{ opacity: 0.002 }, { opacity: 1 }], { delay: 500, duration: 450 });
   D.querySelector('.ds span').textContent = '';
   an(D, [{ transform: 'translateY(180px)' }, { transform: 'none' }], { duration: 640 });
   CARDS.forEach((c, i) => {

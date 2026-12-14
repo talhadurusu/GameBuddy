@@ -245,6 +245,7 @@ function paket(d) {
   GAMES[d.id] = {
     pal: d.pal,
     cart: d.cart,
+    tur: d.tur,
     introMs: d.introMs,
     titleMs: d.titleMs,
     nav: d.nav.map(x => x[0]),

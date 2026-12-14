@@ -10,6 +10,7 @@ paket({
     '100%',
   ],
   cart: ['#4B5560', '#E9E6DA'],
+  tur: ['rpg'],
   introMs: 7000,
   titleMs: 5000,
   scene: skyScene,

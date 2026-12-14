@@ -68,6 +68,7 @@
     }
   },
   "st2": {
+    "yok": true,
     "ad": "S.T.A.L.K.E.R. 2",
     "op": "smoney sitem sskip swea sstop sheal ssave sspeed",
     "esya": "st2_esya.txt",
@@ -201,6 +202,7 @@
     }
   },
   "sch1": {
+    "yok": true,
     "ad": "Schedule I",
     "op": "ucash ubank uxp uheal uwant uplant utrash uqual uqty uregion utime uspeed ujump uitem",
     "esya": "sch1_esya.txt",

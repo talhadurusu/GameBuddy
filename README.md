@@ -1,70 +1,145 @@
+![GameBuddy: 17 oyun için hepsi bir arada trainer](docs/gorsel/afis.webp)
+
 # GameBuddy
 
-Tek kişilik oyunlar için hepsi bir arada trainer. *by Kazumayus*
+GameBuddy, tek kişilik oyunlarda hile açmanı sağlayan bir Windows programı. Sınırsız can, sınırsız mermi, para, eşya ve daha fazlası tek pencerede. Kod bilmen gerekmez: oyunu seç, düğmeye bas.
 
-Her oyun ayrı bir paket: kendi rengi, sahnesi, geçişi ve sesi var. Arayüz Türkçe, İngilizce ve Hollandaca; telefondan da kontrol edilebilir.
+**[⬇️ GameBuddy'yi indir](https://github.com/talhadurusu/GameBuddy/releases/latest)** · [Kurulum](#kurulum) · [Kullanım](#kullanım) · [Telefondan kontrol](#telefondan-kontrol) · [Sorun mu var?](#sorun-mu-var)
+
+![Oyunun kartuşu konsola takılıyor, hileler açılıyor](docs/gorsel/tanitim.webp)
 
 ## Oyunlar
 
-| Oyun | Klasör | Yöntem | Durum |
-|---|---|---|---|
-| The Outer Worlds 2 | `tow2` | DLL | Bitti |
-| Mirror's Edge Catalyst | `mec` | Bellek | Bitti |
-| The Witcher 3 | `wit3` | Oyunun komut kapısı | Gerçek oyunda denenmedi |
-| Nivalis Nights | `niv` | DLL (Unity) | Gerçek oyunda denenmedi |
-| S.T.A.L.K.E.R. 2 | `st2` | DLL (Unreal) | Gerçek oyunda denenmedi |
-| Deus Ex: Mankind Divided | `dxmd` | Bellek | Gerçek kayıtta denenmedi |
-| Silent Hill 2 | `sh2` | Unreal | Gerçek kayıtta denenmedi |
-| Echoes of the End | `echo` | Unreal | Gerçek kayıtta denenmedi |
-| Skyrim Special Edition | `sky` | Bellek | Gerçek kayıtta denenmedi |
-| Shadow of the Tomb Raider | `sotr` | Bellek | Gerçek kayıtta denenmedi |
-| Cyberpunk 2077 | `cp77` | REDengine | Gerçek kayıtta denenmedi |
-| CONTROL Resonant | `ctrl` | Bellek | Gerçek kayıtta denenmedi |
-| R.E.P.O. | `repo` | Unity | Gerçek kayıtta denenmedi |
-| Schedule I | `sch1` | Unity | Gerçek kayıtta denenmedi |
-| Sin Spire | `sin` | Unreal | Gerçek kayıtta denenmedi |
-| INDUSTRIA 2 Playtest | `ind` | Unreal | Gerçek kayıtta denenmedi |
-| Militsioner Demo | `mil` | Unreal | Gerçek kayıtta denenmedi |
+**Aksiyon ve macera**
 
-## Klasörler
+<p>
+  <img src="docs/gorsel/oyun-mec.webp" width="132" alt="Mirror's Edge Catalyst">
+  <img src="docs/gorsel/oyun-echo.webp" width="132" alt="Echoes of the End">
+  <img src="docs/gorsel/oyun-sotr.webp" width="132" alt="Shadow of the Tomb Raider">
+  <img src="docs/gorsel/oyun-ctrl.webp" width="132" alt="CONTROL Resonant">
+  <img src="docs/gorsel/oyun-sin.webp" width="132" alt="Sin Spire">
+  <img src="docs/gorsel/oyun-mil.webp" width="132" alt="Militsioner (Demo)">
+</p>
 
-```
-src/                uygulama (C# WPF + WebView2)
-  ortak/            oyunların paylaştığı okuyucular: bellek, Unreal, Unity, REDengine
-  oyunlar/<id>/     bir oyunun her şeyi: C# paketi, sayfa, sahne, stil, eşya listesi, DLL kaynağı
-  web/              ortak arayüz
-test/               oyun açmadan çalışan testler
-  sahte/            sahte oyun süreçleri
-  sayfa/            sayfa denetimi (gizli Chrome)
-araclar/            derleme ve teslim
-  cozumleme/        yeni oyun incelerken kullanılan okuyucular
-cikti/, Tekil/      derlenmiş dosyalar (depoya girmez)
-```
+**Rol yapma**
 
-## Derleme
+<p>
+  <img src="docs/gorsel/oyun-tow2.webp" width="132" alt="The Outer Worlds 2">
+  <img src="docs/gorsel/oyun-wit3.webp" width="132" alt="The Witcher 3">
+  <img src="docs/gorsel/oyun-dxmd.webp" width="132" alt="Deus Ex: Mankind Divided">
+  <img src="docs/gorsel/oyun-sky.webp" width="132" alt="Skyrim Special Edition">
+  <img src="docs/gorsel/oyun-cp77.webp" width="132" alt="Cyberpunk 2077">
+</p>
 
-Gerekenler: Windows, .NET 10 SDK, mingw gcc, Git Bash.
+**Korku ve nişancı**
 
-```
-bash araclar/derle.sh                                      # hepsi; tek oyun için: derle.sh mil
-powershell -ExecutionPolicy Bypass -File araclar/teslim.ps1  # Defender ile tara, kopyala, yeniden tara
-```
+<p>
+  <img src="docs/gorsel/oyun-st2.webp" width="132" alt="S.T.A.L.K.E.R. 2">
+  <img src="docs/gorsel/oyun-sh2.webp" width="132" alt="Silent Hill 2">
+  <img src="docs/gorsel/oyun-repo.webp" width="132" alt="R.E.P.O.">
+  <img src="docs/gorsel/oyun-ind.webp" width="132" alt="INDUSTRIA 2 (Playtest)">
+</p>
 
-## Test
+**Simülasyon**
 
-```
-bash test/calistir.sh                # bellek ve DLL kodu, sahte süreçlere karşı
-python test/sayfa/denet.py hepsi     # bütün sayfalar; PC ve telefon, üç dil
-python test/sayfa/kare.py mil 1,2,3  # bir sahnenin kareleri
-```
+<p>
+  <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
+  <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
+</p>
 
-## Yeni oyun eklemek
+Oyunlar programın içinde gelmez; oynamak istediğin oyun bilgisayarında kurulu olmalı.
 
-1. `src/oyunlar/<id>/` klasörünü aç:
-   - `oyun.props`: ad, exe adı, `Tekil` klasörü, varsa DLL
-   - `<Id>.cs`: `Pack` (ya da `BellekPaket`, `UePaket`) alt sınıfı
-   - `NN-<id>.js` ve `NN-<id>-sahne.js`: sayfa (`paket({...})`) ve sahne; `NN` yükleme sırasıdır
-2. `src/Hub.cs` içindeki `Oyunlar` listesine bir satır ekle.
-3. `test/sayfa/sahte.json` dosyasına örnek durum ekle, sonra denetimi çalıştır.
+> **Not:** The Outer Worlds 2 ve Mirror's Edge Catalyst tamamlandı. Diğer oyunların hileleri gerçek bir kayıtta henüz denenmedi; çalışmayan bir hile görebilirsin.
 
-Biçim kuralları `.editorconfig`, `.prettierrc.json` ve `.clang-format` dosyalarında.
+## Kurulum
+
+Windows 10 ya da 11 (64 bit) gerekir.
+
+1. [İndirme sayfasını](https://github.com/talhadurusu/GameBuddy/releases/latest) aç ve **GameBuddy.zip** dosyasını indir.
+2. İnen dosyaya sağ tıkla, **Tümünü ayıkla** de. Dosyalar aynı klasörde birlikte kalmalı.
+3. Klasördeki **GameBuddy.exe** dosyasına çift tıkla.
+4. Windows yönetici izni sorar, **Evet** de. Program oyuna ulaşmak için buna ihtiyaç duyar.
+
+İlk açılışta şunlardan biri çıkabilir:
+
+| Ekranda ne yazıyor? | Ne yapmalısın? |
+|---|---|
+| **.NET** kurman gerektiği | Microsoft'un sayfasından [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) kur, sonra programı yeniden aç. Bir kez yapman yeterli. |
+| **Windows kişisel bilgisayarınızı korudu** | Programın dijital imzası olmadığı için çıkar. Dosyayı bu sayfadan indirdiysen **Ek bilgi**, sonra **Yine de çalıştır** de. |
+
+## Kullanım
+
+### 1. Oyununu seç
+
+![Numaralı kütüphane ekranı](docs/gorsel/kutuphane.webp)
+
+| No | Ne işe yarar? |
+|---|---|
+| **1** | Kategoriler. Yalnızca o türdeki oyunları gösterir. |
+| **2** | Oyunu başlatır. Burada **Yerini seç** yazıyorsa program oyunu bulamamıştır; tıkla ve oyunun `.exe` dosyasını göster. |
+| **3** | Programın sesini açar, kapatır. |
+| **4** | Dil: Türkçe, İngilizce, Hollandaca. |
+| **5** | Telefondan kontrol sayfası. |
+
+Kartuşun resmine tıklarsan o oyunun hileleri açılır.
+
+### 2. Kaydını yükle
+
+Oyun açılınca ana menüde bekleme, kaydını yükle. Programın üstünde yeşil noktayla **Bağlı** yazınca hazırsın.
+
+### 3. Hileyi aç
+
+![Numaralı hile ekranı](docs/gorsel/oyun.webp)
+
+| No | Ne işe yarar? |
+|---|---|
+| **1** | Oyuna bağlı mı? Yeşil nokta varsa bağlı. |
+| **2** | Oyundaki durumun: can, para, seviye. |
+| **3** | Hile düğmesi. Tıkla, açılsın; yeniden tıkla, kapansın. |
+| **4** | Klavye kısayolu. **Num 1**, klavyenin sağındaki sayı tuşlarından 1 demek. Oyundan çıkmadan basabilirsin. |
+| **5** | Miktarı yaz, **Ekle** düğmesine bas. |
+
+> **İpucu:** Para, seviye ya da eşya eklemeden önce oyunda yeni bir kayıt al. Beğenmezsen eski kaydına dönersin.
+
+## Telefondan kontrol
+
+<img align="right" src="docs/gorsel/telefon.webp" width="250" alt="Telefonda hile düğmeleri">
+
+Telefonuna bir şey kurman gerekmez.
+
+1. Telefonun ve bilgisayarın aynı Wi-Fi ağında olsun.
+2. Programda **Telefon** sayfasını aç, **Bağlantıyı aç** düğmesine bas. Windows güvenlik duvarı sorarsa özel ağlar için izin ver.
+3. Telefonun kamerasıyla ekrandaki QR kodu tara.
+4. Telefon ilk seferde sertifika uyarısı gösterebilir: **Gelişmiş**, sonra **devam et** de. Bağlantı yalnızca kendi ağında, bilgisayarınla telefonun arasındadır.
+5. Bilgisayarda çıkan soruya **İzin ver** de.
+
+Bağlantı 15 dakika kullanılmazsa kendiliğinden kapanır. Oyunu telefondan başlatamazsın, önce bilgisayarda aç.
+
+<br clear="right">
+
+## Sorun mu var?
+
+| Sorun | Çözüm |
+|---|---|
+| **Bu bilgisayarda bulunamadı** yazıyor | **Yerini seç** düğmesine bas, oyunun kurulu olduğu klasördeki `.exe` dosyasını göster. |
+| **Kaydını yükle** yazıyor | Oyunun ana menüsündesin. Kaydını yükleyince bağlanır. |
+| **Oyunu kapat ve GameBuddy’den başlat** yazıyor | The Witcher 3'ü Steam'den değil, GameBuddy'deki **Başlat** düğmesinden aç. |
+| **Bu oyun sürümü tanınmadı** yazıyor | Oyun güncellenmiş. GameBuddy'nin yeni sürümünü bekle. |
+| Num tuşları çalışmıyor | Klavyende **Num Lock** açık olsun. Tuşlar yalnızca oyun ekrandayken çalışır. Sağda sayı tuşların yoksa hileyi programdan ya da telefondan aç. |
+| **Başkasının odası, hileler kapalı** yazıyor | R.E.P.O. ve Schedule I'da hileler yalnızca tek başına oynarken ya da odayı sen kurduğunda çalışır. |
+| Telefon bağlanmıyor | İkisi de aynı Wi-Fi'da mı? Windows'ta ağın **Özel ağ** olarak seçili olsun (Ayarlar > Ağ ve İnternet). |
+
+## Sık sorulanlar
+
+**Online oyunlarda kullanabilir miyim?**
+Hayır. GameBuddy tek kişilik oyunlar içindir. Rekabetçi online oyunları desteklemez.
+
+**Virüs var mı?**
+Her sürüm yayımlanmadan önce Windows Defender ile taranır. Programın bütün kodu da bu sayfada açık durur.
+
+**Nasıl silerim?**
+GameBuddy klasörünü sil. Ayarlarını da silmek istersen Windows tuşu + R'ye bas, `%LOCALAPPDATA%` yaz ve oradaki **GameBuddy** klasörünü sil. The Witcher 3 için oyun klasörüne dosya eklediysen önce programdaki düğmeyle kaldır.
+
+---
+
+Kodla ilgileniyorsan: [geliştirme notları](docs/gelistirme.md) · *by Kazumayus*

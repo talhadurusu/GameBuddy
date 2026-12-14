@@ -10,6 +10,7 @@ paket({
     '100%',
   ],
   cart: ['#2F3B2C', '#C6FF8E'],
+  tur: ['kor'],
   introMs: 6300,
   titleMs: 4350,
   scene: repoScene,

@@ -205,6 +205,7 @@
       'normal',
     ],
     cart: ['#2B3663', '#E4E7F6'],
+    tur: ['sim'],
     introMs: 5600,
     titleMs: 4050,
     nav: ['nrun', 'nadd', 'nsk'],

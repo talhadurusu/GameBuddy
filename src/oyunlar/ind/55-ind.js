@@ -10,6 +10,7 @@ paket({
     '88%',
   ],
   cart: ['#9FB4B8', '#1A2A2E'],
+  tur: ['nis', 'kor'],
   introMs: 6100,
   titleMs: 4550,
   scene: indScene,

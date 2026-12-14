@@ -10,6 +10,7 @@ paket({
     '86%',
   ],
   cart: ['#2B2620', '#F0D9A8'],
+  tur: ['rpg', 'nis'],
   introMs: 5700,
   titleMs: 4100,
   scene: dxmdScene,

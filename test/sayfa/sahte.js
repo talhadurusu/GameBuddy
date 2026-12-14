@@ -27,7 +27,7 @@ const push = () =>
     hub: {
       active: fk.active,
       single: false,
-      lib: Object.keys(OYUN).map(id => ({ id, title: OYUN[id].ad, run: !!fk.run[id], found: true })),
+      lib: Object.keys(OYUN).map(id => ({ id, title: OYUN[id].ad, run: !!fk.run[id], found: OYUN[id].yok !== true })),
       game: fk.active ? fk[fk.active] : null,
     },
     remote: { on: false, error: '' },

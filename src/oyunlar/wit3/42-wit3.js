@@ -162,6 +162,7 @@
       '"Palatino Linotype","Book Antiqua",Georgia,serif',
       'normal',
     ],
+    tur: ['rpg', 'aks'],
     introMs: 5400,
     titleMs: 3850,
     nav: ['wrun', 'wadd'],

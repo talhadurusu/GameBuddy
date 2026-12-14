@@ -269,6 +269,7 @@
       '88%',
     ],
     cart: ['#545A3C', '#EFE9CC'],
+    tur: ['nis', 'kor'],
     introMs: 5600,
     titleMs: 4050,
     nav: ['srun', 'sinv', 'szon'],

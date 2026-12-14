@@ -33,6 +33,7 @@ function insStage(g, out) {
   insStop();
   const c = CARDS.find(x => x.id === g),
     D = $('#dock');
+  if (c && c.el.hidden) katSec('hepsi', false);
   if (!c || !D.offsetWidth) return null;
   const dr = D.getBoundingClientRect(),
     cr = c.el.getBoundingClientRect(),

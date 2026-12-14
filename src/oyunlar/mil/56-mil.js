@@ -10,6 +10,7 @@ paket({
     '100%',
   ],
   cart: ['#A3262B', '#FFE7B0'],
+  tur: ['aks'],
   introMs: 6300,
   titleMs: 4650,
   scene: milScene,

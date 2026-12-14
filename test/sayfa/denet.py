@@ -68,6 +68,41 @@ def denetle(t, oyun):
     return iyi
 
 
+KATEGORI = """(() => {
+  const sorun = CARDS.filter(c => !(GAMES[c.id].tur || []).length || GAMES[c.id].tur.some(k => !KAT[k])).map(c => c.id);
+  const sayilar = [...document.querySelectorAll('#kat button:not([hidden])')].map(b => {
+    b.click();
+    const n = CARDS.filter(c => c.el.offsetWidth).length;
+    if (n !== +b.children[1].textContent) sorun.push(b.textContent);
+    return b.children[0].textContent + ' ' + n;
+  });
+  if (document.documentElement.scrollWidth > innerWidth) sorun.push('taşma');
+  if (document.querySelector('#kat').getBoundingClientRect().left < 0 || document.querySelector('main').scrollLeft) sorun.push('yana kaydı');
+  // gizli kartın oyunu kapanınca kart yeniden görünmeli
+  insStage('tow2', true); insStop();
+  if (CARDS.some(c => c.el.hidden)) sorun.push('gizli kart');
+  document.querySelector('#kat button[data-k=kor]').click();
+  return JSON.stringify([sorun, sayilar]);
+})()"""
+
+
+def kutuphane(t):
+    """Her oyunun geçerli bir türü var mı, düğmedeki sayı görünen kart sayısıyla aynı mı?"""
+    iyi = True
+    for ad, en, boy, telefon in BOYUTLAR:
+        t.ac(en, boy, telefon)
+        time.sleep(1)
+        t.js("new Promise(r => { (function f() { typeof bootOn !== 'undefined' && !bootOn && CARDS.length ? r(1) : setTimeout(f, 100) })(); })")
+        time.sleep(0.5)
+        t.resim(f"kutuphane_{ad}")
+        sorun, sayilar = json.loads(t.js(KATEGORI))
+        time.sleep(0.6)
+        t.resim(f"kutuphane_{ad}_tur")
+        iyi &= not sorun
+        print(f"  {ad}: {', '.join(sayilar)}", *(["SORUN", sorun] if sorun else []))
+    return iyi
+
+
 def main():
     oyunlar = sys.argv[1:]
     if not oyunlar:
@@ -76,6 +111,10 @@ def main():
         oyunlar = list(json.loads((BURASI / "sahte.json").read_text(encoding="utf-8")))
     kalan = []
     with Tarayici(sayfa(), BURASI.parents[1] / "cikti" / "sayfa") as t:
+        print("kütüphane")
+        if not kutuphane(t) or t.hatalar:
+            kalan.append("kütüphane")
+            print(*("  HATA " + h for h in t.hatalar), sep="\n")
         for oyun in oyunlar:
             print(oyun)
             t.hatalar.clear()

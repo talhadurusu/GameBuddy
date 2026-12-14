@@ -1267,6 +1267,7 @@ function city() {
   };
 }
 GAMES.mec = {
+  tur: ['aks'],
   introMs: 3500,
   nav: ['mrun'],
   color: '#E1001A',

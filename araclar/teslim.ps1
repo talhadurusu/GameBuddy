@@ -1,4 +1,5 @@
-﻿# cikti/ klasörünü Defender ile tarar, temizse exe ve DLL'leri yerlerine kopyalar, sonra yeniden tarar.
+﻿# cikti/ klasörünü Defender ile tarar, temizse exe ve DLL'leri yerlerine kopyalar, sonra yeniden tarar
+# ve arkadaşlara verilecek cikti\GameBuddy.zip dosyasını yapar.
 # Açık bir program varsa eskisi .eski adıyla kenara alınır.
 $kok = Split-Path $PSScriptRoot
 $cikti = "$kok\cikti"
@@ -40,5 +41,6 @@ foreach ($oyun in Get-ChildItem "$kok\src\oyunlar" -Directory) {
 }
 
 if (-not (Test-Temiz $kok)) { exit 1 }
+Compress-Archive -Path "$kok\*.exe", "$kok\*.dll" -DestinationPath "$cikti\GameBuddy.zip" -Force
 Get-ChildItem $kok -Recurse -Filter *.eski | ForEach-Object { "Eski dosya duruyor: $($_.FullName)" }
 Get-Process GameBuddy -ErrorAction SilentlyContinue | ForEach-Object { "Açık GameBuddy: $($_.Id)" }

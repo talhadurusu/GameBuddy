@@ -1808,6 +1808,7 @@
     };
   }
   GAMES.tow2 = {
+    tur: ['rpg', 'nis'],
     introMs: 5900,
     titleMs: 4950,
     nav: ['char', 'prog', 'items', 'craft'],
