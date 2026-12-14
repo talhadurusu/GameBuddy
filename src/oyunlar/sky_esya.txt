@@ -1,0 +1,897 @@
+malzeme|deri|Bear Pelt|0003AD52|999
+malzeme|deri|Bloody Rags|000CC84D|999
+malzeme|deri|Cave Bear Pelt|0003AD53|999
+malzeme|deri|Chitin Plate|0402B04E|999
+malzeme|deri|Cow Hide|0003AD8F|999
+malzeme|deri|Deer Hide|0003AD90|999
+malzeme|deri|Deer Pelt|000CF89E|999
+malzeme|deri|Fox Pelt|000D4B35|999
+malzeme|deri|Goat Hide|0003AD8E|999
+malzeme|deri|Horse Hide|0003AD93|999
+malzeme|deri|Ice Wolf Pelt|0003AD75|999
+malzeme|deri|Leather|000DB5D2|999
+malzeme|deri|Leather Strips|000800E4|999
+malzeme|deri|Netch Leather|0401CD7C|999
+malzeme|deri|Sabre Cat Pelt|0003AD6D|999
+malzeme|deri|Sabre Cat Snow Pelt|0003AD6E|999
+malzeme|deri|Snow Bear Pelt|0003AD54|999
+malzeme|deri|Snow Fox Pelt|000D4BE7|999
+malzeme|deri|Werewolf Pelt|000FE6A9|999
+malzeme|deri|Wolf Pelt|0003AD74|999
+malzeme|diger|Clay|03003043|999
+malzeme|diger|Firewood|0006F993|999
+malzeme|diger|Glass|03005A69|999
+malzeme|diger|Goat Horns|0300303F|999
+malzeme|diger|Hinge|03003011|999
+malzeme|diger|Iron Fittings|03003035|999
+malzeme|diger|Lock|03003012|999
+malzeme|diger|Lockpick|0000000A|999
+malzeme|diger|Nails|0300300F|999
+malzeme|diger|Straw|03005A68|999
+malzeme|maden|Bent Dwemer Scrap Metal|000C886C|999
+malzeme|maden|Bone Hawk Claw|02011CF7|999
+malzeme|maden|Bone Hawk Feathers|02002994|999
+malzeme|maden|Bone Hawk Skull|02002993|999
+malzeme|maden|Corundum Ingot|0005AD93|999
+malzeme|maden|Corundum Ore|0005ACDB|999
+malzeme|maden|Dwarven Metal Ingot|000DB8A2|999
+malzeme|maden|Dwemer Cog|000AEBF1|999
+malzeme|maden|Dwemer Gear|000C8861|999
+malzeme|maden|Dwemer Gyro|000C8868|999
+malzeme|maden|Dwemer Lever|000C886E|999
+malzeme|maden|Dwemer Scrap Metal|000C886A|999
+malzeme|maden|Ebony Ingot|0005AD9D|999
+malzeme|maden|Ebony Ore|0005ACDC|999
+malzeme|maden|Gold Ingot|0005AD9E|999
+malzeme|maden|Gold Ore|0005ACDE|999
+malzeme|maden|Imperial War Horn|000200BA|999
+malzeme|maden|Iron Ingot|0005ACE4|999
+malzeme|maden|Iron Ore|00071CF3|999
+malzeme|maden|Large Decorative Dwemer Strut|000C8878|999
+malzeme|maden|Large Dwemer Plate Metal|000C8864|999
+malzeme|maden|Large Dwemer Strut|000C8872|999
+malzeme|maden|Malachite Ore|0005ACE1|999
+malzeme|maden|Moonstone Ore|0005ACE0|999
+malzeme|maden|Nord War Horn|000200B6|999
+malzeme|maden|Orichalcum Ingot|0005AD99|999
+malzeme|maden|Orichalcum Ore|0005ACDD|999
+malzeme|maden|Quarried Stone|0300306C|999
+malzeme|maden|Quicksilver Ingot|0005ADA0|999
+malzeme|maden|Quicksilver Ore|0005ACE2|999
+malzeme|maden|Refined Malachite|0005ADA1|999
+malzeme|maden|Refined Moonstone|0005AD9F|999
+malzeme|maden|Shellbug Chitin|020195AA|999
+malzeme|maden|Silver Ingot|0005ACE3|999
+malzeme|maden|Silver Ore|0005ACDF|999
+malzeme|maden|Small Dwemer Lever|000C8870|999
+malzeme|maden|Small Dwemer Plate Metal|000C8866|999
+malzeme|maden|Solid Dwemer Metal|000C8874|999
+malzeme|maden|Steel Ingot|0005ACE5|999
+malzeme|ruh|Black Soul Gem|0002E500|99
+malzeme|ruh|Black Soul Gem (full)|0002E504|99
+malzeme|ruh|Common Soul Gem|0002E4E6|99
+malzeme|ruh|Common Soul Gem (full)|0002E4F3|99
+malzeme|ruh|Grand Soul Gem|0002E4FC|99
+malzeme|ruh|Grand Soul Gem (full)|0002E4FF|99
+malzeme|ruh|Greater Soul Gem|0002E4F4|99
+malzeme|ruh|Greater Soul Gem (full)|0002E4FB|99
+malzeme|ruh|Lesser Soul Gem|0002E4E4|99
+malzeme|ruh|Lesser Soul Gem (full)|0002E4E5|99
+malzeme|ruh|Petty Soul Gem|0002E4E2|99
+malzeme|ruh|Petty Soul Gem (full)|0002E4E3|99
+malzeme|tas|Amethyst|00063B46|99
+malzeme|tas|Diamond|00063B47|99
+malzeme|tas|Emerald|00063B43|99
+malzeme|tas|Exquisite Sapphire|04039E4E|99
+malzeme|tas|Flawless Diamond|0006851F|99
+malzeme|tas|Flawless Emerald|00068520|99
+malzeme|tas|Flawless Garnet|00068521|99
+malzeme|tas|Flawless Ruby|00068522|99
+malzeme|tas|Flawless Sapphire|00068523|99
+malzeme|tas|Garnet|00063B45|99
+malzeme|tas|Ruby|00063B42|99
+malzeme|tas|Sapphire|00063B44|99
+malzeme|tas|Soul Gem Fragment|00067181|99
+cephane|bolt|Dwarven Bolt|0200D099|999
+cephane|bolt|Exploding Dwarven Bolt of Fire|0200F1B1|999
+cephane|bolt|Exploding Dwarven Bolt of Ice|0200F1B7|999
+cephane|bolt|Exploding Dwarven Bolt of Shock|0200F1B9|999
+cephane|bolt|Exploding Steel Bolt of Fire|0200F1A0|999
+cephane|bolt|Exploding Steel Bolt of Ice|0200F1BB|999
+cephane|bolt|Exploding Steel Bolt of Shock|0200F1BC|999
+cephane|bolt|Steel Bolt|02000BB3|999
+cephane|ok|Ancient Nord Arrow|00034182|999
+cephane|ok|Bloodcursed Elven Arrow|020098A0|999
+cephane|ok|Daedric Arrow|000139C0|999
+cephane|ok|Dragonbone Arrow|0200FF03|999
+cephane|ok|Dwarven Arrow|000139BC|999
+cephane|ok|Ebony Arrow|000139BF|999
+cephane|ok|Elven Arrow|000139BD|999
+cephane|ok|Falmer Arrow|00038341|999
+cephane|ok|Forsworn Arrow|000CEE9E|999
+cephane|ok|Glass Arrow|000139BE|999
+cephane|ok|Iron Arrow|0001397D|999
+cephane|ok|Nord Hero Arrow|000EAFDF|999
+cephane|ok|Nordic Arrow|0402623B|999
+cephane|ok|Orcish Arrow|000139BB|999
+cephane|ok|Riekling Spear|04017720|999
+cephane|ok|Stalhrim Arrow|04026239|999
+cephane|ok|Steel Arrow|0001397F|999
+cephane|ok|Sunhallowed Elven Arrow|020098A1|999
+iksir|bitki|Abecean Longfin|00106E1B|99
+iksir|bitki|Ancestor Moth Wing|020059BA|99
+iksir|bitki|Ash Creep Cluster|0401CD74|99
+iksir|bitki|Ash Hopper Jelly|0401CD71|99
+iksir|bitki|Ashen Grass Pod|04016E26|99
+iksir|bitki|Bee|000A9195|99
+iksir|bitki|Bleeding Crown|0004DA20|99
+iksir|bitki|Blisterwort|0004DA25|99
+iksir|bitki|Blue Butterfly Wing|000727DE|99
+iksir|bitki|Blue Mountain Flower|00077E1C|99
+iksir|bitki|Boar Tusk|0401CD6F|99
+iksir|bitki|Bone Meal|00034CDD|99
+iksir|bitki|Briar Heart|0003AD61|99
+iksir|bitki|Burnt Spriggan Wood|0401CD6E|99
+iksir|bitki|Butterfly Wing|000727E0|99
+iksir|bitki|Canis Root|0006ABCB|99
+iksir|bitki|Chaurus Eggs|0003AD56|99
+iksir|bitki|Chaurus Hunter Antennae|020183B7|99
+iksir|bitki|Creep Cluster|000B2183|99
+iksir|bitki|Crimson Nirnroot|000B701A|99
+iksir|bitki|Cyrodilic Spadetail|00106E19|99
+iksir|bitki|Daedra Heart|0003AD5B|99
+iksir|bitki|Deathbell|000516C8|99
+iksir|bitki|Dragon's Tongue|000889A2|99
+iksir|bitki|Dwarven Oil|000F11C0|99
+iksir|bitki|Ectoplasm|0003AD63|99
+iksir|bitki|Elves Ear|00034D31|99
+iksir|bitki|Emperor Parasol Moss|0401FF75|99
+iksir|bitki|Falmer Ear|0003AD5D|99
+iksir|bitki|Felsaad Tern Feathers|0403CD8E|99
+iksir|bitki|Fire Salts|0003AD5E|99
+iksir|bitki|Fly Amanita|0004DA00|99
+iksir|bitki|Frost Mirriam|00034D32|99
+iksir|bitki|Frost Salts|0003AD5F|99
+iksir|bitki|Giant Lichen|0007E8C1|99
+iksir|bitki|Giant's Toe|0003AD64|99
+iksir|bitki|Gleamblossom|0200B097|99
+iksir|bitki|Glow Dust|0003AD73|99
+iksir|bitki|Glowing Mushroom|0007EE01|99
+iksir|bitki|Grass Pod|00083E64|99
+iksir|bitki|Hagraven Claw|0006B689|99
+iksir|bitki|Hagraven Feathers|0003AD66|99
+iksir|bitki|Hanging Moss|00057F91|99
+iksir|bitki|Hawk Beak|000E7EBC|99
+iksir|bitki|Hawk Feathers|000E7ED0|99
+iksir|bitki|Histcarp|00106E18|99
+iksir|bitki|Human Heart|000B18CD|99
+iksir|bitki|Ice Wraith Teeth|0003AD6A|99
+iksir|bitki|Imp Stool|0004DA23|99
+iksir|bitki|Jazbay Grapes|0006AC4A|99
+iksir|bitki|Lavender|00045C28|99
+iksir|bitki|Luna Moth Wing|000727DF|99
+iksir|bitki|Moon Sugar|000D8E3F|99
+iksir|bitki|Mora Tapinella|000EC870|99
+iksir|bitki|Namira's Rot|0004DA24|99
+iksir|bitki|Netch Jelly|0401CD72|99
+iksir|bitki|Nightshade|0002F44C|99
+iksir|bitki|Nirnroot|00059B86|99
+iksir|bitki|Nordic Barnacle|0007EDF5|99
+iksir|bitki|Purple Mountain Flower|00077E1E|99
+iksir|bitki|Red Mountain Flower|00077E1D|99
+iksir|bitki|River Betty|00106E1A|99
+iksir|bitki|Rot Scale|0100306D|99
+iksir|bitki|Salmon Roe|03003545|99
+iksir|bitki|Salt Pile|00034CDF|99
+iksir|bitki|Scaly Pholiota|0006F950|99
+iksir|bitki|Scathecraw|04017E97|99
+iksir|bitki|Screaming Maw|0100306E|99
+iksir|bitki|Silverside Perch|00106E1C|99
+iksir|bitki|Skeever Tail|0003AD6F|99
+iksir|bitki|Slaughterfish Scales|0003AD70|99
+iksir|bitki|Spawn Ash|0401CD6D|99
+iksir|bitki|Spider Egg|0009151B|99
+iksir|bitki|Spriggan Sap|00063B5F|99
+iksir|bitki|Swamp Fungal Pod|0007E8B7|99
+iksir|bitki|Taproot|0003AD71|99
+iksir|bitki|Thistle Branch|000134AA|99
+iksir|bitki|Thorn Hook|0100306F|99
+iksir|bitki|Trama Root|04017008|99
+iksir|bitki|Troll Fat|0003AD72|99
+iksir|bitki|Tundra Cotton|0003F7F8|99
+iksir|bitki|Vampire Dust|0003AD76|99
+iksir|bitki|Void Salts|0003AD60|99
+iksir|bitki|White Cap|0004DA22|99
+iksir|bitki|Yellow Mountain Flower|02002A78|99
+iksir|iksir|Blacksmith's Draught|0003995D|99
+iksir|iksir|Blacksmith's Elixir|00039967|99
+iksir|iksir|Blacksmith's Philter|00039962|99
+iksir|iksir|Blacksmith's Potion|0003EB2E|99
+iksir|iksir|Conjurer's Draught|000398AD|99
+iksir|iksir|Conjurer's Elixir|000398ED|99
+iksir|iksir|Conjurer's Philter|000398EC|99
+iksir|iksir|Conjurer's Potion|0003EB37|99
+iksir|iksir|Draught of Alteration|0003988E|99
+iksir|iksir|Draught of Destruction|000398EE|99
+iksir|iksir|Draught of Enhanced Stamina|0003EB00|99
+iksir|iksir|Draught of Extra Magicka|0003EAFA|99
+iksir|iksir|Draught of Glibness|000D6949|99
+iksir|iksir|Draught of Haggling|00039970|99
+iksir|iksir|Draught of Health|0003EAF4|99
+iksir|iksir|Draught of Illusion|0003994F|99
+iksir|iksir|Draught of Lasting Potency|0003EB0E|99
+iksir|iksir|Draught of Light Feet|00039968|99
+iksir|iksir|Draught of Lockpicking|00039945|99
+iksir|iksir|Draught of Pickpocketing|00039957|99
+iksir|iksir|Draught of Regeneration|0003EB0A|99
+iksir|iksir|Draught of Resist Cold|0003EAED|99
+iksir|iksir|Draught of Resist Fire|0003EAE9|99
+iksir|iksir|Draught of Resist Magic|00039E53|99
+iksir|iksir|Draught of Resist Shock|0003EAEE|99
+iksir|iksir|Draught of Strength|0003EB05|99
+iksir|iksir|Draught of True Shot|00039949|99
+iksir|iksir|Draught of Vigor|0003EB12|99
+iksir|iksir|Draught of Waterbreathing|0003AC2F|99
+iksir|iksir|Draught of the Berserker|00039974|99
+iksir|iksir|Draught of the Defender|0003989B|99
+iksir|iksir|Draught of the Healer|0003995A|99
+iksir|iksir|Draught of the Knight|000398F4|99
+iksir|iksir|Draught of the Warrior|00039954|99
+iksir|iksir|Elixir of Alteration|0003989A|99
+iksir|iksir|Elixir of Destruction|000398F3|99
+iksir|iksir|Elixir of Enhanced Stamina|000FFA01|99
+iksir|iksir|Elixir of Extra Magicka|000FF9FD|99
+iksir|iksir|Elixir of Glibness|000D6980|99
+iksir|iksir|Elixir of Haggling|00039973|99
+iksir|iksir|Elixir of Health|000FF9FC|99
+iksir|iksir|Elixir of Illusion|00039951|99
+iksir|iksir|Elixir of Lasting Potency|000FFA00|99
+iksir|iksir|Elixir of Light Feet|0003996F|99
+iksir|iksir|Elixir of Lockpicking|00039948|99
+iksir|iksir|Elixir of Pickpocketing|00039958|99
+iksir|iksir|Elixir of Regeneration|000FF9FF|99
+iksir|iksir|Elixir of Resist Cold|0003EAF0|99
+iksir|iksir|Elixir of Resist Fire|0003EAEF|99
+iksir|iksir|Elixir of Resist Magic|00039E55|99
+iksir|iksir|Elixir of Resist Shock|0003EAF1|99
+iksir|iksir|Elixir of Strength|000FF9FE|99
+iksir|iksir|Elixir of True Shot|0003994E|99
+iksir|iksir|Elixir of Vigor|000FFA02|99
+iksir|iksir|Elixir of Waterbreathing|0003AC31|99
+iksir|iksir|Elixir of the Berserker|00039AA6|99
+iksir|iksir|Elixir of the Defender|000398AC|99
+iksir|iksir|Elixir of the Healer|0003995C|99
+iksir|iksir|Elixir of the Knight|000398F6|99
+iksir|iksir|Elixir of the Warrior|00039956|99
+iksir|iksir|Enchanter's Draught|00039D02|99
+iksir|iksir|Enchanter's Elixir|00039D12|99
+iksir|iksir|Enchanter's Philter|00039D0A|99
+iksir|iksir|Enchanter's Potion|00039CFB|99
+iksir|iksir|Ice Wraith Essence|000F9642|99
+iksir|iksir|Philter of Alteration|00039899|99
+iksir|iksir|Philter of Destruction|000398F1|99
+iksir|iksir|Philter of Enhanced Stamina|0003EAFF|99
+iksir|iksir|Philter of Extra Magicka|0003EAFC|99
+iksir|iksir|Philter of Glibness|000D697F|99
+iksir|iksir|Philter of Haggling|00039971|99
+iksir|iksir|Philter of Health|0003EAF5|99
+iksir|iksir|Philter of Illusion|00039950|99
+iksir|iksir|Philter of Lasting Potency|0003EB10|99
+iksir|iksir|Philter of Light Feet|00039969|99
+iksir|iksir|Philter of Lockpicking|00039946|99
+iksir|iksir|Philter of Pickpocketing|00039959|99
+iksir|iksir|Philter of Regeneration|0003EB0C|99
+iksir|iksir|Philter of Resist Cold|00039BDF|99
+iksir|iksir|Philter of Resist Fire|00039B4B|99
+iksir|iksir|Philter of Resist Magic|00039E54|99
+iksir|iksir|Philter of Resist Shock|00039BE3|99
+iksir|iksir|Philter of Strength|0003EB04|99
+iksir|iksir|Philter of True Shot|0003994B|99
+iksir|iksir|Philter of Vigor|0003EB14|99
+iksir|iksir|Philter of Waterbreathing|0003AC30|99
+iksir|iksir|Philter of the Berserker|00039980|99
+iksir|iksir|Philter of the Defender|000398AB|99
+iksir|iksir|Philter of the Healer|0003995B|99
+iksir|iksir|Philter of the Knight|000398F5|99
+iksir|iksir|Philter of the Warrior|00039955|99
+iksir|iksir|Potion of Alteration|0003EB36|99
+iksir|iksir|Potion of Brief Invisibility|0003EB3E|99
+iksir|iksir|Potion of Cure Disease|000AE723|99
+iksir|iksir|Potion of Destruction|0003EB38|99
+iksir|iksir|Potion of Enduring Invisibility|0003EB3F|99
+iksir|iksir|Potion of Enhanced Stamina|0003EAFD|99
+iksir|iksir|Potion of Extended Invisibility|0003EB40|99
+iksir|iksir|Potion of Extra Magicka|0003EAF7|99
+iksir|iksir|Potion of Extreme Healing|00039BE4|99
+iksir|iksir|Potion of Extreme Magicka|00039BE6|99
+iksir|iksir|Potion of Extreme Stamina|0003EAE6|99
+iksir|iksir|Potion of Extreme Well-being|0401AAE1|99
+iksir|iksir|Potion of Glibness|000D6948|99
+iksir|iksir|Potion of Haggling|0003EB35|99
+iksir|iksir|Potion of Healing|0003EADE|99
+iksir|iksir|Potion of Health|0003EAF2|99
+iksir|iksir|Potion of Illusion|0003EB39|99
+iksir|iksir|Potion of Lasting Potency|0003EB0D|99
+iksir|iksir|Potion of Light Feet|0003EB33|99
+iksir|iksir|Potion of Lockpicking|00039930|99
+iksir|iksir|Potion of Magicka|0003EAE1|99
+iksir|iksir|Potion of Minor Healing|0003EADD|99
+iksir|iksir|Potion of Minor Magicka|0003EAE0|99
+iksir|iksir|Potion of Minor Stamina|0003EAE5|99
+iksir|iksir|Potion of Minor Well-being|0401AADD|99
+iksir|iksir|Potion of Pickpocketing|0003EB31|99
+iksir|iksir|Potion of Plentiful Healing|0003EADF|99
+iksir|iksir|Potion of Plentiful Magicka|0003EAE2|99
+iksir|iksir|Potion of Plentiful Stamina|0003EAE7|99
+iksir|iksir|Potion of Plentiful Well-being|0401AADF|99
+iksir|iksir|Potion of Prolonged Invisibility|0003EB41|99
+iksir|iksir|Potion of Regeneration|0003EB09|99
+iksir|iksir|Potion of Resist Cold|00039B8A|99
+iksir|iksir|Potion of Resist Fire|00039B4A|99
+iksir|iksir|Potion of Resist Magic|00039E52|99
+iksir|iksir|Potion of Resist Shock|00039BE1|99
+iksir|iksir|Potion of Stamina|00039BE8|99
+iksir|iksir|Potion of Strength|0003EB02|99
+iksir|iksir|Potion of True Shot|0003EB2C|99
+iksir|iksir|Potion of Ultimate Healing|00039BE5|99
+iksir|iksir|Potion of Ultimate Magicka|00039BE7|99
+iksir|iksir|Potion of Ultimate Stamina|00039CF3|99
+iksir|iksir|Potion of Ultimate Well-being|0401AAE2|99
+iksir|iksir|Potion of Vigor|0003EB11|99
+iksir|iksir|Potion of Vigorous Healing|0003EAE3|99
+iksir|iksir|Potion of Vigorous Magicka|0003EAE4|99
+iksir|iksir|Potion of Vigorous Stamina|0003EAE8|99
+iksir|iksir|Potion of Vigorous Well-being|0401AAE0|99
+iksir|iksir|Potion of Waterbreathing|0003AC2E|99
+iksir|iksir|Potion of Waterwalking|040390E0|99
+iksir|iksir|Potion of Well-being|0401AADE|99
+iksir|iksir|Potion of the Berserker|0003EB2B|99
+iksir|iksir|Potion of the Defender|0003EB32|99
+iksir|iksir|Potion of the Healer|0003EB3A|99
+iksir|iksir|Potion of the Knight|0003EB2F|99
+iksir|iksir|Potion of the Warrior|0003EB2A|99
+iksir|iksir|Skirmisher's Draught|000398FD|99
+iksir|iksir|Skirmisher's Elixir|00039904|99
+iksir|iksir|Skirmisher's Philter|00039903|99
+iksir|iksir|Skirmisher's Potion|0003EB30|99
+iksir|iksir|Solution of Enhanced Stamina|0003EAFE|99
+iksir|iksir|Solution of Extra Magicka|0003EAFB|99
+iksir|iksir|Solution of Health|0003EAF6|99
+iksir|iksir|Solution of Lasting Potency|0003EB0F|99
+iksir|iksir|Solution of Regeneration|0003EB0B|99
+iksir|iksir|Solution of Strength|0003EB03|99
+iksir|iksir|Solution of Vigor|00039B0C|99
+iksir|iksir|Soul Husk Extract|02015A1E|99
+iksir|iksir|Stallion's Potion|0005566A|99
+iksir|zehir|Aversion to Fire|00073F49|99
+iksir|zehir|Aversion to Frost|00073F4D|99
+iksir|zehir|Aversion to Magic|00073F56|99
+iksir|zehir|Aversion to Shock|00065A6D|99
+iksir|zehir|Deadly Aversion to Fire|00073F4C|99
+iksir|zehir|Deadly Aversion to Frost|00073F50|99
+iksir|zehir|Deadly Aversion to Magic|00073F59|99
+iksir|zehir|Deadly Aversion to Shock|00073F55|99
+iksir|zehir|Deadly Fear Poison|00073F61|99
+iksir|zehir|Deadly Frenzy Poison|00073F5D|99
+iksir|zehir|Deadly Lingering Poison|00073F38|99
+iksir|zehir|Deadly Magicka Poison|00073F3C|99
+iksir|zehir|Deadly Paralysis Poison|00074A3B|99
+iksir|zehir|Deadly Poison|00073F34|99
+iksir|zehir|Deadly Recovery Poison|00073F94|99
+iksir|zehir|Deadly Stamina Poison|00073F44|99
+iksir|zehir|Enduring Magicka Poison|00073F3D|99
+iksir|zehir|Enduring Stamina Poison|00073F45|99
+iksir|zehir|Fear Poison|00073F5E|99
+iksir|zehir|Frenzy Poison|00073F5A|99
+iksir|zehir|Lasting Magicka Poison|00073F3E|99
+iksir|zehir|Lasting Stamina Poison|00073F46|99
+iksir|zehir|Lingering Magicka Poison|00065A70|99
+iksir|zehir|Lingering Poison|00073F35|99
+iksir|zehir|Lingering Stamina Poison|00065A71|99
+iksir|zehir|Magicka Poison|00073F39|99
+iksir|zehir|Magicka Recovery Poison|00073F91|99
+iksir|zehir|Malign Aversion to Fire|00073F4B|99
+iksir|zehir|Malign Aversion to Frost|00073F4F|99
+iksir|zehir|Malign Aversion to Magic|00073F58|99
+iksir|zehir|Malign Aversion to Shock|00073F54|99
+iksir|zehir|Malign Lingering Poison|00073F37|99
+iksir|zehir|Malign Magicka Poison|00073F3B|99
+iksir|zehir|Malign Recovery Poison|00073F93|99
+iksir|zehir|Malign Vigor Poison|00073F8E|99
+iksir|zehir|Netch Poison|0401CD7D|99
+iksir|zehir|Paralysis Poison|00074A38|99
+iksir|zehir|Persisting Magicka Poison|00073F3F|99
+iksir|zehir|Persisting Stamina Poison|00073F47|99
+iksir|zehir|Poison|00073F31|99
+iksir|zehir|Potent Aversion to Fire|00073F4A|99
+iksir|zehir|Potent Aversion to Frost|00073F4E|99
+iksir|zehir|Potent Aversion to Magic|00073F57|99
+iksir|zehir|Potent Aversion to Shock|00073F53|99
+iksir|zehir|Potent Fear Poison|00073F5F|99
+iksir|zehir|Potent Frenzy Poison|00073F5B|99
+iksir|zehir|Potent Lingering Poison|00073F36|99
+iksir|zehir|Potent Magicka Poison|00073F3A|99
+iksir|zehir|Potent Paralysis Poison|00074A39|99
+iksir|zehir|Potent Poison|00073F32|99
+iksir|zehir|Potent Recovery Poison|00073F92|99
+iksir|zehir|Potent Stamina Poison|00073F42|99
+iksir|zehir|Potent Vigor Poison|00073F8D|99
+iksir|zehir|Stamina Poison|00073F41|99
+iksir|zehir|Unceasing Magicka Poison|00073F40|99
+iksir|zehir|Unceasing Stamina Poison|00073F48|99
+iksir|zehir|Vigor Poison|00073F8C|99
+iksir|zehir|Virulent Fear Poison|00073F60|99
+iksir|zehir|Virulent Frenzy Poison|00073F5C|99
+iksir|zehir|Virulent Paralysis Poison|00074A3A|99
+iksir|zehir|Virulent Poison|00073F33|99
+iksir|zehir|Virulent Stamina Poison|00073F43|99
+iksir|zehir|Weak Aversion to Fire|00065A6B|99
+iksir|zehir|Weak Aversion to Frost|00065A6C|99
+iksir|zehir|Weak Aversion to Magic|00065A6E|99
+iksir|zehir|Weak Aversion to Shock|00073F52|99
+iksir|zehir|Weak Fear Poison|00065A68|99
+iksir|zehir|Weak Frenzy Poison|00065A69|99
+iksir|zehir|Weak Lingering Poison|00065A6F|99
+iksir|zehir|Weak Magicka Poison|00065A65|99
+iksir|zehir|Weak Paralysis Poison|00065A6A|99
+iksir|zehir|Weak Poison|0003A5A4|99
+iksir|zehir|Weak Recovery Poison|00073F90|99
+iksir|zehir|Weak Stamina Poison|00065A66|99
+iksir|zehir|Weak Vigor Poison|00073F8B|99
+silah|iki|Ancient Nord Battle Axe|0001CB64|9
+silah|iki|Ancient Nord Greatsword|000236A5|9
+silah|iki|Daedric Battleaxe|000139B4|9
+silah|iki|Daedric Greatsword|000139B7|9
+silah|iki|Daedric Warhammer|000139BA|9
+silah|iki|Dawnguard Warhammer|0200DD55|9
+silah|iki|Dragonbone Battleaxe|020113B7|9
+silah|iki|Dragonbone Greatsword|02014C9F|9
+silah|iki|Dragonbone Warhammer|02014C9E|9
+silah|iki|Dwarven Battleaxe|00013994|9
+silah|iki|Dwarven Greatsword|00013997|9
+silah|iki|Dwarven Warhammer|0001399A|9
+silah|iki|Ebony Battleaxe|000139AC|9
+silah|iki|Ebony Greatsword|000139AF|9
+silah|iki|Ebony Warhammer|000139B2|9
+silah|iki|Elven Battleaxe|0001399C|9
+silah|iki|Elven Greatsword|0001399F|9
+silah|iki|Elven Warhammer|000139A2|9
+silah|iki|Glass Battleaxe|000139A4|9
+silah|iki|Glass Greatsword|000139A7|9
+silah|iki|Glass Warhammer|000139AA|9
+silah|iki|Headsman's Axe|000BE25E|9
+silah|iki|Honed Ancient Nord Battle Axe|0005BF12|9
+silah|iki|Honed Ancient Nord Greatsword|0005BF13|9
+silah|iki|Iron Battleaxe|00013980|9
+silah|iki|Iron Greatsword|0001359D|9
+silah|iki|Iron Warhammer|00013981|9
+silah|iki|Nord Hero Battle Axe|00068C79|9
+silah|iki|Nord Hero Greatsword|000A3115|9
+silah|iki|Nordic Battleaxe|0401CDAD|9
+silah|iki|Nordic Greatsword|0401CDAF|9
+silah|iki|Nordic Warhammer|0401CDB3|9
+silah|iki|Orcish Battleaxe|0001398C|9
+silah|iki|Orcish Greatsword|0001398F|9
+silah|iki|Orcish Warhammer|00013992|9
+silah|iki|Silver Greatsword|0010C6FB|9
+silah|iki|Skyforge Steel Battleaxe|0009F25F|9
+silah|iki|Skyforge Steel Greatsword|0009F25E|9
+silah|iki|Stalhrim Battleaxe|0401CDB4|9
+silah|iki|Stalhrim Greatsword|0401CDB6|9
+silah|iki|Stalhrim Warhammer|0401CDBA|9
+silah|iki|Steel Battleaxe|00013984|9
+silah|iki|Steel Greatsword|00013987|9
+silah|iki|Steel Warhammer|0001398A|9
+silah|tek| Zahkrii Do Dovahkiin|0401BFEF|9
+silah|tek|Aetherium Crest|02014F0D|9
+silah|tek|Akaviri Sword|02014555|9
+silah|tek|Ancient Nord Sword|0002C66F|9
+silah|tek|Ancient Nord War Axe|0002C672|9
+silah|tek|Ancient Nordic Pickaxe|040206F2|9
+silah|tek|Blades Sword|0003AEB9|9
+silah|tek|Daedric Dagger|000139B6|9
+silah|tek|Daedric Mace|000139B8|9
+silah|tek|Daedric Sword|000139B9|9
+silah|tek|Daedric War Axe|000139B3|9
+silah|tek|Dawnguard War Axe|0200D098|9
+silah|tek|Dragonbone Dagger|02014FCB|9
+silah|tek|Dragonbone Mace|02014FCD|9
+silah|tek|Dragonbone Sword|02014FCE|9
+silah|tek|Dragonbone War Axe|02014FCF|9
+silah|tek|Dwarven Dagger|00013996|9
+silah|tek|Dwarven Mace|00013998|9
+silah|tek|Dwarven Sword|00013999|9
+silah|tek|Dwarven War Axe|00013993|9
+silah|tek|Ebony Dagger|000139AE|9
+silah|tek|Ebony Mace|000139B0|9
+silah|tek|Ebony Sword|000139B1|9
+silah|tek|Ebony War Axe|000139AB|9
+silah|tek|Elven Dagger|0001399E|9
+silah|tek|Elven Mace|000139A0|9
+silah|tek|Elven Sword|000139A1|9
+silah|tek|Elven War Axe|0001399B|9
+silah|tek|Falmer Sword|0002E6D1|9
+silah|tek|Falmer War Axe|000302CD|9
+silah|tek|Forsworn Axe|000CC829|9
+silah|tek|Forsworn Sword|000CADE9|9
+silah|tek|Giant Club|000461DA|9
+silah|tek|Glass Dagger|000139A6|9
+silah|tek|Glass Mace|000139A8|9
+silah|tek|Glass Sword|000139A9|9
+silah|tek|Glass War Axe|000139A3|9
+silah|tek|Hjalti's Sword|00068976|9
+silah|tek|Honed Ancient Nord Sword|0005BF14|9
+silah|tek|Honed Draugr War Axe|0005BF15|9
+silah|tek|Honed Falmer Sword|0006F6FF|9
+silah|tek|Honed Falmer War Axe|0006F700|9
+silah|tek|Horksbane|04026490|9
+silah|tek|Imperial Sword|000135B8|9
+silah|tek|Iron Dagger|0001397E|9
+silah|tek|Iron Mace|00013982|9
+silah|tek|Iron Sword|00012EB7|9
+silah|tek|Iron War Axe|00013790|9
+silah|tek|Nord Hero Sword|00068C7B|9
+silah|tek|Nord Hero War Axe|00068C63|9
+silah|tek|Nordic Dagger|0401CDAE|9
+silah|tek|Nordic Mace|0401CDB0|9
+silah|tek|Nordic Sword|0401CDB1|9
+silah|tek|Nordic War Axe|0401CDB2|9
+silah|tek|Orcish Dagger|0001398E|9
+silah|tek|Orcish Mace|00013990|9
+silah|tek|Orcish Sword|00013991|9
+silah|tek|Orcish War Axe|0001398B|9
+silah|tek|Pickaxe|000E3C16|9
+silah|tek|Prelate's Mace|0201681E|9
+silah|tek|Scimitar|0007A91A|9
+silah|tek|Silver Sword|0010AA19|9
+silah|tek|Skyforge Steel Dagger|0009F25D|9
+silah|tek|Skyforge Steel Sword|0009F25C|9
+silah|tek|Skyforge Steel War Axe|0009F260|9
+silah|tek|Stalhrim Dagger|0401CDB5|9
+silah|tek|Stalhrim Mace|0401CDB7|9
+silah|tek|Stalhrim Sword|0401CDB8|9
+silah|tek|Stalhrim War Axe|0401CDB9|9
+silah|tek|Steel Dagger|00013986|9
+silah|tek|Steel Mace|00013988|9
+silah|tek|Steel Sword|00013989|9
+silah|tek|Steel War Axe|00013983|9
+silah|tek|Wooden Sword|03004D91|9
+silah|yay|Ancient Nord Bow|000302CA|9
+silah|yay|Crossbow|02000801|9
+silah|yay|Daedric Bow|000139B5|9
+silah|yay|Dragonbone Bow|020176F1|9
+silah|yay|Dwarven Bow|00013995|9
+silah|yay|Dwarven Crossbow|0200B647|9
+silah|yay|Dwarven Sphere Crossbow|0007F6DF|9
+silah|yay|Ebony Bow|000139AD|9
+silah|yay|Elven Bow|0001399D|9
+silah|yay|Enhanced Crossbow|0200F19E|9
+silah|yay|Enhanced Dwarven Crossbow|0200F19F|9
+silah|yay|Forsworn Bow|000CEE9B|9
+silah|yay|Glass Bow|000139A5|9
+silah|yay|Hunting Bow|00013985|9
+silah|yay|Imperial Bow|00013841|9
+silah|yay|Long Bow|0003B562|9
+silah|yay|Nord Hero Bow|00068C57|9
+silah|yay|Nordic Bow|04026232|9
+silah|yay|Orcish Bow|0001398D|9
+silah|yay|Stalhrim Bow|04026231|9
+silah|yay|Supple Ancient Nord Bow|0005D179|9
+zirh|agir|Ancient Nord Armor|00018388|9
+zirh|agir|Ancient Nord Boots|00056A9D|9
+zirh|agir|Ancient Nord Gauntlets|00056B17|9
+zirh|agir|Ancient Nord Helmet|00056A9E|9
+zirh|agir|Banded Iron Armor|00013948|9
+zirh|agir|Blades Armor|0004B28B|9
+zirh|agir|Blades Boots|0004B288|9
+zirh|agir|Blades Gauntlets|0004B28D|9
+zirh|agir|Blades Helmet|0004B28F|9
+zirh|agir|Bonemold Armor|0401CD93|9
+zirh|agir|Bonemold Boots|0401CD92|9
+zirh|agir|Bonemold Gauntlets|0401CD94|9
+zirh|agir|Bonemold Guard Armor|04037564|9
+zirh|agir|Bonemold Helmet|0401CD95|9
+zirh|agir|Bonemold Pauldron Armor|04037563|9
+zirh|agir|Chitin Heavy Armor|0401CD8A|9
+zirh|agir|Chitin Heavy Boots|0401CD82|9
+zirh|agir|Chitin Heavy Gauntlets|0401CD8B|9
+zirh|agir|Chitin Heavy Helmet|0401CD8C|9
+zirh|agir|Cultist Mask|04037B88|9
+zirh|agir|Daedric Armor|0001396B|9
+zirh|agir|Daedric Boots|0001396A|9
+zirh|agir|Daedric Gauntlets|0001396C|9
+zirh|agir|Daedric Helmet|0001396D|9
+zirh|agir|Dawnguard Armor|020050C6|9
+zirh|agir|Dawnguard Boots|020050C5|9
+zirh|agir|Dawnguard Full Helmet|020050D0|9
+zirh|agir|Dawnguard Gauntlets|020050C7|9
+zirh|agir|Dawnguard Heavy Armor|0200F3F7|9
+zirh|agir|Dawnguard Heavy Boots|02014757|9
+zirh|agir|Dawnguard Heavy Gauntlets|02014758|9
+zirh|agir|Dawnguard Shield|020150B8|9
+zirh|agir|Dragonplate Armor|00013966|9
+zirh|agir|Dragonplate Boots|00013965|9
+zirh|agir|Dragonplate Gauntlets|00013967|9
+zirh|agir|Dragonplate Helmet|00013969|9
+zirh|agir|Dwarven Armor|0001394D|9
+zirh|agir|Dwarven Boots|0001394C|9
+zirh|agir|Dwarven Gauntlets|0001394E|9
+zirh|agir|Dwarven Helmet|0001394F|9
+zirh|agir|Ebony Armor|00013961|9
+zirh|agir|Ebony Boots|00013960|9
+zirh|agir|Ebony Gauntlets|00013962|9
+zirh|agir|Ebony Helmet|00013963|9
+zirh|agir|Execution Hood|0005A9DF|9
+zirh|agir|Falmer Hardened Armor|0200E8DE|9
+zirh|agir|Falmer Hardened Boots|0200E8DD|9
+zirh|agir|Falmer Hardened Gauntlets|0200E8DF|9
+zirh|agir|Falmer Hardened Helm|0200E8E0|9
+zirh|agir|Imperial Armor|000136D5|9
+zirh|agir|Imperial Boots|000136D6|9
+zirh|agir|Imperial Bracers|000136D4|9
+zirh|agir|Imperial Officer's Helmet|000136CF|9
+zirh|agir|Improved Bonemold Armor|0403AB26|9
+zirh|agir|Improved Bonemold Boots|0403AB25|9
+zirh|agir|Improved Bonemold Gauntlets|0403AB22|9
+zirh|agir|Improved Bonemold Helmet|0403AB23|9
+zirh|agir|Iron Armor|00012E49|9
+zirh|agir|Iron Boots|00012E4B|9
+zirh|agir|Iron Gauntlets|00012E46|9
+zirh|agir|Iron Helmet|00012E4D|9
+zirh|agir|Jagged Crown|000DA750|9
+zirh|agir|Nordic Carved Armor|0401CD97|9
+zirh|agir|Nordic Carved Boots|0401CD96|9
+zirh|agir|Nordic Carved Gauntlets|0401CD98|9
+zirh|agir|Nordic Carved Helmet|0401CD99|9
+zirh|agir|Orcish Armor|00013957|9
+zirh|agir|Orcish Boots|00013956|9
+zirh|agir|Orcish Gauntlets|00013958|9
+zirh|agir|Orcish Helmet|00013959|9
+zirh|agir|Stalhrim Armor|0401CD9F|9
+zirh|agir|Stalhrim Boots|0401CD9E|9
+zirh|agir|Stalhrim Gauntlets|0401CDA0|9
+zirh|agir|Stalhrim Helmet|0401CDA1|9
+zirh|agir|Steel Armor|00013952|9
+zirh|agir|Steel Cuffed Boots|00013951|9
+zirh|agir|Steel Helmet|00013954|9
+zirh|agir|Steel Horned Helmet|000F6F24|9
+zirh|agir|Steel Imperial Gauntlets|000F6F23|9
+zirh|agir|Steel Nordic Gauntlets|00013953|9
+zirh|agir|Steel Plate Armor|0001395C|9
+zirh|agir|Steel Plate Boots|0001395B|9
+zirh|agir|Steel Plate Gauntlets|0001395D|9
+zirh|agir|Steel Plate Helmet|0001395E|9
+zirh|agir|Steel Shin Boots|000F6F21|9
+zirh|agir|Wolf Armor|000CAE15|9
+zirh|agir|Wolf Boots|000CEE7C|9
+zirh|agir|Wolf Gauntlets|000CEE7E|9
+zirh|agir|Wolf Helmet|0004C3D0|9
+zirh|hafif|Ancient Falmer Boots|0200C815|9
+zirh|hafif|Ancient Falmer Cuirass|0200C816|9
+zirh|hafif|Ancient Falmer Gauntlets|0200C817|9
+zirh|hafif|Banded Iron Shield|0001394B|9
+zirh|hafif|Blades Shield|0004F912|9
+zirh|hafif|Bonemold Shield|04026234|9
+zirh|hafif|Chitin Armor|0401CD87|9
+zirh|hafif|Chitin Boots|0401CD86|9
+zirh|hafif|Chitin Bracers|0401CD88|9
+zirh|hafif|Chitin Helmet|0401CD89|9
+zirh|hafif|Chitin Shield|04026235|9
+zirh|hafif|Daedric Shield|0001396E|9
+zirh|hafif|Dawnguard Helmet|0201989E|9
+zirh|hafif|Dawnguard Rune Shield|02011BAF|9
+zirh|hafif|Dented Iron Shield|0403399C|9
+zirh|hafif|Dragonplate Shield|00013968|9
+zirh|hafif|Dragonscale Armor|0001393E|9
+zirh|hafif|Dragonscale Boots|0001393D|9
+zirh|hafif|Dragonscale Gauntlets|0001393F|9
+zirh|hafif|Dragonscale Helmet|00013940|9
+zirh|hafif|Dragonscale Shield|00013941|9
+zirh|hafif|Dwarven Shield|00013950|9
+zirh|hafif|Ebony Shield|00013964|9
+zirh|hafif|Elven Armor|000896A3|9
+zirh|hafif|Elven Boots|0001391A|9
+zirh|hafif|Elven Gauntlets|0001391C|9
+zirh|hafif|Elven Gilded Armor|0001392A|9
+zirh|hafif|Elven Helmet|0001391D|9
+zirh|hafif|Elven Light Armor|00105F12|9
+zirh|hafif|Elven Light Boots|00105F11|9
+zirh|hafif|Elven Light Gauntlets|00105F13|9
+zirh|hafif|Elven Light Helmet|00105F14|9
+zirh|hafif|Elven Shield|0001391E|9
+zirh|hafif|Falkreath Guard's Shield|000214ED|9
+zirh|hafif|Falmer Shield|0005C06C|9
+zirh|hafif|Family Shield|0003521F|9
+zirh|hafif|Forsworn Armor|000D8D50|9
+zirh|hafif|Forsworn Boots|000D8D4E|9
+zirh|hafif|Forsworn Gauntlets|000D8D55|9
+zirh|hafif|Forsworn Headdress|000D8D52|9
+zirh|hafif|Fur Boots|000A6D7F|9
+zirh|hafif|Fur Gauntlets|000A6D7D|9
+zirh|hafif|Glass Armor|00013939|9
+zirh|hafif|Glass Boots|00013938|9
+zirh|hafif|Glass Gauntlets|0001393A|9
+zirh|hafif|Glass Helmet|0001393B|9
+zirh|hafif|Glass Shield|0001393C|9
+zirh|hafif|Hide Armor|00013911|9
+zirh|hafif|Hide Boots|00013910|9
+zirh|hafif|Hide Bracers|00013912|9
+zirh|hafif|Hide Helmet|00013913|9
+zirh|hafif|Hide Shield|00013914|9
+zirh|hafif|Hjaalmarch Guard's Shield|000214EF|9
+zirh|hafif|Imperial Helmet|00013EDC|9
+zirh|hafif|Imperial Light Armor|00013ED9|9
+zirh|hafif|Imperial Light Boots|00013ED7|9
+zirh|hafif|Imperial Light Bracers|00013EDA|9
+zirh|hafif|Imperial Light Helmet|00013EDB|9
+zirh|hafif|Imperial Light Shield|00013AB2|9
+zirh|hafif|Imperial Shield|000135BA|9
+zirh|hafif|Improved Bonemold Shield|0403AB24|9
+zirh|hafif|Iron Shield|00012EB6|9
+zirh|hafif|Leather Armor|0003619E|9
+zirh|hafif|Leather Boots|00013920|9
+zirh|hafif|Leather Bracers|00013921|9
+zirh|hafif|Leather Helmet|00013922|9
+zirh|hafif|Markarth Guard's Shield|000214DC|9
+zirh|hafif|Morag Tong Armor|040292AC|9
+zirh|hafif|Morag Tong Boots|040292AB|9
+zirh|hafif|Morag Tong Bracers|040292AD|9
+zirh|hafif|Morag Tong Hood|040292AE|9
+zirh|hafif|Nordic Shield|04026236|9
+zirh|hafif|Orcish Shield|00013946|9
+zirh|hafif|Pale Guard's Shield|000214F7|9
+zirh|hafif|Penitus Oculatus Armor|000D3EA0|9
+zirh|hafif|Penitus Oculatus Boots|000D3EA7|9
+zirh|hafif|Penitus Oculatus Bracers|000D3EAB|9
+zirh|hafif|Penitus Oculatus Helmet|000D3EAA|9
+zirh|hafif|Riften Guard's Shield|000214BA|9
+zirh|hafif|Scaled Armor|0001B3A3|9
+zirh|hafif|Scaled Boots|0001B39F|9
+zirh|hafif|Scaled Bracers|0001B3A0|9
+zirh|hafif|Scaled Helmet|0001B3A1|9
+zirh|hafif|Scaled Horn Armor|0001B3A4|9
+zirh|hafif|Skaal Boots|04039112|9
+zirh|hafif|Skaal Coat|0403910E|9
+zirh|hafif|Skaal Gloves|04039110|9
+zirh|hafif|Skaal Hat|04039114|9
+zirh|hafif|Solitude Guard's Shield|000214F4|9
+zirh|hafif|Stalhrim Light Armor|0401CDA2|9
+zirh|hafif|Stalhrim Light Boots|0401CD7E|9
+zirh|hafif|Stalhrim Light Bracers|0401CDA5|9
+zirh|hafif|Stalhrim Light Helmet|0401CDA3|9
+zirh|hafif|Stalhrim Shield|04026237|9
+zirh|hafif|Steel Shield|00013955|9
+zirh|hafif|Stormcloak Cuirass|000A6D7B|9
+zirh|hafif|Stormcloak Helmet|000A6D79|9
+zirh|hafif|Stormcloak Officer Armor|0008697E|9
+zirh|hafif|Stormcloak Officer Boots|00086981|9
+zirh|hafif|Stormcloak Officer Bracers|00086983|9
+zirh|hafif|Stormcloak Officer Helmet|00086985|9
+zirh|hafif|Studded Armor|0001B3A2|9
+zirh|hafif|Studded Imperial Armor|00013ED8|9
+zirh|hafif|Vampire Armor|020142C7|9
+zirh|hafif|Vampire Boots|0200B5DE|9
+zirh|hafif|Vampire Gauntlets|0201A51F|9
+zirh|hafif|Whiterun Guard's Shield|000214E0|9
+zirh|hafif|Windhelm Guard's Shield|000214EB|9
+zirh|hafif|Winterhold Guard's Shield|000214F1|9
+buyu|kitap|Ash Rune|040177B5|1
+buyu|kitap|Ash Shell|040177AC|1
+buyu|kitap|Bane of the Undead|000DD647|1
+buyu|kitap|Banish Daedra|000A26EE|1
+buyu|kitap|Blizzard|000A270D|1
+buyu|kitap|Call To Arms|000A271B|1
+buyu|kitap|Calm|000A2711|1
+buyu|kitap|Candlelight|0009E2A7|1
+buyu|kitap|Chain Lightning|000A2708|1
+buyu|kitap|Circle Of Protection|000A2728|1
+buyu|kitap|Clairvoyance|000FF7D1|1
+buyu|kitap|Close Wounds|0010F64D|1
+buyu|kitap|Command Daedra|000A26F6|1
+buyu|kitap|Conjure Ash Guardian|0401AABA|1
+buyu|kitap|Conjure Ash Spawn|0401E2B1|1
+buyu|kitap|Conjure Boneman|020045B0|1
+buyu|kitap|Conjure Dremora Lord|0010FD60|1
+buyu|kitap|Conjure Familiar|0009E2AB|1
+buyu|kitap|Conjure Flame Atronach|000A26EC|1
+buyu|kitap|Conjure Frost Atronach|000A26EF|1
+buyu|kitap|Conjure Mistman|020045B1|1
+buyu|kitap|Conjure Seeker|04033C67|1
+buyu|kitap|Conjure Storm Atronach|000A26F0|1
+buyu|kitap|Conjure Wrathman|020045B2|1
+buyu|kitap|Courage|0009E2AD|1
+buyu|kitap|Dead Thrall|000A26F9|1
+buyu|kitap|Detect Life|000A26E7|1
+buyu|kitap|Detect Undead|000A26EA|1
+buyu|kitap|Dragonhide|000D2B4E|1
+buyu|kitap|Dread Zombie|000A26F7|1
+buyu|kitap|Ebonyflesh|000A26E9|1
+buyu|kitap|Expel Daedra|000A26F8|1
+buyu|kitap|Fast Healing|000A271D|1
+buyu|kitap|Fear|000A2712|1
+buyu|kitap|Fire Rune|000A2700|1
+buyu|kitap|Fire Storm|000A270C|1
+buyu|kitap|Fireball|000A2706|1
+buyu|kitap|Firebolt|000A26FD|1
+buyu|kitap|Flame Cloak|000A2703|1
+buyu|kitap|Flame Thrall|000A26FA|1
+buyu|kitap|Flames|0009CD51|1
+buyu|kitap|Frenzy|000A2714|1
+buyu|kitap|Frenzy Rune|040177BD|1
+buyu|kitap|Frost Cloak|000A2704|1
+buyu|kitap|Frost Rune|000A2701|1
+buyu|kitap|Frost Thrall|000A26FB|1
+buyu|kitap|Frostbite|0009CD52|1
+buyu|kitap|Fury|0009E2AC|1
+buyu|kitap|Grand Healing|000DD643|1
+buyu|kitap|Greater Ward|000A2722|1
+buyu|kitap|Guardian Circle|000FDE7B|1
+buyu|kitap|Harmony|000A271A|1
+buyu|kitap|Heal Other|000A2727|1
+buyu|kitap|Heal Undead|0200E8D6|1
+buyu|kitap|Healing|0009E2AF|1
+buyu|kitap|Healing Hands|000A271E|1
+buyu|kitap|Hysteria|000A271C|1
+buyu|kitap|Ice Spike|000A26FE|1
+buyu|kitap|Ice Storm|000A2707|1
+buyu|kitap|Icy Spear|0010F7F3|1
+buyu|kitap|Incinerate|0010F7F4|1
+buyu|kitap|Invisibility|000A2715|1
+buyu|kitap|Ironflesh|000A26E4|1
+buyu|kitap|Lesser Ward|0009E2AE|1
+buyu|kitap|Lightning Bolt|000A26FF|1
+buyu|kitap|Lightning Cloak|000A2705|1
+buyu|kitap|Lightning Rune|000A2702|1
+buyu|kitap|Lightning Storm|000A270E|1
+buyu|kitap|Magelight|000A26E2|1
+buyu|kitap|Mass Paralysis|000DD646|1
+buyu|kitap|Mayhem|000A2719|1
+buyu|kitap|Muffle|000A270F|1
+buyu|kitap|Necromantic Healing|0200E8D5|1
+buyu|kitap|Oakflesh|0009E2A8|1
+buyu|kitap|Pacify|000A2717|1
+buyu|kitap|Paralyze|000A26E8|1
+buyu|kitap|Poison Rune|04020685|1
+buyu|kitap|Raise Zombie|0009E2AA|1
+buyu|kitap|Rally|000A2713|1
+buyu|kitap|Reanimate Corpse|000A26EB|1
+buyu|kitap|Repel Lesser Undead|000A2725|1
+buyu|kitap|Repel Undead|000A2726|1
+buyu|kitap|Revenant|000A26F2|1
+buyu|kitap|Rout|000A2718|1
+buyu|kitap|Sparks|0009CD53|1
+buyu|kitap|Steadfast Ward|000A2720|1
+buyu|kitap|Stendarr's Aura|02003F4E|1
+buyu|kitap|Stoneflesh|000A26E3|1
+buyu|kitap|Storm Thrall|000A26FC|1
+buyu|kitap|Sun Fire|02003F51|1
+buyu|kitap|Telekinesis|000A26E5|1
+buyu|kitap|Thunderbolt|0010F7F5|1
+buyu|kitap|Transmute Mineral Ore|00109112|1
+buyu|kitap|Turn Greater Undead|000A2729|1
+buyu|kitap|Turn Lesser Undead|000A271F|1
+buyu|kitap|Turn Undead|000A2721|1
+buyu|kitap|Vampire's Bane|02003F4D|1
+buyu|kitap|Wall of Flames|000A2709|1
+buyu|kitap|Wall of Frost|000A270A|1
+buyu|kitap|Wall of Storms|000A270B|1
+buyu|kitap|Waterbreathing|000A26E6|1
+buyu|kitap|Whirlwind Cloak|040177AD|1
+yetenek|dovus|Archery|Marksman|100
+yetenek|dovus|Block|Block|100
+yetenek|dovus|Heavy Armor|HeavyArmor|100
+yetenek|dovus|One-Handed|OneHanded|100
+yetenek|dovus|Smithing|Smithing|100
+yetenek|dovus|Two-Handed|TwoHanded|100
+yetenek|gizli|Alchemy|Alchemy|100
+yetenek|gizli|Light Armor|LightArmor|100
+yetenek|gizli|Lockpicking|Lockpicking|100
+yetenek|gizli|Pickpocket|Pickpocket|100
+yetenek|gizli|Sneak|Sneak|100
+yetenek|gizli|Speech|Speechcraft|100
+yetenek|sihir|Alteration|Alteration|100
+yetenek|sihir|Conjuration|Conjuration|100
+yetenek|sihir|Destruction|Destruction|100
+yetenek|sihir|Enchanting|Enchanting|100
+yetenek|sihir|Illusion|Illusion|100
+yetenek|sihir|Restoration|Restoration|100

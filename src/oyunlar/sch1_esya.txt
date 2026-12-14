@@ -1,0 +1,216 @@
+urun|uurun|Cocaine|cocaine|20
+urun|uurun|Granddaddy Purple|granddaddypurple|20
+urun|uurun|Green Crack|greencrack|20
+urun|uurun|Meth|meth|20
+urun|uurun|OG Kush|ogkush|20
+urun|uurun|Shroom|shroom|20
+urun|uurun|Sour Diesel|sourdiesel|20
+malzeme|uham|Acid|acid|10
+malzeme|uham|Addy|addy|20
+malzeme|uham|Baby Blue (Liquid)|liquidbabyblue|10
+malzeme|uham|Banana|banana|20
+malzeme|uham|Battery|battery|20
+malzeme|uham|Biker Crank (Liquid)|liquidbikercrank|10
+malzeme|uham|Chili|chili|20
+malzeme|uham|Coca Leaf|cocaleaf|20
+malzeme|uham|Cocaine Base|cocainebase|20
+malzeme|uham|Cuke|cuke|20
+malzeme|uham|Donut|donut|20
+malzeme|uham|Energy Drink|energydrink|20
+malzeme|uham|Flu Medicine|flumedicine|20
+malzeme|uham|Gasoline|gasoline|20
+malzeme|uham|Glass (Liquid)|liquidglass|10
+malzeme|uham|High-Quality Pseudo|highqualitypseudo|10
+malzeme|uham|Horse Semen|horsesemen|20
+malzeme|uham|Iodine|iodine|20
+malzeme|uham|Low-Quality Pseudo|lowqualitypseudo|10
+malzeme|uham|Mega Bean|megabean|20
+malzeme|uham|Meth (Liquid)|liquidmeth|10
+malzeme|uham|Motor Oil|motoroil|20
+malzeme|uham|Mouth Wash|mouthwash|20
+malzeme|uham|Paracetamol|paracetamol|20
+malzeme|uham|Phosphorus|phosphorus|10
+malzeme|uham|Pseudo|pseudo|10
+malzeme|uham|Shroom Spawn|shroomspawn|10
+malzeme|uham|Spore Syringe|sporesyringe|10
+malzeme|uham|Viagor|viagor|20
+malzeme|upak|Baggie|baggie|20
+malzeme|upak|Brick|brick|10
+malzeme|upak|Jar|jar|20
+tarim|utar|Air Pot|airpot|10
+tarim|utar|Big Sprinkler|bigsprinkler|10
+tarim|utar|Coca Seed|cocaseed|10
+tarim|utar|Extra Long-Life Soil|extralonglifesoil|10
+tarim|utar|Fertilizer|fertilizer|10
+tarim|utar|Grain Bag|grainbag|10
+tarim|utar|Granddaddy Purple Seed|granddaddypurpleseed|10
+tarim|utar|Green Crack Seed|greencrackseed|10
+tarim|utar|Grow Tent|growtent|10
+tarim|utar|Long-Life Soil|longlifesoil|10
+tarim|utar|Moisture-Preserving Pot|moisturepreservingpot|10
+tarim|utar|Mushroom Bed|mushroombed|10
+tarim|utar|Mushroom Substrate|mushroomsubstrate|10
+tarim|utar|OG Kush Seed|ogkushseed|10
+tarim|utar|PGR|pgr|10
+tarim|utar|Plastic Pot|plasticpot|10
+tarim|utar|Pot Sprinkler|potsprinkler|10
+tarim|utar|Soil|soil|10
+tarim|utar|Soil Pourer|soilpourer|10
+tarim|utar|Sour Diesel Seed|sourdieselseed|10
+tarim|utar|Speed Grow|speedgrow|10
+alet|ualet|Cheap Skateboard|cheapskateboard|1
+alet|ualet|Cruiser|cruiser|1
+alet|ualet|Electric Plant Trimmers|electrictrimmers|1
+alet|ualet|Flashlight|flashlight|1
+alet|ualet|Golden Skateboard|goldenskateboard|1
+alet|ualet|Graffiti Cleaner|graffiticleaner|10
+alet|ualet|Lightweight Skateboard|lightweightskateboard|1
+alet|ualet|Offroad Skateboard|offroadskateboard|1
+alet|ualet|Plant Trimmers|trimmers|1
+alet|ualet|Skateboard|skateboard|1
+alet|ualet|Spray Bottle|spraybottle|1
+alet|ualet|Spray Paint|spraypaint|10
+alet|ualet|Trash Bag|trashbag|10
+alet|ualet|Trash Grabber|trashgrabber|1
+alet|ualet|Watering Can|wateringcan|1
+alet|umak|AC Unit|acunit|10
+alet|umak|Brick Press|brickpress|10
+alet|umak|Cauldron|cauldron|10
+alet|umak|Chemistry Station|chemistrystation|10
+alet|umak|Drying Rack|dryingrack|10
+alet|umak|Lab Oven|laboven|10
+alet|umak|Laundering Station|launderingstation|10
+alet|umak|Mixing Station|mixingstation|10
+alet|umak|Mixing Station Mk2|mixingstationmk2|10
+alet|umak|Mushroom Spawn Station|mushroomspawnstation|10
+alet|umak|Packaging Station|packagingstation|10
+alet|umak|Packaging Station Mk II|packagingstationmk2|10
+silah|usil|Baseball Bat|baseballbat|1
+silah|usil|Frying Pan|fryingpan|1
+silah|usil|Golden M1911|goldenm1911|1
+silah|usil|M1911|m1911|1
+silah|usil|M1911 Magazine|m1911mag|1
+silah|usil|Machete|machete|1
+silah|usil|Pump Shotgun|pumpshotgun|1
+silah|usil|Revolver|revolver|1
+silah|usil|Revolver Cylinder|revolvercylinder|1
+silah|usil|Shotgun Shell|shotgunshell|10
+esya|udek|Antique Wall Lamp|antiquewalllamp|10
+esya|udek|Artwork (Beach Day)|artworkbeachday|10
+esya|udek|Artwork (Lines)|artworklines|10
+esya|udek|Artwork (Menace)|artworkmenace|10
+esya|udek|Artwork (Millie)|artworkmillie|10
+esya|udek|Artwork (Offer)|artworkoffer|10
+esya|udek|Artwork (Rapscallion)|artworkrapscallion|10
+esya|udek|Black Rubber Mat (1x1)|blackrubbermat_1x1|20
+esya|udek|Black Rubber Mat (2x2)|blackrubbermat_2x2|20
+esya|udek|Black Rubber Mat (4x4)|blackrubbermat_4x4|20
+esya|udek|Brut du Gloop|brutdugloop|10
+esya|udek|Château La Peepee|chateaulapeepee|10
+esya|udek|Gold Bar|goldbar|10
+esya|udek|Metal Sign|metalsign|10
+esya|udek|Ol' Man Jimmy's|oldmanjimmys|10
+esya|udek|Persian Rug|persianrug|10
+esya|udek|Wooden Sign|woodensign|10
+esya|udep|Display Cabinet|displaycabinet|10
+esya|udep|Filing Cabinet|filingcabinet|10
+esya|udep|Huge Storage Closet|hugestoragecloset|10
+esya|udep|Large Storage Closet|largestoragecloset|10
+esya|udep|Large Storage Rack|largestoragerack|10
+esya|udep|Locker|locker|10
+esya|udep|Medium Storage Closet|mediumstoragecloset|10
+esya|udep|Medium Storage Rack|mediumstoragerack|10
+esya|udep|Safe|safe|10
+esya|udep|Small Storage Closet|smallstoragecloset|10
+esya|udep|Small Storage Rack|smallstoragerack|10
+esya|udep|Wall-Mounted Shelf|wallmountedshelf|10
+esya|uisik|Floor Lamp|floorlamp|10
+esya|uisik|Full Spectrum Grow Light|fullspectrumgrowlight|10
+esya|uisik|Halogen Grow Light|halogengrowlight|10
+esya|uisik|LED Grow Light|ledgrowlight|10
+esya|uisik|Modern Wall Lamp|modernwalllamp|10
+esya|umob|Bed|bed|10
+esya|umob|Coffee Table|coffeetable|10
+esya|umob|Conference Table|conferencetable|10
+esya|umob|Dumpster|dumpster|10
+esya|umob|Garbage Throne|garbagethrone|10
+esya|umob|Golden Toilet|goldentoilet|10
+esya|umob|Grandfather Clock|grandfatherclock|10
+esya|umob|Jukebox|jukebox|10
+esya|umob|Metal Square Table|metalsquaretable|10
+esya|umob|Plastic Table|plastictable|10
+esya|umob|Small Trash Can|smalltrashcan|10
+esya|umob|Suspension Rack|suspensionrack|10
+esya|umob|TV|TV|10
+esya|umob|Toilet (Pre-owned)|toilet|10
+esya|umob|Trash Can|trashcan|10
+esya|umob|Wall Clock|wallclock|10
+esya|umob|Wooden Square Table|woodsquaretable|10
+giyim|ugiy|Apron|apron|1
+giyim|ugiy|Aqua Tie-Dye Shirt|aquatiedyeshirt|1
+giyim|ugiy|Beanie|beanie|1
+giyim|ugiy|Beer Hat|beerhat|1
+giyim|ugiy|Belt|belt|1
+giyim|ugiy|Biker Jacket|bikerjacket|1
+giyim|ugiy|Blazer|blazer|1
+giyim|ugiy|Blue Tie|bluetie|1
+giyim|ugiy|Browline Glasses|browlineglasses|1
+giyim|ugiy|Brown Tie|browntie|1
+giyim|ugiy|Bucket Hat|buckethat|1
+giyim|ugiy|Button-Up Shirt|buttonup|1
+giyim|ugiy|Button-Up Shirt (Rolled)|rolledbuttonup|1
+giyim|ugiy|Cap|cap|1
+giyim|ugiy|Cargo Pants|cargopants|1
+giyim|ugiy|Chef Hat|chefhat|1
+giyim|ugiy|Collar Jacket|collarjacket|1
+giyim|ugiy|Combat Boots|combatboots|1
+giyim|ugiy|Cowboy Hat|cowboyhat|1
+giyim|ugiy|Dirty Tank Top|dirtytanktop|1
+giyim|ugiy|Dress Shoes|dressshoes|1
+giyim|ugiy|Fingerless Gloves|fingerlessgloves|1
+giyim|ugiy|Flannel Shirt|flannelshirt|1
+giyim|ugiy|Flat Cap|flatcap|1
+giyim|ugiy|Flats|flats|1
+giyim|ugiy|Gloves|gloves|1
+giyim|ugiy|Gold Aviators|goldaviators|1
+giyim|ugiy|Gold Chain|goldchain|1
+giyim|ugiy|Gold Watch|goldwatch|1
+giyim|ugiy|Green Tie|greentie|1
+giyim|ugiy|Heart Shades|heartshades|1
+giyim|ugiy|Hot Shirt|hotshirt|1
+giyim|ugiy|Jeans|jeans|1
+giyim|ugiy|Jet Helmet|jethelmet|1
+giyim|ugiy|Jorts|jorts|1
+giyim|ugiy|Leather Jacket|leatherjacket|1
+giyim|ugiy|Legend Sunglasses|legendsunglasses|1
+giyim|ugiy|Long Skirt|longskirt|1
+giyim|ugiy|Mesh Top|meshtop|1
+giyim|ugiy|Molerats Jersey|moleratsjersey|1
+giyim|ugiy|Mushroom Hat|mushroomhat|1
+giyim|ugiy|Overalls|overalls|1
+giyim|ugiy|Paisley Bandana|paisleybandana|1
+giyim|ugiy|Panzer Helmet|panzerhelmet|1
+giyim|ugiy|Porkpie Hat|porkpiehat|1
+giyim|ugiy|Purple Tie-Dye Shirt|purpletiedyeshirt|1
+giyim|ugiy|Rectangle Frame Glasses|rectangleframeglasses|1
+giyim|ugiy|Red Tie|redtie|1
+giyim|ugiy|Round Tinted Glasses|roundtintedglasses|1
+giyim|ugiy|Sandals|sandals|1
+giyim|ugiy|Saucepan|saucepan|1
+giyim|ugiy|Shutter Shades|shuttershades|1
+giyim|ugiy|Silver Aviators|silveraviators|1
+giyim|ugiy|Silver Chain|silverchain|1
+giyim|ugiy|Silver Watch|silverwatch|1
+giyim|ugiy|Skirt|skirt|1
+giyim|ugiy|Small Round Glasses|smallroundglasses|1
+giyim|ugiy|Sneakers|sneakers|1
+giyim|ugiy|Speed Dealer Shades|speeddealershades|1
+giyim|ugiy|Star Shades|starshades|1
+giyim|ugiy|T-Shirt|tshirt|1
+giyim|ugiy|Tactical Vest|tacticalvest|1
+giyim|ugiy|Trash Crown|trashcrown|1
+giyim|ugiy|Tube Top|tubetop|1
+giyim|ugiy|USA Bandana|usabandana|1
+giyim|ugiy|V-Neck Shirt|vneck|1
+giyim|ugiy|Vest|vest|1
+giyim|ugiy|Yellow Tie-Dye Shirt|yellowtiedyeshirt|1

@@ -67,6 +67,45 @@ public sealed class Hub {
 #if !TEK || TEK_NIV
     new Niv(),
 #endif
+#if !TEK || TEK_ST2
+    new St2(),
+#endif
+#if !TEK || TEK_DXMD
+    new Dxmd(),
+#endif
+#if !TEK || TEK_SH2
+    new Sh2(),
+#endif
+#if !TEK || TEK_ECHO
+    new Echo(),
+#endif
+#if !TEK || TEK_SKY
+    new Sky(),
+#endif
+#if !TEK || TEK_SOTR
+    new Sotr(),
+#endif
+#if !TEK || TEK_CP77
+    new Cp77(),
+#endif
+#if !TEK || TEK_MIL
+    new Mil(),
+#endif
+#if !TEK || TEK_IND
+    new Ind(),
+#endif
+#if !TEK || TEK_SIN
+    new Sin(),
+#endif
+#if !TEK || TEK_CTRL
+    new Ctrl(),
+#endif
+#if !TEK || TEK_REPO
+    new Repo(),
+#endif
+#if !TEK || TEK_SCH1
+    new Sch1(),
+#endif
   ];
   public readonly Pack[] Packs=All(); readonly object gate=new(); Pack? active; int n; volatile bool stop; public readonly bool Fake;
   public Pack? Active{get{lock(gate)return active;}} public bool Single=>Packs.Length==1;

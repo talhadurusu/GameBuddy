@@ -1,0 +1,200 @@
+mermi|5.45x39|5.45x39 PS|A545D
+mermi|5.45x39|5.45x39 PP (AP)|A545A
+mermi|5.45x39|5.45x39 MZHV-13 (HP)|A545E
+mermi|5.56x45|5.56x45 M885|A556D
+mermi|5.56x45|5.56x45 M995 (AP)|A556A
+mermi|5.56x45|5.56x45 HP|A556E
+mermi|5.56x45|5.56x45 MK 262|A556S
+mermi|7.62x39|7.62x39 PS|A762D
+mermi|7.62x39|7.62x39 BZ (AP)|A762A
+mermi|7.62x39|7.62x39 LAN (HP)|A762E
+mermi|9x39|9x39 PA|A939D
+mermi|9x39|9x39 SP-6 (AP)|A939A
+mermi|9x39|9x39 PPE (HP)|A939E
+mermi|9x39|9x39 SP-5|A939S
+mermi|.308|.308 W|A762NATOD
+mermi|.308|.308 AP|A762NATOA
+mermi|.308|.308 Match|A762NATOS
+mermi|7.62x54R|7.62x54 LPS|A762SniperD
+mermi|7.62x54R|7.62x54 B-32 (AP)|A762SniperA
+mermi|7.62x54R|7.62x54 7N1|A762SniperS
+mermi|.45|.45 ACP FMJ|A045D
+mermi|.45|.45 ACP AP|A045A
+mermi|.45|.45 ACP HP|A045E
+mermi|9mm|9x18 PST|A918D
+mermi|9mm|9x18 RG028 (AP)|A918A
+mermi|9mm|9x19 FMJ|A919D
+mermi|9mm|9x19 +P (AP)|A919A
+mermi|12|12x70 Buckshot|A012D
+mermi|12|12x76 Slug|A012A
+mermi|12|12x76 Expanding Dart|A012E
+mermi|ozel|Gauss Cartridge|AGA
+mermi|ozel|HEDP|AHEDP
+mermi|ozel|VOG-25|AVOG
+mermi|ozel|PG-7V|APG7V
+sarf|saglik|Medkit|Medkit
+sarf|saglik|Army Medkit|ArmyMedkit
+sarf|saglik|Scientific Medkit|EcoMedkit
+sarf|saglik|Bandage|Bandage
+sarf|saglik|Vinca|Cinnamon
+sarf|ilac|Anti-Radiation Drugs|AntiRad
+sarf|ilac|Psi-Block|PSYBlocker
+sarf|ilac|Hercules|Hercules
+sarf|yemek|Bread|Bread
+sarf|yemek|Sausage|Sausage
+sarf|yemek|Canned Food|CannedFood
+sarf|yemek|Condensed Milk|Milk
+sarf|icecek|Water|Water
+sarf|icecek|NON STOP Energy Drink|Energetic
+sarf|icecek|Beer|Beer
+sarf|icecek|Cossacks Vodka|Vodka
+sarf|bomba|RGD-5|GrenadeRGD5
+sarf|bomba|F-1|GrenadeF1
+silah|taarruz|AKM-74S|GunAK74_ST
+silah|taarruz|AKM-74U|GunAKU_PP
+silah|taarruz|GP37|GunG37_ST
+silah|taarruz|AS Lavina|GunLavina_ST
+silah|taarruz|Kharod|GunKharod_ST
+silah|taarruz|AR416|GunM16_ST
+silah|taarruz|Fora-221|GunFora_ST
+silah|taarruz|Grom S-14|GunGrim_ST
+silah|taarruz|Dnipro|GunDnipro_ST
+silah|taarruz|RPM-74|GunPKP_MG
+silah|tabanca|APSB|GunAPB_HG
+silah|tabanca|PTM|GunPM_HG
+silah|tabanca|UDP Compact|GunUDP_HG
+silah|tabanca|Rhino|GunRhino_HG
+silah|tabanca|Kora-1911|GunKora_HG
+silah|hafif|Bucket S-2|GunBucket_PP
+silah|hafif|Integral-A|GunIntegral_PP
+silah|hafif|M10 Gordon|GunM10_HG
+silah|hafif|Zubr-19|GunZubr_PP
+silah|hafif|Viper-5|GunViper_PP
+silah|pompali|Boomstick|GunObrez_SG
+silah|pompali|TOZ-34|GunTOZ_SG
+silah|pompali|Saiga D-12|GunD12_SG
+silah|pompali|M860 Cracker|GunM860_SG
+silah|pompali|SPSA-14|GunSPSA_SG
+silah|pompali|RAM-2|GunRam2_SG
+silah|keskin|Mark I EMR|GunMark_SP
+silah|keskin|VS Vintar|GunGvintar_ST
+silah|keskin|M701 Super|GunM701_SP
+silah|keskin|SVDM-2|GunSVDM_SP
+silah|keskin|SVU-MK S-3|GunSVU_SP
+silah|keskin|Three Line Rifle|GunThreeLine_SP
+silah|agir|Gauss Gun|GunGauss_SP
+silah|agir|RPG-7U|GunRpg7_GL
+zirh|zirh|Leather Jacket|Jemmy_Neutral_Armor
+zirh|zirh|Debut Suit|Newbee_Neutral_Armor
+zirh|zirh|Sunrise Suit|Zorya_Neutral_Armor
+zirh|zirh|OZK Explorer's Suit|Nasos_Neutral_Armor
+zirh|zirh|SEVA Suit|SEVA_Neutral_Armor
+zirh|zirh|Mercenary Suit|Light_Mercenaries_Armor
+zirh|zirh|Marauder Suit|Middle_Bandit_Armor
+zirh|zirh|Armored Bandit Jacket|Jacket_Bandit_Armor
+zirh|zirh|Recruit Suit|Rook_Dolg_Armor
+zirh|zirh|PSZ-5D Universal Protection|Battle_Dolg_Armor
+zirh|zirh|PSZ-9D Duty Armor|Heavy_Dolg_Armor
+zirh|zirh|SEVA-D Suit|SEVA_Dolg_Armor
+zirh|zirh|Wind of Freedom Suit|Rook_Svoboda_Armor
+zirh|zirh|PSZ-5V Guardian of Freedom|Battle_Svoboda_Armor
+zirh|zirh|SEVA-V Suit|SEVA_Svoboda_Armor
+zirh|zirh|PSZ-9N WolfHound|Heavy_Mercenaries_Armor
+zirh|zirh|PSZ-7 Military Armor|Default_Military_Armor
+zirh|zirh|Berill-5M Armored Suit|Heavy2_Military_Armor
+zirh|zirh|Zircon Suit|Battle_Monolith_Armor
+zirh|zirh|Corundum Suit|HeavyAnomaly_Monolith_Armor
+zirh|zirh|PSZ-5I Hawk|Battle_Spark_Armor
+zirh|zirh|PSZ-9I Falcon|HeavyBattle_Spark_Armor
+zirh|zirh|SEVA-I Suit|SEVA_Spark_Armor
+zirh|zirh|SSP-100I Survey|HeavyAnomaly_Spark_Armor
+zirh|zirh|PSZ-20W Convoy|Battle_Varta_Armor
+zirh|bilim|SSP-99 Ecologist|Anomaly_Scientific_Armor
+zirh|bilim|SSP-100 Discovery|HeavyAnomaly_Scientific_Armor
+zirh|exo|Exoskeleton|Exoskeleton_Neutral_Armor
+zirh|exo|Cuirass Exoskeleton|Exoskeleton_Dolg_Armor
+zirh|exo|Liberty Exoskeleton|Exoskeleton_Svoboda_Armor
+zirh|exo|Brummbar Exoskeleton|Exoskeleton_Mercenaries_Armor
+zirh|exo|Diamond Exoskeleton|Exoskeleton_Monolith_Armor
+zirh|exo|Operator Exoskeleton|BattleExoskeleton_Varta_Armor
+zirh|exo|Shield of Duty Exosuit|HeavyExoskeleton_Dolg_Armor
+zirh|exo|Bulwark Exosuit|HeavyExoskeleton_Svoboda_Armor
+zirh|exo|Ruby Exosuit|HeavyExoskeleton_Monolith_Armor
+zirh|kask|Sphere M20 Helmet|Heavy_Duty_Helmet
+zirh|kask|Tactical Helmet|Heavy_Military_Helmet
+zirh|kask|Ballistic Helmet|Battle_Military_Helmet
+zirh|kask|Mask-1 Helmet|Heavy_Svoboda_Helmet
+zirh|kask|PA-7 Gas Mask|Light_Mercenaries_Helmet
+zirh|kask|PA-10 Gas Mask|Light_Military_Helmet
+zirh|kask|Aurora Gas Mask|Light_Duty_Helmet
+zirh|kask|Optician Gas Mask|Light_Neutral_Helmet
+zirh|kask|PG-4 FaceHugger Gas Mask|Light_Bandit_Helmet
+zirh|kask|AeroProtection Gas Mask|Heavy_Varta_Helmet
+artefakt|dedektor|Echo|Echo
+artefakt|dedektor|Bear|Bear
+artefakt|dedektor|Hilka|Gilka
+artefakt|dedektor|Veles|Veles
+artefakt|elektrik|Battery|EArtifactBattery
+artefakt|elektrik|Chocolate Bar|EArtifactChocolate
+artefakt|elektrik|Flash|EArtifactFlash
+artefakt|elektrik|Harp|EArtifactCloud
+artefakt|elektrik|Rat King|EArtifactWorm
+artefakt|elektrik|Sapphire|EArtifactJellyFish
+artefakt|elektrik|Shell|EArtifactDummy
+artefakt|elektrik|Shop Class|EArtifactTow
+artefakt|elektrik|Snowflake|EArtifactSnowflake
+artefakt|elektrik|Sparkler|EArtifactSparkler
+artefakt|elektrik|Lantern|EArtifactThunderHedgehog
+artefakt|elektrik|Moonlight|EArtifactMoonlight
+artefakt|elektrik|Soul|EArtifactSoul
+artefakt|elektrik|Starfish|EArtifactRazor
+artefakt|elektrik|Glare|EArtifactAtom
+artefakt|ates|Cavity|FArtifactGlass
+artefakt|ates|Crystal|FArtifactCrystal
+artefakt|ates|Droplets|FArtifactDrops
+artefakt|ates|Eye|FArtifactEye
+artefakt|ates|Fireball|FArtifactFireBall
+artefakt|ates|Flaw|FArtifactBakedBolts
+artefakt|ates|Lyre|FArtifactResin
+artefakt|ates|Magma|FArtifactHellishHedgehog
+artefakt|ates|Spinner|FArtifactBurntHunk
+artefakt|ates|Steak|FArtifactSteak
+artefakt|ates|Dead Sponge|FArtifactDeadSponge
+artefakt|ates|Mama's Beads|FArtifactMomsBeads
+artefakt|ates|Plasma|FArtifactPlasma
+artefakt|ates|Torch|FArtifactCore
+artefakt|ates|Meat Lighter|FArtifactFireworks
+artefakt|ates|Petal|FArtifactCandle
+artefakt|yercekimi|Crown|GArtifactGraphiteBlock
+artefakt|yercekimi|Goldfish|GArtifactGoldFish
+artefakt|yercekimi|Gravi|GArtifactGravy
+artefakt|yercekimi|Jellyfish|GArtifactLandSlug
+artefakt|yercekimi|Pebble|GArtifactPlane
+artefakt|yercekimi|Rosin|GArtifactTrunk
+artefakt|yercekimi|Stone Blood|GArtifactBloodStone
+artefakt|yercekimi|Stone Heart|GArtifactStoneDrop
+artefakt|yercekimi|Whirlwind|GArtifactSponge
+artefakt|yercekimi|Wrenched|GArtifactWrenched
+artefakt|yercekimi|Broken Rock|GArtifactSplitStone
+artefakt|yercekimi|Flower Bud|GArtifactBud
+artefakt|yercekimi|Flytrap|GArtifactHedgehog
+artefakt|yercekimi|Spring|GArtifactSpring
+artefakt|yercekimi|Magic Cube|GArtifactRubiksCube
+artefakt|yercekimi|Night Star|GArtifactNightStar
+artefakt|kimyasal|Crust|CArtifactCottonWool
+artefakt|kimyasal|Crystal Thorn|CArtifactCrystalThorn
+artefakt|kimyasal|Horn|CArtifactBung
+artefakt|kimyasal|Meat Chunk|CArtifactChunkMeat
+artefakt|kimyasal|Mica|CArtifactMica
+artefakt|kimyasal|Mold|CArtifactKryptonite
+artefakt|kimyasal|Slime|CArtifactSlime
+artefakt|kimyasal|Slug|CArtifactSlug
+artefakt|kimyasal|Thorn|CArtifactThorn
+artefakt|kimyasal|Bubble|CArtifactBubble
+artefakt|kimyasal|Ciliate|CArtifactPlasticine
+artefakt|kimyasal|Kolobok|CArtifactBun
+artefakt|kimyasal|Tourist's Breakfast|CArtifactRosin
+artefakt|kimyasal|Urchin|CArtifactEchinus
+artefakt|kimyasal|Devil's Mushroom|CArtifactDevilsMushroom
+artefakt|kimyasal|Pellicle|CArtifactPellicle
+artefakt|kimyasal|Skipjack|CArtifactBouncyBall

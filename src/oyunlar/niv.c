@@ -97,7 +97,7 @@ static void tick(void){ static DWORD next,since; static int n; if(!S)return; S->
   if(S->cal!=1){ if(S->cal==2||(int)(now-next)<0)return; next=now+1500; int r=resolve(); if(r<0)S->cal=2; if(r>0)S->cal=1; return; }
   if(!player()){ if(S->ready)LOG("menu ya da yukleme"); S->ready=0;S->can=0;since=0;keep=-1;lastInv=0; return; }
   void*nat=RD(inv,0x10,void*); if(inv!=lastInv||nat!=lastNat){ lastInv=inv;lastNat=nat;keep=-1;since=0;S->ready=0; } // baska kayit: onceki paranin izi kalmasin
-  if(!since)since=now|1; if(now-since<1500)return; // oyun kayit degerlerini yerlestirsin
+  if(!since)since=now?now:1; if(now-since<1500)return; // oyun kayit degerlerini yerlestirsin
   hold(); S->day=sInt(sDay);S->hour=sInt(sHour);S->min=sInt(sMin); if(!S->ready||++n%6==0)slow(); u32 t=0; for(int i=0;i<T_COUNT;i++)t|=tog[i]?1u<<i:0; S->tog=t;S->speed=speed;
   if(!S->ready){ LOG("kayit yuklendi: para=%d enerji=%.2f/%.2f gun=%d %02d:%02d ilham=%d hileler=%x",S->cents,S->en,S->enMax,S->day,S->hour,S->min,S->insp,S->can); for(int i=0;i<6;i++)LOG("  %s: seviye %d xp %.1f",SK[i],S->lv[i],S->xp[i]); S->ready=1; } }
 

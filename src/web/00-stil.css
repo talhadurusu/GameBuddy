@@ -80,3 +80,5 @@ ol{padding-left:20px;color:var(--mute);line-height:1.75;margin:10px 0 16px}
 #cs{position:absolute;right:20px;bottom:calc(18px + env(safe-area-inset-bottom));font-size:13px;color:#fff;background:#0007;padding:6px 12px;border-radius:14px}
 .c-tow2{--cf:Bahnschrift,"Roboto Condensed","Arial Narrow",sans-serif;--cs:condensed;--ci:#F6EBD3;--cl:1px;--csh:0 4px 30px #0B1518}.c-mec{--cf:Bahnschrift,"Segoe UI",system-ui,sans-serif;--cs:normal;--ci:#14171A;--cl:-1px;--csh:0 0 26px #fff,0 0 8px #fff}
 @media(max-width:759px){#app{grid-template-columns:minmax(0,1fr)}:root:not([data-g=""]) #brand{display:none}:root[data-g=""] #status{display:none}:root[data-g=""] #brand{display:flex}.h.g-tow2{padding:16px 18px}#ct{top:68%}}
+.keyc{display:flex;align-items:center;gap:14px;margin-bottom:14px}.keyc svg{width:26px;height:26px;flex:none;color:var(--go)}.keyc .kt{flex:1;min-width:0}.keyc .num{width:72px;flex:none}.keyc .btn{flex:none;min-width:84px}
+@media(max-width:640px){.keyc{flex-wrap:wrap}.keyc .kt{flex:1 1 70%}.keyc .num{width:90px}.keyc .btn{flex:1}}

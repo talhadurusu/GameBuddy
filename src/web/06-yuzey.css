@@ -36,4 +36,4 @@ nav button:hover svg{transform:none}
 @media(max-width:759px){#app{grid-template:calc(52px + env(safe-area-inset-top)) 1fr calc(66px + env(safe-area-inset-bottom))/minmax(0,1fr)}#brand{width:auto}#bar{padding:env(safe-area-inset-top) 12px 0 16px}#status{padding:0 10px}nav button{border-radius:15px}#navi{border-radius:15px;box-shadow:inset 0 0 0 1px var(--hair)}#navi:before{display:none}nav{box-shadow:0 -1px 0 var(--hair)}.tile{min-height:70px;padding:12px 14px}.card{padding:16px}}
 @media(min-width:760px){.step{grid-template-columns:minmax(0,1fr) 38px 78px 38px 76px;gap:6px}}
 /* dort kartus yan yana sigsin */
-@media(min-width:1040px){#lib{grid-template-columns:repeat(4,minmax(0,206px));gap:22px 18px}}
+@media(min-width:1040px){#lib{grid-template-columns:repeat(5,minmax(0,206px));gap:22px 14px}}

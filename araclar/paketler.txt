@@ -1,0 +1,17 @@
+tow2|TOW2Trainer|The Outer Worlds 2|tow2.dll
+mec|MirrorsEdgeTrainer|Mirrors Edge Catalyst|
+wit3|Witcher3Trainer|The Witcher 3|
+niv|NivalisTrainer|Nivalis Nights|niv.dll
+st2|Stalker2Trainer|STALKER 2|st2.dll
+dxmd|DeusExMDTrainer|Deus Ex Mankind Divided|
+sh2|SilentHill2Trainer|Silent Hill 2|ue.dll
+echo|EchoesTrainer|Echoes of the End|ue.dll
+sky|SkyrimTrainer|Skyrim Special Edition|cagir.dll
+sotr|TombRaiderTrainer|Shadow of the Tomb Raider|
+cp77|CyberpunkTrainer|Cyberpunk 2077|cagir.dll
+mil|MilitsionerTrainer|Militsioner|ue.dll
+ind|Industria2Trainer|INDUSTRIA 2|ue.dll
+sin|SinSpireTrainer|Sin Spire|ue.dll
+ctrl|ControlResonantTrainer|CONTROL Resonant|
+repo|RepoTrainer|R.E.P.O.|cagir.dll
+sch1|ScheduleITrainer|Schedule I|cagir.dll

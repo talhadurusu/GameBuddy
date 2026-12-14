@@ -130,9 +130,13 @@ static void snapshot(void){ if(!S)return; S->beat++;
 
 // --- esya verme: sinifi oyunun kendi yukleyicisiyle yukle, envantere koy, adedi okuyup dogrula
 static int itemCount(void*c){ struct{void*w,*c;int r,x;}q={pawn(),c,0,0}; return stat(F_ITCNT,&q)?q.r:-1; }
-static int giveItem(int a0){ int i=a0&0xffff,kac=a0>>16; if(kac<1||kac>1000)kac=1; if(i<0||i>=(int)(sizeof ITEMS/sizeof*ITEMS)||!fn[F_GIVEIT]||!fn[F_ITCNT]||!fn[F_LOADC]||!fn[F_TONAME])return 0;
-  wchar_t a[200]; swprintf(a,200,L"%ls_C",wcsrchr(ITEMS[i],L'/')+1);
-  void*c=loadClass(toName(ITEMS[i]),toName(a)); if(!c){ LOG("esya yuklenemedi: %ls",a); return 0; }
+// sandik anahtari (Advanced Decryption Key) esya listesinde degil, kendi komutu var (28)
+#define ANAHTAR L"/Game/Blueprints/Item/Collectibles/Collectible_ED_LockboxKey"
+static int givePath(const wchar_t*yol,int kac);
+static int giveItem(int a0){ int i=a0&0xffff,kac=a0>>16; if(kac<1||kac>1000)kac=1; if(i<0||i>=(int)(sizeof ITEMS/sizeof*ITEMS))return 0; return givePath(ITEMS[i],kac); }
+static int givePath(const wchar_t*yol,int kac){ if(!fn[F_GIVEIT]||!fn[F_ITCNT]||!fn[F_LOADC]||!fn[F_TONAME])return 0;
+  wchar_t a[200]; swprintf(a,200,L"%ls_C",wcsrchr(yol,L'/')+1);
+  void*c=loadClass(toName(yol),toName(a)); if(!c){ LOG("esya yuklenemedi: %ls",a); return 0; }
   int once=itemCount(c); struct{void*c;int n;u8 bildir,ses,x[2];}g={c,kac,1,1}; if(!stat(F_GIVEIT,&g))return 0;
   int sonra=itemCount(c); LOG("esya %ls: adet %d -> %d",a,once,sonra); return sonra>once?2:1; }
 
@@ -160,6 +164,7 @@ static INT_PTR cmd(int c,int a){
    case 24: tTTD=a!=0; return fn[F_TTDADJ]&&fn[F_TTDGET]&&fn[F_TTDMAX];
    case 25: tStam=a!=0; return fn[F_STREP]&&fn[F_STGET]&&fn[F_STMAX];
    case 26: return giveItem(a);
+   case 28: return a<1||a>50?0:givePath(ANAHTAR,a);
    case 27: if(a){ tInv=setInv(1); return tInv; } tInv=0; return setInv(0);
    case 23: tMin=a>0?a:0; return setPseudo(a>0);
    case 21: tAmmo=a; return setAmmo(a);
@@ -176,7 +181,7 @@ static LRESULT CALLBACK proc(HWND h,UINT m,WPARAM w,LPARAM l){
 static BOOL CALLBACK ew(HWND h,LPARAM l){DWORD p;GetWindowThreadProcessId(h,&p);wchar_t c[64];GetClassNameW(h,c,64); if(p==GetCurrentProcessId()&&!wcscmp(c,L"UnrealWindow")&&IsWindowVisible(h)){hwnd=h;return 0;}return 1;}
 static DWORD WINAPI mainT(void*x){ wchar_t f[600]; GetModuleFileNameW(self,f,560); wchar_t*s=wcsrchr(f,L'\\'); wcscpy(s+1,L"trainer.log"); lg=_wfopen(f,L"w");
   msgId=RegisterWindowMessageW(L"TOW2Trainer.Cmd"); LOG("basladi");
-  {wchar_t mn[64]; swprintf(mn,64,L"Local\\TOW2Trainer.%lu",GetCurrentProcessId()); HANDLE mh=CreateFileMappingW(INVALID_HANDLE_VALUE,0,PAGE_READWRITE,0,4096,mn); S=mh?MapViewOfFile(mh,FILE_MAP_WRITE,0,0,4096):0; if(S){memset(S,0,sizeof*S);S->magic=0x32574F54;S->ver=8;}}
+  {wchar_t mn[64]; swprintf(mn,64,L"Local\\TOW2Trainer.%lu",GetCurrentProcessId()); HANDLE mh=CreateFileMappingW(INVALID_HANDLE_VALUE,0,PAGE_READWRITE,0,4096,mn); S=mh?MapViewOfFile(mh,FILE_MAP_WRITE,0,0,4096):0; if(S){memset(S,0,sizeof*S);S->magic=0x32574F54;S->ver=9;}}
   if(!initStatic()){LOG("HATA: oyun surumu taninmadi"); if(S)S->cal=2; return 0;}
   while(!hwnd){EnumWindows(ew,0);Sleep(300);}
   while(*gObjects==0||numObj()<20000)Sleep(300);

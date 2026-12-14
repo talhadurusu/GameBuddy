@@ -1,0 +1,32 @@
+temel|lbitki|Healing Herbs|727855131|500
+temel|lbitki|Mushrooms|1289569095|500
+temel|lbitki|Perception Plants|3694777713|500
+temel|lbitki|Endurance Plants|2245952280|500
+temel|lmal|Hardwood|516527174|500
+temel|lmal|Feathers|2432172444|500
+temel|lmal|Cloth|1300392505|500
+temel|lmal|Hide|1596518693|500
+temel|lmal|Oil|4200616012|500
+temel|lmal|Black Powder|1782580373|500
+temel|lmal|Salvage|1033584926|500
+nadir|nadir|Gold Ore|3720515647|500
+nadir|nadir|Jade|3723106741|500
+nadir|nadir|Jaguar Hide|385665748|500
+nadir|nadir|Black Jaguar Hide|3392429731|500
+nadir|nadir|Black Maned Wolf Hide|2151112|500
+nadir|nadir|Albino Capybara Hide|1655712855|500
+nadir|nadir|Harpy Eagle Feather|3719951946|500
+nadir|nadir|Andean Condor Feather|4168801888|500
+nadir|nadir|Precious Venom|1868792356|500
+nadir|nadir|Exotic Poison|319365280|500
+nadir|nadir|Gold Pieces|3546776335|500
+mermi|okm|Arrows|2288237209|500
+mermi|okm|Fire Arrows|1410284630|500
+mermi|okm|Fear Arrows|1925989946|500
+mermi|okm|Lure Trap Arrows|3252933994|500
+mermi|kur|Pistol Ammo|3056299628|500
+mermi|kur|Rifle Ammo|1548887417|500
+mermi|kur|Shotgun Ammo|2721112983|500
+mermi|kur|Flares|27303862|500
+mermi|kur|Concussive Shells|192731187|500
+mermi|kur|Grenades|4099948431|500

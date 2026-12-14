@@ -1,0 +1,11 @@
+mermi|e_ammo|Handgun Ammo|HandgunAmmo|200
+mermi|e_ammo|Shotgun Shells|ShotgunAmmo|200
+mermi|e_ammo|Rifle Rounds|RifleAmmo|200
+sarf|e_heal|Health Drink|HealthDrink|99
+sarf|e_heal|Syringe|Syringe|99
+silah|e_gun|Handgun|Pistol|1
+silah|e_gun|Shotgun|Shotgun|1
+silah|e_gun|Hunting Rifle|Rifle|1
+silah|e_melee|Wooden Plank|WoodenPlank|1
+silah|e_melee|Steel Pipe|IronPipe|1
+silah|e_melee|Chainsaw|Chainsaw|1
