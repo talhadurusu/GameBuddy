@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>SurrounDead Trainer</Ad>
+    <Dosya>SurrounDeadTrainer</Dosya>
+    <Klasor>SurrounDead</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

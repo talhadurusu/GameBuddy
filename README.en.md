@@ -1,4 +1,4 @@
-![GameBuddy: the all-in-one trainer for 17 games](docs/gorsel/en/afis.webp)
+![GameBuddy: the all-in-one trainer for 19 games](docs/gorsel/en/afis.webp)
 
 # GameBuddy
 
@@ -40,6 +40,7 @@ GameBuddy is a Windows app that lets you use cheats in single-player games. Unli
   <img src="docs/gorsel/oyun-sh2.webp" width="132" alt="Silent Hill 2">
   <img src="docs/gorsel/oyun-repo.webp" width="132" alt="R.E.P.O.">
   <img src="docs/gorsel/oyun-ind.webp" width="132" alt="INDUSTRIA 2 (Playtest)">
+  <img src="docs/gorsel/oyun-sd.webp" width="132" alt="SurrounDead">
 </p>
 
 **Simulation**
@@ -47,6 +48,7 @@ GameBuddy is a Windows app that lets you use cheats in single-player games. Unli
 <p>
   <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
+  <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
 </p>
 
 The games are not included; the game you want to play must be installed on your PC.

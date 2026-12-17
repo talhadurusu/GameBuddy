@@ -25,6 +25,8 @@ public sealed class Hub {
     ("ctrl",()=>new Ctrl()),
     ("repo",()=>new Repo()),
     ("sch1",()=>new Sch1()),
+    ("tbg",()=>new Tbg()),
+    ("sd",()=>new Sd()),
   ];
 
     /// Tek oyunluk surumde o oyunun kimligi (GameBuddy.csproj yazar), yoksa null

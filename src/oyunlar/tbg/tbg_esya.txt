@@ -1,0 +1,99 @@
+silah|e_bmel|Bat|Bat|3
+silah|e_bmel|Crowbar|Crowbar|3
+silah|e_bmel|Knife|Knife|3
+silah|e_bmel|Knuckleduster|Knuckleduster|3
+silah|e_bmel|Gold Knuckleduster|Gold Knuckleduster|3
+silah|e_bgun|Colt|Colt|3
+silah|e_bgun|Revolver|Revolver|3
+silah|e_bgun|Desert Eagle|Desert Eagle|3
+silah|e_bgun|Gold Desert Eagle|Gold Desert Eagle|3
+silah|e_bgun|Thompson|Thompson|3
+silah|e_bgun|AK-47|AK-47|3
+silah|e_bgun|Gold AK-47|Gold AK-47|3
+silah|e_bgun|M4A1|M4A1|3
+zirh|e_barm|Body Armor|Body Armor|3
+zirh|e_bcha|Aviators|PassiveAviators|1
+zirh|e_bcha|Black Die|PassiveBlackDie|1
+zirh|e_bcha|Boxing Charm|PassiveBoxingCharm|1
+zirh|e_bcha|Cigarette Case|PassiveCigaretteCase|1
+zirh|e_bcha|Compass|PassiveCompass|1
+zirh|e_bcha|Deepwater Charm|PassiveDeepwaterCharm|1
+zirh|e_bcha|Elephant|PassiveElephant|1
+zirh|e_bcha|Fountain Pen|PassiveFountainPen|1
+zirh|e_bcha|Gold Chain|PassiveGoldChain|1
+zirh|e_bcha|Gold Watch|PassiveGoldWatch|1
+zirh|e_bcha|Horseshoe|PassiveHorseshoe|1
+zirh|e_bcha|Ivory Dice|PassiveIvoryDice|1
+zirh|e_bcha|Lighter|PassiveLighter|1
+zirh|e_bcha|Lion|PassiveLion|1
+zirh|e_bcha|Pocket Watch|PassivePocketWatch|1
+zirh|e_bcha|Red Glasses|PassiveRedGlasses|1
+zirh|e_bcha|Rosary|PassiveRosary|1
+zirh|e_bcha|Ruby Pendant|PassiveRubyPendant|1
+zirh|e_bcha|Signet Ring|PassiveSignetRing|1
+zirh|e_bcha|Skull Ring|PassiveSkullRing|1
+zirh|e_bcha|Smugglers Magnet|PassiveSmugglersMagnet|1
+zirh|e_bcha|Wallet|PassiveWallet|1
+icki|e_bdrk|Beer|Beer|24
+icki|e_bdrk|Beer Deluxe|Beer-Deluxe|24
+icki|e_bdrk|Beer Luxury|Beer-Luxury|24
+icki|e_bdrk|Tequila|Tequila|24
+icki|e_bdrk|Tequila Deluxe|Tequila-Deluxe|24
+icki|e_bdrk|Tequila Luxury|Tequila-Luxury|24
+icki|e_bdrk|Vodka|Vodka|24
+icki|e_bdrk|Vodka Deluxe|Vodka-Deluxe|24
+icki|e_bdrk|Vodka Luxury|Vodka-Luxury|24
+icki|e_bdrk|Whiskey|Whiskey|24
+icki|e_bdrk|Whiskey Deluxe|Whiskey-Deluxe|24
+icki|e_bdrk|Whiskey Luxury|Whiskey-Luxury|24
+icki|e_bdrk|Wine|Wine|24
+icki|e_bdrk|Wine Deluxe|Wine-Deluxe|24
+icki|e_bdrk|Wine Luxury|Wine-Luxury|24
+icki|e_bdrk|Raki|Raki|24
+icki|e_bdrk|Sake|Sake|24
+urun|e_bgod|BlueSky|BlueSky|20
+urun|e_bgod|BlueSky Deluxe|BlueSky Deluxe|20
+urun|e_bgod|BlueSky Luxury|BlueSky Luxury|20
+urun|e_bgod|Broccoli|Broccoli|20
+urun|e_bgod|Broccoli Deluxe|Broccoli Deluxe|20
+urun|e_bgod|Broccoli Luxury|Broccoli Luxury|20
+urun|e_bgod|Ntz|Ntz|20
+urun|e_bgod|Ntz Deluxe|Ntz Deluxe|20
+urun|e_bgod|Ntz Luxury|Ntz Luxury|20
+urun|e_bgod|Powder|Powder|20
+urun|e_bgod|Powder Deluxe|Powder Deluxe|20
+urun|e_bgod|Powder Luxury|Powder Luxury|20
+alet|e_btol|Bug Spray|Bug Spray|10
+alet|e_btol|Lockpick|Lockpick|5
+alet|e_btol|Scrap|Scrap|50
+alet|e_btol|Seed|Seed|10
+alet|e_btol|Seed Magical|Seed Magical|10
+alet|e_btol|Seed Ultra|Seed Ultra|10
+alet|e_btol|Watering Can|Watering Can|1
+alet|e_bpla|Plant 100%|Plant %100|10
+alet|e_bpla|Dried Plant 100%|Dried Plant %100|10
+alet|e_bpla|Plant Delux 100%|Plant Delux %100|10
+alet|e_bpla|Dried Plant Delux 100%|Dried Plant Delux %100|10
+alet|e_bpla|Plant Lux 100%|Plant Lux %100|10
+alet|e_bpla|Dried Plant Lux 100%|Dried Plant Lux %100|10
+malzeme|e_bmat|Battery|Battery|50
+malzeme|e_bmat|Chemical X|Chemical X|50
+malzeme|e_bmat|Chemical Y|Chemical Y|50
+malzeme|e_bmat|Pill X|Pill X|50
+malzeme|e_bmat|Pill Y|Pill Y|50
+malzeme|e_bmat|Plastic|Plastic|50
+malzeme|e_bing|Apple|MarketIngredient_Apple|50
+malzeme|e_bing|Kiwi|MarketIngredient_Kiwi|50
+malzeme|e_bing|Pineapple|MarketIngredient_Pineapple|50
+malzeme|e_bing|Potato|MarketIngredient_Potatoe|50
+malzeme|e_bing|Yeast|MarketIngredient_Yeast|50
+malzeme|e_bing|Yeast Lv2|MarketIngredient_Yeast_L2|50
+malzeme|e_bing|Yeast Lv3|MarketIngredient_Yeast_L3|50
+yapi|e_bstn|Auto Water Pot|Auto Water Pot|3
+yapi|e_bstn|Bug Proof Pot|Bug Proof Pot|3
+yapi|e_bstn|Super Pot No Bug No Water|Super Pot No Bug No Water|3
+yapi|e_bstn|Crafting Table|Crafting Table|3
+yapi|e_bstn|Drying Rack|Drying Rack|3
+yapi|e_bstn|Lab Table|Lab Table|3
+yapi|e_bstn|Lockpick Training Station|Lockpick Training Station|3
+yapi|e_bstn|Pickpocket Training Station|Pickpocket Training Station|3

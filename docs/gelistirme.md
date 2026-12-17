@@ -23,6 +23,8 @@ Kodla ilgilenenler için. Programı kullanmak için [README](../README.md) yeter
 | Sin Spire | `sin` | Unreal | Gerçek kayıtta denenmedi |
 | INDUSTRIA 2 Playtest | `ind` | Unreal | Gerçek kayıtta denenmedi |
 | Militsioner Demo | `mil` | Unreal | Gerçek kayıtta denenmedi |
+| The Boss Gangster | `tbg` | Unity | Gerçek oyunda denenmedi |
+| SurrounDead | `sd` | Unreal | Gerçek kayıtta denenmedi |
 
 ## Klasörler
 

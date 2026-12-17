@@ -119,9 +119,45 @@ public sealed class Ue(Bellek m) {
             var k = Kind(c);
             if (k.EndsWith("Class") || k == "ScriptStruct")
                 cls.TryAdd(NameOf(o), o);
+            if (k == "UserDefinedStruct")
+                ustr.TryAdd(NameOf(o), o);
             if (Singles.Contains(k) && (m.Val<int>(o + 8) & 0x30) == 0)
                 Single[k] = o;
         });
+    }
+
+    readonly Dictionary<string, ulong> ustr = [];
+
+    /// sinif ya da blueprint yapisi (UserDefinedStruct); yoksa 0
+    public ulong Struct(string n) => cls.TryGetValue(n, out var c) ? c : ustr.GetValueOrDefault(n);
+
+    /// blueprint yapi uyeleri GUID soneklidir ("Ad_12_ABCD..."): "Ad" ile baslayan uyenin yeri; yoksa -1
+    public int OffPre(ulong st, string pre) {
+        for (; st != 0; st = Super(st))
+            foreach (var (k, v) in Props(st))
+                if (k.Length > pre.Length + 1 && k.StartsWith(pre, StringComparison.Ordinal) && k[pre.Length] == '_' && char.IsDigit(k[pre.Length + 1]))
+                    return v;
+        return -1;
+    }
+
+    /// sinifin (ya da alt siniflarinin) yuklu nesneleri: ad -> nesne; varsayilan nesneler haric
+    public Dictionary<string, ulong> Named(string k) {
+        var r = new Dictionary<string, ulong>();
+        var hit = new Dictionary<ulong, bool>();
+        Sweep(0, (o, c) => {
+            if (!hit.TryGetValue(c, out var h)) {
+                h = false;
+                for (var s = c; s != 0 && !h; s = Super(s))
+                    h = Kind(s) == k;
+                hit[c] = h;
+            }
+            if (!h)
+                return;
+            var n = NameOf(o);
+            if (n.Length > 0 && !n.StartsWith("Default__", StringComparison.Ordinal))
+                r.TryAdd(n, o);
+        });
+        return r;
     }
 
     readonly Dictionary<ulong, string> kind = [];

@@ -1,0 +1,689 @@
+amm|sd_k_amm|.300 Winchester Ammunition|Attachments/Ammo/DA_300WinchesterAmmo|999
+amm|sd_k_amm|.308 Ammunition|Attachments/Ammo/DA_308Ammo|999
+amm|sd_k_amm|.45ACP Ammunition|Attachments/Ammo/DA_45ACPAmmo|999
+amm|sd_k_amm|.50 BMG Ammunition|Attachments/Ammo/DA_50CalAmmo|999
+amm|sd_k_amm|12 Gauge Ammunition|Attachments/Ammo/DA_12GaugeAmmo|999
+amm|sd_k_amm|40mm Grenade|Attachments/Ammo/DA_40mmGrenade|480
+amm|sd_k_amm|5.56 Ammunition|Attachments/Ammo/DA_556Ammo|999
+amm|sd_k_amm|5.56 Drum Magazine|Attachments/Mags/DA_556DrumMag|20
+amm|sd_k_amm|5.56 Extended Magazine|Attachments/Mags/DA_556ExtendedMag|20
+amm|sd_k_amm|5.56 Magazine|Attachments/Mags/DA_556Mag|20
+amm|sd_k_amm|66mm Rocket|Attachments/Ammo/DA_66mmRocket|400
+amm|sd_k_amm|7.62 Ammunition|Attachments/Ammo/DA_762Ammo|999
+amm|sd_k_amm|7.62 Drum Magazine|Attachments/Mags/DA_762DrumMag|20
+amm|sd_k_amm|7.62 Extended Magazine|Attachments/Mags/DA_762ExtendedMag|20
+amm|sd_k_amm|7.62 Magazine|Attachments/Mags/DA_762Mag|20
+amm|sd_k_amm|9mm Ammunition|Attachments/Ammo/DA_9mmAmmo|999
+amm|sd_k_amm|9mm Drum Magazine|Attachments/Mags/DA_9mmDrumMag|20
+amm|sd_k_amm|9mm Magazine|Attachments/Mags/DA_9mmClip|20
+amm|sd_k_amm|AR45 Extended Magazine|Attachments/Mags/DA_AR45ExtendedMag|20
+amm|sd_k_amm|AR45 Magazine|Attachments/Mags/DA_AR45Clip|20
+amm|sd_k_amm|Barrett M82 Magazine|Attachments/Mags/DA_BarrettM82Mag|20
+amm|sd_k_amm|Bolt|Attachments/Ammo/DA_BoltAmmo|999
+amm|sd_k_amm|CR308 Magazine|Attachments/Mags/DA_CR308Mag|20
+amm|sd_k_amm|Deagle Magazine|Attachments/Mags/DA_DeagleClip|20
+amm|sd_k_amm|Flare Round|Attachments/Ammo/DA_FlareRound|999
+amm|sd_k_amm|FN FAL Magazine|Attachments/Mags/DA_FNFalMag|20
+amm|sd_k_amm|Kriss Vector Drum Magazine|Attachments/Mags/DA_KrissVectorDrumMag|20
+amm|sd_k_amm|Kriss Vector Magazine|Attachments/Mags/DA_KrissVectorMag|20
+amm|sd_k_amm|M2010 Magazine|Attachments/Mags/DA_M2010Mag|20
+amm|sd_k_amm|M249 Box Magazine|Attachments/Mags/DA_M249BoxMag|20
+amm|sd_k_amm|MP5 Drum Magazine|Attachments/Mags/DA_MP5DrumMag|20
+amm|sd_k_amm|MP5 Magazine|Attachments/Mags/DA_MP5Mag|20
+amm|sd_k_amm|MP7 Magazine|Attachments/Mags/DA_MP7Mag|20
+amm|sd_k_amm|P90 Magazine|Attachments/Mags/DA_P90Mag|20
+amm|sd_k_amm|Phantasm Drum Magazine|Attachments/Mags/DA_PhantasmDrumMag|20
+amm|sd_k_amm|Scar-H Magazine|Attachments/Mags/DA_ScarHMag|20
+amm|sd_k_amm|SVD Magazine|Attachments/Mags/DA_SVDMag|20
+amm|sd_k_amm|XM250 Box Magazine|Attachments/Mags/DA_XM250BoxMag|20
+att|sd_k_att|2x Aimpoint Scope|Attachments/Sights/DA_2xAimpointScope|20
+att|sd_k_att|Acog 4x32 Scope|Attachments/Sights/DA_Acog4x32Scope|20
+att|sd_k_att|Battle Ready Glock Drum Magazine|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockDrumMag|20
+att|sd_k_att|Battle Ready Glock Extended Magazine|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockExtendedClip|20
+att|sd_k_att|Battle Ready Glock Magazine|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockClip|20
+att|sd_k_att|Battle Ready Glock Muzzle Brake|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockMuzzleBrake|20
+att|sd_k_att|Battle Ready Glock Sight|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockSight|20
+att|sd_k_att|Battle Ready Glock Suppressor|Attachments/Named/BattleReadyGlock/DA_BattleReadyGlockSuppressor|20
+att|sd_k_att|Cerberus Magazine|Attachments/Named/Cerberus/DA_CerberusMag|20
+att|sd_k_att|Colonel's Revenge Acog|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeAcog|20
+att|sd_k_att|Colonel's Revenge Holographic Sight|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeHoloSight|20
+att|sd_k_att|Colonel's Revenge Muzzle Brake|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeMuzzleBrake|20
+att|sd_k_att|Colonel's Revenge Suppressor|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeSuppressor|20
+att|sd_k_att|Colonels Revenge Drum Magazine|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeDrumMag|20
+att|sd_k_att|Colonels Revenge Magazine|Attachments/Named/ColonelsRevenge/DA_ColonelsRevengeMag|20
+att|sd_k_att|Compact Foregrip|Attachments/Grips/DA_CompactForegrip|20
+att|sd_k_att|Crusher Acog|Attachments/Named/Crusher/DA_CrusherAcog|20
+att|sd_k_att|Crusher Drum Magazine|Attachments/Named/Crusher/DA_CrusherDrumMag|20
+att|sd_k_att|Crusher Magazine|Attachments/Named/Crusher/DA_CrusherMag|20
+att|sd_k_att|Crusher Sight|Attachments/Named/Crusher/DA_CrusherSight|20
+att|sd_k_att|Exterminator Sight|Attachments/Named/Exterminator/DA_ExterminatorSight|20
+att|sd_k_att|Exterminator Suppressor|Attachments/Named/Exterminator/DA_ExterminatorSuppressor|20
+att|sd_k_att|Guardian Acog|Attachments/Named/Guardian/DA_GuardianAcog|20
+att|sd_k_att|Guardian Extended Magazine|Attachments/Named/Guardian/DA_GuardianExtendedMag|20
+att|sd_k_att|Guardian Magazine|Attachments/Named/Guardian/DA_GuardianMag|20
+att|sd_k_att|Guardian Muzzle Brake|Attachments/Named/Guardian/DA_GuardianMuzzleBrake|20
+att|sd_k_att|Guardian Sight|Attachments/Named/Guardian/DA_GuardianSight|20
+att|sd_k_att|Guardian Suppressor|Attachments/Named/Guardian/DA_GuardianSuppressor|20
+att|sd_k_att|Heavy Scope|Attachments/Sights/DA_HeavyScope|20
+att|sd_k_att|Holographic Sight|Attachments/Sights/DA_HolographicSight|20
+att|sd_k_att|Horizontal Foregrip|Attachments/Grips/DA_HorizontalForegrip|20
+att|sd_k_att|Hunting Scope|Attachments/Sights/DA_HuntingScope|20
+att|sd_k_att|Lechie Acog|Attachments/Named/Lechie/DA_LechieAcog|20
+att|sd_k_att|Lechie Extended Magazine|Attachments/Named/Lechie/DA_LechieExtendedMag|20
+att|sd_k_att|Lechie Magazine|Attachments/Named/Lechie/DA_LechieMag|20
+att|sd_k_att|Lechie Muzzle Brake|Attachments/Named/Lechie/DA_LechieMuzzleBrake|20
+att|sd_k_att|Lechie Scope|Attachments/Named/Lechie/DA_LechieScope|20
+att|sd_k_att|Lechie Suppressor|Attachments/Named/Lechie/DA_LechieSuppressor|20
+att|sd_k_att|Makeshift Muffler (MakeshiftMuffler)|Attachments/Muzzle/DA_MakeshiftMuffler|20
+att|sd_k_att|Makeshift Muffler (MakeshiftMuffler2)|Attachments/Muzzle/DA_MakeshiftMuffler2|20
+att|sd_k_att|Military Suppressor|Attachments/Muzzle/DA_MilitarySuppressor|20
+att|sd_k_att|Muzzle Brake|Attachments/Muzzle/DA_MuzzleBrake|20
+att|sd_k_att|NXS Scope|Attachments/Sights/DA_NXSScope|20
+att|sd_k_att|Professional Suppressor|Attachments/Muzzle/DA_ProfessionalSuppressor|20
+att|sd_k_att|PU Scope|Attachments/Sights/DA_PUScope|20
+att|sd_k_att|Range Finder|Attachments/Tactical/DA_RangeFinder|20
+att|sd_k_att|Red Dot Sight|Attachments/Sights/DA_RedDotSight|20
+att|sd_k_att|Shotgun Suppressor|Attachments/Muzzle/DA_ShotgunSuppressor|20
+att|sd_k_att|Small Red Dot Sight|Attachments/Sights/DA_SmallRedDotSight|20
+att|sd_k_att|Small Tactical Laser Sight|Attachments/Tactical/DA_SmallTacticalLaserSight|20
+att|sd_k_att|Small Tactical Light|Attachments/Tactical/DA_SmallTacticalLight|20
+att|sd_k_att|Tactical Laser & Light Combo|Attachments/Tactical/DA_TacticalLaserLightCombo|20
+att|sd_k_att|Tactical Light|Attachments/Tactical/DA_TacticalLight|20
+att|sd_k_att|Valkyrie Acog|Attachments/Named/Valkyrie/DA_ValkyrieAcog|20
+att|sd_k_att|Valkyrie Drum Magazine|Attachments/Named/Valkyrie/DA_ValkyrieDrumMag|20
+att|sd_k_att|Valkyrie Magazine|Attachments/Named/Valkyrie/DA_ValkyrieMag|20
+att|sd_k_att|Valkyrie Muzzle Brake|Attachments/Named/Valkyrie/DA_ValkyrieMuzzleBrake|20
+att|sd_k_att|Valkyrie Sight|Attachments/Named/Valkyrie/DA_ValkyrieSight|20
+att|sd_k_att|Valkyrie Suppressor|Attachments/Named/Valkyrie/DA_ValkyrieSuppressor|20
+att|sd_k_att|Vertical Foregrip|Attachments/Grips/DA_VerticalForegrip|20
+bag|sd_k_bag|Alice Backpack|Equipment/Backpacks/DA_AliceBackpack|20
+bag|sd_k_bag|Alpine Backpack|Equipment/Backpacks/DA_HikingBackpack2|20
+bag|sd_k_bag|Ammo Tin|Equipment/Container/DA_AmmoTin|20
+bag|sd_k_bag|Briefcase|Equipment/Container/DA_Briefcase|20
+bag|sd_k_bag|Coyote Backpack|Equipment/Backpacks/DA_CoyoteBackpack|20
+bag|sd_k_bag|Dry Bag|Equipment/Backpacks/DA_DryBag|20
+bag|sd_k_bag|Duffle Bag|Equipment/Backpacks/DA_DuffleBag|20
+bag|sd_k_bag|Hiking Backpack (HikingBackpack)|Equipment/Backpacks/DA_HikingBackpack|20
+bag|sd_k_bag|Hiking Backpack (HikingBackpack3)|Equipment/Backpacks/DA_HikingBackpack3|20
+bag|sd_k_bag|Laboratory Backpack|Equipment/Backpacks/DA_LaboratoryBackpack|20
+bag|sd_k_bag|Large Black Military Backpack|Equipment/Backpacks/DA_LargeBlackMilitaryBackpack|20
+bag|sd_k_bag|Large Coyote Backpack|Equipment/Backpacks/DA_LargeCoyoteBackpack|20
+bag|sd_k_bag|Large Toolbox|Equipment/Container/DA_LargeToolbox|20
+bag|sd_k_bag|Lunch Box|Equipment/Container/DA_LunchBox|20
+bag|sd_k_bag|Medical Bag|Equipment/Container/DA_MedBag|20
+bag|sd_k_bag|Military Backpack|Equipment/Backpacks/DA_MilitaryBackpack|20
+bag|sd_k_bag|Military Secure Container|Equipment/Container/DA_MilitarySecureContainer|20
+bag|sd_k_bag|School Backpack|Equipment/Backpacks/DA_SchoolBackpack|20
+bag|sd_k_bag|Secure Container|Equipment/Container/DA_SecureContainer|20
+bag|sd_k_bag|Small Survival Backpack|Equipment/Backpacks/DA_SmallSurvivalBackpack|20
+bag|sd_k_bag|Small Toolbox|Equipment/Container/DA_SmallToolbox|20
+bag|sd_k_bag|Wallet|Equipment/Container/DA_Wallet|20
+bag|sd_k_bag|Weapons Case|Equipment/Container/DA_WeaponsCase|20
+bld|sd_k_bld|A Countryside Portal|Buildable/Ornament/DA_Painting9|100
+bld|sd_k_bld|A Dry Wasteland|Buildable/Ornament/DA_Painting4|100
+bld|sd_k_bld|A Fish Out Of Water|Buildable/Ornament/DA_Painting2|100
+bld|sd_k_bld|Ammo Crate|Buildable/Storage/DA_AmmoCrate|200
+bld|sd_k_bld|Barricaded Metal Door|Buildable/DoorsAndGates/DA_BarricadedMetalDoor|100
+bld|sd_k_bld|Base Marker|Buildable/Other/DA_BaseMarker|200
+bld|sd_k_bld|Battery Charging Bench|Buildable/Crafting/DA_BatteryChargingBench|20
+bld|sd_k_bld|Bear Head Mount|Buildable/Special/DA_BearHeadMount|200
+bld|sd_k_bld|Bear Trap|Buildable/Traps/DA_BearTrap|200
+bld|sd_k_bld|Boat Helm Ornament|Buildable/Ornament/DA_BoatHelmOrnament|100
+bld|sd_k_bld|Bunker Door|Buildable/DoorsAndGates/DA_BunkerDoor|100
+bld|sd_k_bld|Cabin In The Woods|Buildable/Ornament/DA_Painting1|100
+bld|sd_k_bld|Campfire (Campfire)|Buildable/Crafting/DA_Campfire|20
+bld|sd_k_bld|Campfire (Campfire2)|Buildable/Lights/DA_Campfire2|200
+bld|sd_k_bld|Camping Lamp|Buildable/Lights/DA_CampingLamp|200
+bld|sd_k_bld|Campsite Tent|Buildable/Tents/DA_CampsiteTent|200
+bld|sd_k_bld|Ceiling Light (CeilingLight1)|Buildable/Lights/DA_CeilingLight1|200
+bld|sd_k_bld|Ceiling Light (CeilingLight2)|Buildable/Lights/DA_CeilingLight2|200
+bld|sd_k_bld|Chair (Chair1)|Buildable/Furniture/DA_Chair1|200
+bld|sd_k_bld|Chair (Chair2)|Buildable/Furniture/DA_Chair2|200
+bld|sd_k_bld|Clothing Cupboard|Buildable/Storage/DA_ClothingCupboard|200
+bld|sd_k_bld|Construction Light|Buildable/Lights/DA_ConstructionLight|200
+bld|sd_k_bld|Construction Workbench|Buildable/Crafting/DA_ConstructionWorkbench|20
+bld|sd_k_bld|Couch|Buildable/Furniture/DA_Couch|200
+bld|sd_k_bld|Cowgirl Ornament|Buildable/Ornament/DA_CowgirlOrnament|100
+bld|sd_k_bld|Crafting Workbench|Buildable/Crafting/DA_CraftingWorkbench|20
+bld|sd_k_bld|Decontamination Shower|Buildable/Other/DA_DecontaminationShower|20
+bld|sd_k_bld|Deer Antlers Display|Buildable/Special/DA_DeerAntlersDisplay|200
+bld|sd_k_bld|Deer Head Mount|Buildable/Special/DA_DeerHeadMount|200
+bld|sd_k_bld|Disassembly Workbench|Buildable/Crafting/DA_DisassemblyWorkbench|20
+bld|sd_k_bld|Display Plaque|Buildable/Display/DA_DisplayPlaque|200
+bld|sd_k_bld|Dog Ornament|Buildable/Ornament/DA_DogOrnament|100
+bld|sd_k_bld|Double Bed|Buildable/Beds/DA_DoubleBed|200
+bld|sd_k_bld|Dresser|Buildable/Storage/DA_Dresser|200
+bld|sd_k_bld|Entrance To The Mountains|Buildable/Ornament/DA_Painting8|100
+bld|sd_k_bld|Fridge|Buildable/Storage/DA_Fridge|200
+bld|sd_k_bld|Garage Door|Buildable/DoorsAndGates/DA_GarageDoor|40
+bld|sd_k_bld|Globe Ornament|Buildable/Ornament/DA_GlobeOrnament|100
+bld|sd_k_bld|Goblin Ornament|Buildable/Ornament/DA_GoblinOrnament|100
+bld|sd_k_bld|Gun Locker|Buildable/Storage/DA_GunLocker|200
+bld|sd_k_bld|Horde Beacon|Buildable/HordeBeacon/DA_HordeBeacon|100
+bld|sd_k_bld|Industrial Generator|Buildable/Generator/DA_IndustrialGenerator|20
+bld|sd_k_bld|Jukebox|Buildable/Special/DA_Jukebox|100
+bld|sd_k_bld|Knight Ornament|Buildable/Ornament/DA_KnightOrnament|100
+bld|sd_k_bld|Lamp|Buildable/Lights/DA_Lamp|200
+bld|sd_k_bld|Land Mine|Buildable/Traps/DA_LandMine|200
+bld|sd_k_bld|Large Concrete Wall (LargeConcreteWall1)|Buildable/Walls/DA_LargeConcreteWall1|200
+bld|sd_k_bld|Large Concrete Wall (LargeConcreteWall2)|Buildable/Walls/DA_LargeConcreteWall2|200
+bld|sd_k_bld|Large Generator|Buildable/Generator/DA_LargeGenerator|20
+bld|sd_k_bld|Log Wire Trap|Buildable/Traps/DA_LogWire|200
+bld|sd_k_bld|Metal Fence|Buildable/Walls/DA_MetalFence|200
+bld|sd_k_bld|Military Crate|Buildable/Storage/DA_MilitaryCrate|200
+bld|sd_k_bld|Military Supply Crates|Buildable/Storage/DA_MilitarySupplyCrates|200
+bld|sd_k_bld|Neon Cactus Ornament|Buildable/Ornament/DA_NeonCactusOrnament|100
+bld|sd_k_bld|Newtons Cradle Ornament|Buildable/Ornament/DA_NewtonsCradleOrnament|100
+bld|sd_k_bld|Old Chest|Buildable/Storage/DA_OldChest|200
+bld|sd_k_bld|Orbiter Ornament|Buildable/Ornament/DA_OrbiterOrnament|100
+bld|sd_k_bld|Out On The Water|Buildable/Ornament/DA_Painting7|100
+bld|sd_k_bld|Peace|Buildable/Ornament/DA_Painting10|100
+bld|sd_k_bld|Piano|Buildable/Furniture/DA_Piano|20
+bld|sd_k_bld|Radio|Buildable/Special/DA_Radio|200
+bld|sd_k_bld|Razor Wire|Buildable/Traps/DA_RazorWire|200
+bld|sd_k_bld|Safe|Buildable/Storage/DA_Safe|200
+bld|sd_k_bld|Samurai Ornament|Buildable/Ornament/DA_SamuraiOrnament|100
+bld|sd_k_bld|Shark Ornament|Buildable/Ornament/DA_SharkOrnament|100
+bld|sd_k_bld|Shelf|Buildable/Furniture/DA_Shelf|200
+bld|sd_k_bld|Shipping Container|Buildable/Storage/DA_ShippingContainer|20
+bld|sd_k_bld|Sleeping Bag|Buildable/Beds/DA_SleepingBag|200
+bld|sd_k_bld|Small Concrete Wall|Buildable/Walls/DA_SmallConcreteWall|200
+bld|sd_k_bld|Small Couch|Buildable/Furniture/DA_SmallCouch|200
+bld|sd_k_bld|Small Generator|Buildable/Generator/DA_SmallGenerator|20
+bld|sd_k_bld|Small Turret|Buildable/Turrets/DA_SmallTurret|100
+bld|sd_k_bld|Space Shuttle Ornament|Buildable/Ornament/DA_SpaceShuttleOrnament|100
+bld|sd_k_bld|Spiked Wall|Buildable/Walls/DA_SpikedWall|200
+bld|sd_k_bld|Spikes Trap|Buildable/Traps/DA_SpikesTrap|200
+bld|sd_k_bld|Storage Crate (StorageCrate1)|Buildable/Storage/DA_StorageCrate1|200
+bld|sd_k_bld|Storage Crate (StorageCrate2)|Buildable/Storage/DA_StorageCrate2|200
+bld|sd_k_bld|Storage Crate (StorageCrate3)|Buildable/Storage/DA_StorageCrate3|200
+bld|sd_k_bld|Storage Crate (StorageCrate4)|Buildable/Storage/DA_StorageCrate4|200
+bld|sd_k_bld|Table (Table1)|Buildable/Furniture/DA_Table1|200
+bld|sd_k_bld|Table (Table2)|Buildable/Furniture/DA_Table2|200
+bld|sd_k_bld|Tank Trap|Buildable/Other/DA_TankTrap|200
+bld|sd_k_bld|Tent (Tent1)|Buildable/Tents/DA_Tent1|200
+bld|sd_k_bld|Tent (Tent2)|Buildable/Tents/DA_Tent2|200
+bld|sd_k_bld|Tent (Tent3)|Buildable/Tents/DA_Tent3|200
+bld|sd_k_bld|Tent (Tent4)|Buildable/Tents/DA_Tent4|200
+bld|sd_k_bld|Tent Cover|Buildable/Furniture/DA_TentCover|200
+bld|sd_k_bld|The Chair|Buildable/Ornament/DA_Painting3|100
+bld|sd_k_bld|The View|Buildable/Ornament/DA_Painting6|100
+bld|sd_k_bld|The WIldlife|Buildable/Ornament/DA_Painting5|100
+bld|sd_k_bld|Tools Cabinet|Buildable/Storage/DA_ToolsCabinet|200
+bld|sd_k_bld|Toy Bear Ornament|Buildable/Ornament/DA_ToyBearOrnament|100
+bld|sd_k_bld|Trash Bin|Buildable/Crafting/DA_TrashBin|20
+bld|sd_k_bld|Turret|Buildable/Turrets/DA_Turret|100
+bld|sd_k_bld|Viking Ornament|Buildable/Ornament/DA_VikingOrnament|100
+bld|sd_k_bld|Wall Light|Buildable/Lights/DA_WallLight|200
+bld|sd_k_bld|Watch Tower|Buildable/Other/DA_WatchTower|20
+bld|sd_k_bld|Water Well|Buildable/Other/DA_WaterWell|20
+bld|sd_k_bld|Weapons & Equipment Workbench|Buildable/Crafting/DA_WeaponsEquipmentWorkbench|20
+bld|sd_k_bld|Wolf Head Mount|Buildable/Special/DA_WolfHeadMount|200
+bld|sd_k_bld|Wooden Corner Stairs|Buildable/Modular/Wood/Stairs/DA_WoodenCornerStairs|200
+bld|sd_k_bld|Wooden Door (WoodenDoor1)|Buildable/DoorsAndGates/DA_WoodenDoor1|100
+bld|sd_k_bld|Wooden Door (WoodenDoor2)|Buildable/DoorsAndGates/DA_WoodenDoor2|100
+bld|sd_k_bld|Wooden Doorway (WoodenDoorway1)|Buildable/Modular/Wood/Walls/DA_WoodenDoorway1|200
+bld|sd_k_bld|Wooden Doorway (WoodenDoorway2)|Buildable/Modular/Wood/Walls/DA_WoodenDoorway2|200
+bld|sd_k_bld|Wooden Fence (WoodenFence1)|Buildable/Walls/DA_WoodenFence1|200
+bld|sd_k_bld|Wooden Fence (WoodenFence2)|Buildable/Walls/DA_WoodenFence2|200
+bld|sd_k_bld|Wooden Floor|Buildable/Modular/Wood/Floor/DA_WoodenFloor|200
+bld|sd_k_bld|Wooden Foundation|Buildable/Modular/Wood/Foundations/DA_WoodenFoundation|200
+bld|sd_k_bld|Wooden Gate|Buildable/DoorsAndGates/DA_WoodenGate|20
+bld|sd_k_bld|Wooden Half Floor|Buildable/Modular/Wood/Floor/DA_WoodenHalfFloor|200
+bld|sd_k_bld|Wooden Half Foundation|Buildable/Modular/Wood/Foundations/DA_WoodenHalfFoundation|200
+bld|sd_k_bld|Wooden Half Mid Wall (WoodenHalfMidWall1)|Buildable/Modular/Wood/Walls/DA_WoodenHalfMidWall1|200
+bld|sd_k_bld|Wooden Half Mid Wall (WoodenHalfMidWall2)|Buildable/Modular/Wood/Walls/DA_WoodenHalfMidWall2|200
+bld|sd_k_bld|Wooden Half Short Wall (WoodenHalfShortWall1)|Buildable/Modular/Wood/Walls/DA_WoodenHalfShortWall1|200
+bld|sd_k_bld|Wooden Half Short Wall (WoodenHalfShortWall2)|Buildable/Modular/Wood/Walls/DA_WoodenHalfShortWall2|200
+bld|sd_k_bld|Wooden Half Stairs|Buildable/Modular/Wood/Stairs/DA_WoodenHalfStairs|200
+bld|sd_k_bld|Wooden Half Wall (WoodenHalfWall1)|Buildable/Modular/Wood/Walls/DA_WoodenHalfWall1|200
+bld|sd_k_bld|Wooden Half Wall (WoodenHalfWall2)|Buildable/Modular/Wood/Walls/DA_WoodenHalfWall2|200
+bld|sd_k_bld|Wooden Quarter Floor|Buildable/Modular/Wood/Floor/DA_WoodenQuarterFloor|200
+bld|sd_k_bld|Wooden Quarter Foundation|Buildable/Modular/Wood/Foundations/DA_WoodenQuarterFoundation|200
+bld|sd_k_bld|Wooden Roof|Buildable/Modular/Wood/Roof/DA_WoodenRoof|200
+bld|sd_k_bld|Wooden Roof Concave Corner|Buildable/Modular/Wood/Roof/DA_WoodenRoofConcaveCorner|200
+bld|sd_k_bld|Wooden Roof Corner|Buildable/Modular/Wood/Roof/DA_WoodenRoofCorner|200
+bld|sd_k_bld|Wooden Roof Top|Buildable/Modular/Wood/Roof/DA_WoodenRoofTop|200
+bld|sd_k_bld|Wooden Triangular Floor|Buildable/Modular/Wood/Floor/DA_WoodenTriangularFloor|200
+bld|sd_k_bld|Wooden Triangular Foundation|Buildable/Modular/Wood/Foundations/DA_WoodenTriangularFoundation|200
+bld|sd_k_bld|Wooden Wall (WoodenWall1)|Buildable/Modular/Wood/Walls/DA_WoodenWall1|200
+bld|sd_k_bld|Wooden Wall (WoodenWall2)|Buildable/Modular/Wood/Walls/DA_WoodenWall2|200
+bld|sd_k_bld|Wooden Wall Gable|Buildable/Modular/Wood/Walls/DA_WoodenGable45|200
+bld|sd_k_bld|Wooden Wall Gable Top|Buildable/Modular/Wood/Walls/DA_WoodenGable45Top|200
+bld|sd_k_bld|Wooden Wall Mid (WoodenWallMid1)|Buildable/Modular/Wood/Walls/DA_WoodenWallMid1|200
+bld|sd_k_bld|Wooden Wall Mid (WoodenWallMid2)|Buildable/Modular/Wood/Walls/DA_WoodenWallMid2|200
+bld|sd_k_bld|Wooden Wall Short (WoodenWallShort1)|Buildable/Modular/Wood/Walls/DA_WoodenWallShort1|200
+bld|sd_k_bld|Wooden Wall Short (WoodenWallShort2)|Buildable/Modular/Wood/Walls/DA_WoodenWallShort2|200
+bld|sd_k_bld|Wooden Window (WoodenWindow1)|Buildable/Modular/Wood/Walls/DA_WoodenWindow1|200
+bld|sd_k_bld|Wooden Window (WoodenWindow2)|Buildable/Modular/Wood/Walls/DA_WoodenWindow2|200
+bld|sd_k_bld|Wooden Window Barricade|Buildable/Other/DA_WoodenWindowBarricade|200
+clo|sd_k_clo|Arm Wraps (ArmWraps1)|Equipment/Clothing/Gloves/DA_ArmWraps1|20
+clo|sd_k_clo|Arm Wraps (ArmWraps2)|Equipment/Clothing/Gloves/DA_ArmWraps2|20
+clo|sd_k_clo|Arm Wraps (ArmWraps3)|Equipment/Clothing/Gloves/DA_ArmWraps3|20
+clo|sd_k_clo|Aviators|Equipment/Eyewear/DA_Aviators|20
+clo|sd_k_clo|Baseball Helmet|Equipment/Headwear/DA_BaseballHelmet|20
+clo|sd_k_clo|Beanie (Beanie)|Equipment/Headwear/DA_Beanie|20
+clo|sd_k_clo|Beanie (Beanie2)|Equipment/Headwear/DA_Beanie2|20
+clo|sd_k_clo|Beanie (Beanie3)|Equipment/Headwear/DA_Beanie3|20
+clo|sd_k_clo|Beret (Beret1)|Equipment/Headwear/DA_Beret1|20
+clo|sd_k_clo|Beret (Beret2)|Equipment/Headwear/DA_Beret2|20
+clo|sd_k_clo|Biker's Helmet|Equipment/Headwear/DA_BikersHelmet|20
+clo|sd_k_clo|Black Face Mask|Equipment/Facewear/DA_BlackFaceMask|20
+clo|sd_k_clo|Black Fingerless Gloves|Equipment/Clothing/Gloves/DA_BlackFingerlessGloves|20
+clo|sd_k_clo|Black Gloves|Equipment/Clothing/Gloves/DA_BlackGloves|20
+clo|sd_k_clo|Black Heavy Jeans|Equipment/Clothing/Legs/DA_BlackHeavyJeans|20
+clo|sd_k_clo|Black Military Gloves|Equipment/Clothing/Gloves/DA_BlackMilitaryGloves|20
+clo|sd_k_clo|Black Military Jacket|Equipment/Clothing/Torso/DA_BlackMilitaryJacket|20
+clo|sd_k_clo|Black Military Pants|Equipment/Clothing/Legs/DA_BlackMilitaryPants|20
+clo|sd_k_clo|Black Ops Helmet|Equipment/Headwear/DA_BlackOpsHelmet|20
+clo|sd_k_clo|Black Ops Jacket|Equipment/Clothing/Torso/DA_BlackOpsJacket|20
+clo|sd_k_clo|Black Ops Pants|Equipment/Clothing/Legs/DA_BlackOpsPants|20
+clo|sd_k_clo|Black Ops Plate Carrier|Equipment/BodyArmor/DA_BlackOpsPlateCarrier|20
+clo|sd_k_clo|Black Plaid Shirt|Equipment/Clothing/Torso/DA_BlackPlaidShirt|20
+clo|sd_k_clo|Black Puffy Coat|Equipment/Clothing/Torso/DA_BlackPuffyCoat|20
+clo|sd_k_clo|Black Shirt|Equipment/Clothing/Torso/DA_BlackShirt|20
+clo|sd_k_clo|Blue Cargo Pants|Equipment/Clothing/Legs/DA_BlueCargoPants|20
+clo|sd_k_clo|Blue Fingerless Gloves|Equipment/Clothing/Gloves/DA_BlueFingerlessGloves|20
+clo|sd_k_clo|Blue Gloves|Equipment/Clothing/Gloves/DA_BlueGloves|20
+clo|sd_k_clo|Blue Heavy Jeans|Equipment/Clothing/Legs/DA_BlueHeavyJeans|20
+clo|sd_k_clo|Blue Plaid Shirt|Equipment/Clothing/Torso/DA_BluePlaidShirt|20
+clo|sd_k_clo|Blue Puffy Coat|Equipment/Clothing/Torso/DA_BluePuffyCoat|20
+clo|sd_k_clo|Blue Shirt|Equipment/Clothing/Torso/DA_BlueShirt|20
+clo|sd_k_clo|Blue Shorts|Equipment/Clothing/Legs/DA_BlueShorts|20
+clo|sd_k_clo|Body Armor (BodyArmor)|Equipment/BodyArmor/DA_BodyArmor|20
+clo|sd_k_clo|Body Armor (BodyArmor2)|Equipment/BodyArmor/DA_BodyArmor2|20
+clo|sd_k_clo|Boots (Boots1)|Equipment/Clothing/Feet/DA_Boots1|20
+clo|sd_k_clo|Boots (Boots2)|Equipment/Clothing/Feet/DA_Boots2|20
+clo|sd_k_clo|Brown Heavy Jeans|Equipment/Clothing/Legs/DA_BrownHeavyJeans|20
+clo|sd_k_clo|Brown Shirt|Equipment/Clothing/Torso/DA_BrownShirt|20
+clo|sd_k_clo|Camo Face Mask|Equipment/Facewear/DA_CamoFaceMask|20
+clo|sd_k_clo|Camo Shirt|Equipment/Clothing/Torso/DA_CamoShirt|20
+clo|sd_k_clo|Camo Skirt|Equipment/Clothing/Legs/DA_CamoSkirt|20
+clo|sd_k_clo|Cap (Cap)|Equipment/Headwear/DA_Cap|20
+clo|sd_k_clo|Cap (Cap2)|Equipment/Headwear/DA_Cap2|20
+clo|sd_k_clo|Cargo Pants|Equipment/Clothing/Legs/DA_CargoPants|20
+clo|sd_k_clo|Carry Vest|Equipment/BodyArmor/DA_CarryVest|20
+clo|sd_k_clo|Civilian Night Vision Goggles|Attachments/Equipment/NVGs/DA_CivilianNVG|20
+clo|sd_k_clo|Cowboys Hat|Equipment/Headwear/DA_CowboysHat|20
+clo|sd_k_clo|Enhanced Military Respirator (BlackEnhancedMilitaryRespirator)|Equipment/Facewear/Respirator/DA_BlackEnhancedMilitaryRespirator|20
+clo|sd_k_clo|Enhanced Military Respirator (EnhancedMilitaryRespirator)|Equipment/Facewear/Respirator/DA_EnhancedMilitaryRespirator|20
+clo|sd_k_clo|Filter Mask|Equipment/Facewear/Respirator/DA_FilterMask|20
+clo|sd_k_clo|Football Helmet|Equipment/Headwear/DA_FootballHelmet|20
+clo|sd_k_clo|Ghillie Body Armor (GhillieBodyArmorFall)|Equipment/BodyArmor/DA_GhillieBodyArmorFall|20
+clo|sd_k_clo|Ghillie Body Armor (GhillieBodyArmorGreen)|Equipment/BodyArmor/DA_GhillieBodyArmorGreen|20
+clo|sd_k_clo|Ghillie Boots (GhillieBootsFall)|Equipment/Clothing/Feet/DA_GhillieBootsFall|20
+clo|sd_k_clo|Ghillie Boots (GhillieBootsGreen)|Equipment/Clothing/Feet/DA_GhillieBootsGreen|20
+clo|sd_k_clo|Ghillie Face Mask (GhillieFaceMaskFall)|Equipment/Facewear/DA_GhillieFaceMaskFall|20
+clo|sd_k_clo|Ghillie Face Mask (GhillieFaceMaskGreen)|Equipment/Facewear/DA_GhillieFaceMaskGreen|20
+clo|sd_k_clo|Ghillie Gloves (GhillieGlovesFall)|Equipment/Clothing/Gloves/DA_GhillieGlovesFall|20
+clo|sd_k_clo|Ghillie Gloves (GhillieGlovesGreen)|Equipment/Clothing/Gloves/DA_GhillieGlovesGreen|20
+clo|sd_k_clo|Ghillie Hood (GhillieHoodFall)|Equipment/Headwear/DA_GhillieHoodFall|20
+clo|sd_k_clo|Ghillie Hood (GhillieHoodGreen)|Equipment/Headwear/DA_GhillieHoodGreen|20
+clo|sd_k_clo|Ghillie Pants (GhilliePantsFall)|Equipment/Clothing/Legs/DA_GhilliePantsFall|20
+clo|sd_k_clo|Ghillie Pants (GhilliePantsGreen)|Equipment/Clothing/Legs/DA_GhilliePantsGreen|20
+clo|sd_k_clo|Ghillie Suit Top (GhillieSuitTopFall)|Equipment/Clothing/Torso/DA_GhillieSuitTopFall|20
+clo|sd_k_clo|Ghillie Suit Top (GhillieSuitTopGreen)|Equipment/Clothing/Torso/DA_GhillieSuitTopGreen|20
+clo|sd_k_clo|Glasses (Glasses)|Equipment/Eyewear/DA_Glasses|20
+clo|sd_k_clo|Glasses (Glasses2)|Equipment/Eyewear/DA_Glasses2|20
+clo|sd_k_clo|Green Fingerless Gloves|Equipment/Clothing/Gloves/DA_GreenFingerlessGloves|20
+clo|sd_k_clo|Green Gloves|Equipment/Clothing/Gloves/DA_GreenGloves|20
+clo|sd_k_clo|Green Puffy Coat|Equipment/Clothing/Torso/DA_GreenPuffyCoat|20
+clo|sd_k_clo|Green Shirt|Equipment/Clothing/Torso/DA_GreenShirt|20
+clo|sd_k_clo|Green Shorts|Equipment/Clothing/Legs/DA_GreenShorts|20
+clo|sd_k_clo|Hawaiian Shirt|Equipment/Clothing/Torso/DA_HawaiianShirt|20
+clo|sd_k_clo|Hazmat Respirator|Equipment/Facewear/Respirator/DA_HazmatRespirator|20
+clo|sd_k_clo|Heavy Coat (HeavyCoat1)|Equipment/Clothing/Torso/DA_HeavyCoat1|20
+clo|sd_k_clo|Heavy Coat (HeavyCoat2)|Equipment/Clothing/Torso/DA_HeavyCoat2|20
+clo|sd_k_clo|Heavy Military Body Armor (HeavyMilitaryBodyArmor)|Equipment/BodyArmor/DA_HeavyMilitaryBodyArmor|20
+clo|sd_k_clo|Heavy Military Body Armor (HeavyMilitaryBodyArmor2)|Equipment/BodyArmor/DA_HeavyMilitaryBodyArmor2|20
+clo|sd_k_clo|Hockey Mask|Equipment/Facewear/DA_HockeyMask|20
+clo|sd_k_clo|Hunter's Vest|Equipment/BodyArmor/DA_HuntersVest|20
+clo|sd_k_clo|Hunting Boots (HuntingBoots1)|Equipment/Clothing/Feet/DA_HuntingBoots1|20
+clo|sd_k_clo|Hunting Boots (HuntingBoots2)|Equipment/Clothing/Feet/DA_HuntingBoots2|20
+clo|sd_k_clo|Hunting Boots (HuntingBoots3)|Equipment/Clothing/Feet/DA_HuntingBoots3|20
+clo|sd_k_clo|Kitted Out Pants (KittedOutPants1)|Equipment/Clothing/Legs/DA_KittedOutPants1|20
+clo|sd_k_clo|Kitted Out Pants (KittedOutPants2)|Equipment/Clothing/Legs/DA_KittedOutPants2|20
+clo|sd_k_clo|Kitted Out Pants (KittedOutPants3)|Equipment/Clothing/Legs/DA_KittedOutPants3|20
+clo|sd_k_clo|Large Pocketed Pants (LargePocketedPants1)|Equipment/Clothing/Legs/DA_LargePocketedPants1|20
+clo|sd_k_clo|Large Pocketed Pants (LargePocketedPants2)|Equipment/Clothing/Legs/DA_LargePocketedPants2|20
+clo|sd_k_clo|Leather Vest|Equipment/BodyArmor/DA_LeatherVest|20
+clo|sd_k_clo|Makeshift Metal Armor|Equipment/BodyArmor/DA_MakeshiftMetalArmor|20
+clo|sd_k_clo|Makeshift Wooden Armor|Equipment/BodyArmor/DA_MakeshiftWoodenArmor|20
+clo|sd_k_clo|Mask|Equipment/Facewear/DA_Mask|20
+clo|sd_k_clo|Military Boots (MilitaryBoots)|Equipment/Clothing/Feet/DA_MilitaryBoots|20
+clo|sd_k_clo|Military Boots (MilitaryBoots2)|Equipment/Clothing/Feet/DA_MilitaryBoots2|20
+clo|sd_k_clo|Military Boots (MilitaryBoots3)|Equipment/Clothing/Feet/DA_MilitaryBoots3|20
+clo|sd_k_clo|Military Gloves|Equipment/Clothing/Gloves/DA_MilitaryGloves|20
+clo|sd_k_clo|Military Jacket|Equipment/Clothing/Torso/DA_MilitaryJacket|20
+clo|sd_k_clo|Military Night Vision Goggles|Attachments/Equipment/NVGs/DA_MilitaryNVG|20
+clo|sd_k_clo|Military Pants|Equipment/Clothing/Legs/DA_MilitaryPants|20
+clo|sd_k_clo|Military Plate Carrier|Equipment/BodyArmor/DA_MilitaryPlateCarrier|20
+clo|sd_k_clo|Military Respirator|Equipment/Facewear/Respirator/DA_MilitaryRespirator|20
+clo|sd_k_clo|Military Tactical Headset|Equipment/Accessories/DA_MilitaryTacticalHeadset|20
+clo|sd_k_clo|Military Tactical Helmet (MilitaryTacticalHelmet)|Equipment/Headwear/DA_MilitaryTacticalHelmet|20
+clo|sd_k_clo|Military Tactical Helmet (MilitaryTacticalHelmet2)|Equipment/Headwear/DA_MilitaryTacticalHelmet2|20
+clo|sd_k_clo|Military Tactical Helmet (MilitaryTacticalHelmet3)|Equipment/Headwear/DA_MilitaryTacticalHelmet3|20
+clo|sd_k_clo|Office Pants|Equipment/Clothing/Legs/DA_OfficePants|20
+clo|sd_k_clo|Office Shirt|Equipment/Clothing/Torso/DA_OfficeShirt|20
+clo|sd_k_clo|Office Shoes|Equipment/Clothing/Feet/DA_OfficeShoes|20
+clo|sd_k_clo|Oil Rig Boots|Equipment/Clothing/Feet/DA_OilRigBoots|20
+clo|sd_k_clo|Oil Rig Jacket|Equipment/Clothing/Torso/DA_OilRigJacket|20
+clo|sd_k_clo|Oil Rig Pants|Equipment/Clothing/Legs/DA_OilRigPants|20
+clo|sd_k_clo|Oil Rig Tactical Helmet|Equipment/Headwear/DA_OilRigTacticalHelmet|20
+clo|sd_k_clo|Orange Fingerless Gloves|Equipment/Clothing/Gloves/DA_OrangeFingerlessGloves|20
+clo|sd_k_clo|Orange Gloves|Equipment/Clothing/Gloves/DA_OrangeGloves|20
+clo|sd_k_clo|Orange Plaid Shirt|Equipment/Clothing/Torso/DA_OrangePlaidShirt|20
+clo|sd_k_clo|Orange Puffy Coat|Equipment/Clothing/Torso/DA_OrangePuffyCoat|20
+clo|sd_k_clo|Orange Shirt|Equipment/Clothing/Torso/DA_OrangeShirt|20
+clo|sd_k_clo|Orange Shorts|Equipment/Clothing/Legs/DA_OrangeShorts|20
+clo|sd_k_clo|Padded Jeans|Equipment/Clothing/Legs/DA_PaddedJeans|20
+clo|sd_k_clo|Paramedic Jacket|Equipment/Clothing/Torso/DA_ParamedicJacket|20
+clo|sd_k_clo|Paramedic Pants|Equipment/Clothing/Legs/DA_ParamedicPants|20
+clo|sd_k_clo|Peaked Cap (PeakedCap1)|Equipment/Headwear/DA_PeakedCap1|20
+clo|sd_k_clo|Peaked Cap (PeakedCap2)|Equipment/Headwear/DA_PeakedCap2|20
+clo|sd_k_clo|Plate Carrier (PlateCarrier1)|Equipment/BodyArmor/DA_PlateCarrier1|20
+clo|sd_k_clo|Plate Carrier (PlateCarrier2)|Equipment/BodyArmor/DA_PlateCarrier2|20
+clo|sd_k_clo|Plate Carrier (PlateCarrier3)|Equipment/BodyArmor/DA_PlateCarrier3|20
+clo|sd_k_clo|Police Boots|Equipment/Clothing/Feet/DA_PoliceBoots|20
+clo|sd_k_clo|Police Cap (PoliceCap1)|Equipment/Headwear/DA_PoliceCap1|20
+clo|sd_k_clo|Police Cap (PoliceCap2)|Equipment/Headwear/DA_PoliceCap2|20
+clo|sd_k_clo|Police Jacket (PoliceJacket)|Equipment/Clothing/Torso/DA_PoliceJacket|20
+clo|sd_k_clo|Police Jacket (PoliceJacket2)|Equipment/Clothing/Torso/DA_PoliceJacket2|20
+clo|sd_k_clo|Police Pants|Equipment/Clothing/Legs/DA_PolicePants|20
+clo|sd_k_clo|Police Plate Carrier (PolicePlateCarrier)|Equipment/BodyArmor/DA_PolicePlateCarrier|20
+clo|sd_k_clo|Police Plate Carrier (PolicePlateCarrier2)|Equipment/BodyArmor/DA_PolicePlateCarrier2|20
+clo|sd_k_clo|Police Plate Carrier (SheriffPlateCarrier)|Equipment/BodyArmor/DA_SheriffPlateCarrier|20
+clo|sd_k_clo|Police Shirt (PoliceShirt)|Equipment/Clothing/Torso/DA_PoliceShirt|20
+clo|sd_k_clo|Police Shirt (PoliceShirt2)|Equipment/Clothing/Torso/DA_PoliceShirt2|20
+clo|sd_k_clo|Polo Shirt (PoloShirt1)|Equipment/Clothing/Torso/DA_PoloShirt1|20
+clo|sd_k_clo|Polo Shirt (PoloShirt2)|Equipment/Clothing/Torso/DA_PoloShirt2|20
+clo|sd_k_clo|Polo Shirt (PoloShirt3)|Equipment/Clothing/Torso/DA_PoloShirt3|20
+clo|sd_k_clo|Polo Shirt (PoloShirt4)|Equipment/Clothing/Torso/DA_PoloShirt4|20
+clo|sd_k_clo|Red Plaid Shirt|Equipment/Clothing/Torso/DA_RedPlaidShirt|20
+clo|sd_k_clo|Red Shirt|Equipment/Clothing/Torso/DA_RedShirt|20
+clo|sd_k_clo|Red Shorts|Equipment/Clothing/Legs/DA_RedShorts|20
+clo|sd_k_clo|Rider Jacket|Equipment/Clothing/Torso/DA_RiderJacket|20
+clo|sd_k_clo|Riot Boots|Equipment/Clothing/Feet/DA_RiotBoots|20
+clo|sd_k_clo|Riot Gloves|Equipment/Clothing/Gloves/DA_RiotGloves|20
+clo|sd_k_clo|Riot Helmet|Equipment/Headwear/DA_RiotHelmet|20
+clo|sd_k_clo|Riot Pants|Equipment/Clothing/Legs/DA_RiotPants|20
+clo|sd_k_clo|Riot Police Body Armor|Equipment/BodyArmor/DA_RiotPoliceBodyArmor|20
+clo|sd_k_clo|Riot Police Jacket|Equipment/Clothing/Torso/DA_RiotPoliceJacket|20
+clo|sd_k_clo|Robe|Equipment/Clothing/Torso/DA_Robe|20
+clo|sd_k_clo|Scarf|Equipment/Accessories/DA_Scarf|20
+clo|sd_k_clo|Shemagh (Shemagh)|Equipment/Accessories/DA_Shemagh|20
+clo|sd_k_clo|Shemagh (Shemagh2)|Equipment/Accessories/DA_Shemagh2|20
+clo|sd_k_clo|Shemagh (Shemagh3)|Equipment/Accessories/DA_Shemagh3|20
+clo|sd_k_clo|Sheriff Jacket|Equipment/Clothing/Torso/DA_SheriffJacket|20
+clo|sd_k_clo|Sheriff Pants|Equipment/Clothing/Legs/DA_SheriffPants|20
+clo|sd_k_clo|Sheriff Shirt|Equipment/Clothing/Torso/DA_SheriffShirt|20
+clo|sd_k_clo|Sheriff's Cap|Equipment/Headwear/DA_SheriffsCap|20
+clo|sd_k_clo|Sheriff's Hat|Equipment/Headwear/DA_SheriffsHat|20
+clo|sd_k_clo|Shirt (ShirtWithLogo1)|Equipment/Clothing/Torso/DA_ShirtWithLogo1|20
+clo|sd_k_clo|Shirt (ShirtWithLogo2)|Equipment/Clothing/Torso/DA_ShirtWithLogo2|20
+clo|sd_k_clo|Skirt|Equipment/Clothing/Legs/DA_Skirt|20
+clo|sd_k_clo|Skull Face Mask|Equipment/Facewear/DA_SkullFaceMask|20
+clo|sd_k_clo|Slippers|Equipment/Clothing/Feet/DA_Slippers|20
+clo|sd_k_clo|Spec Ops Plate Carrier|Equipment/BodyArmor/DA_SpecOpsPlateCarrier|20
+clo|sd_k_clo|Special Operations Night Vision Goggles|Attachments/Equipment/NVGs/DA_SpecOpsNVG|20
+clo|sd_k_clo|Special Ops Helmet|Equipment/Headwear/DA_SpecOpsHelmet|20
+clo|sd_k_clo|Sports Jersey (SportsJersey1)|Equipment/Clothing/Torso/DA_SportsJersey1|20
+clo|sd_k_clo|Sports Jersey (SportsJersey2)|Equipment/Clothing/Torso/DA_SportsJersey2|20
+clo|sd_k_clo|Sports Shoes (SportShoes1)|Equipment/Clothing/Feet/DA_SportShoes1|20
+clo|sd_k_clo|Sports Shoes (SportShoes2)|Equipment/Clothing/Feet/DA_SportShoes2|20
+clo|sd_k_clo|Sports Shoes (SportShoes3)|Equipment/Clothing/Feet/DA_SportShoes3|20
+clo|sd_k_clo|Sports Shoes (SportShoes4)|Equipment/Clothing/Feet/DA_SportShoes4|20
+clo|sd_k_clo|Sports Shorts|Equipment/Clothing/Legs/DA_SportsShorts|20
+clo|sd_k_clo|Swimming Trunks|Equipment/Clothing/Legs/DA_SwimmingTrunks|20
+clo|sd_k_clo|Tracksuit Pants|Equipment/Clothing/Legs/DA_TracksuitPants|20
+clo|sd_k_clo|Trail Shoes (TrailShoes1)|Equipment/Clothing/Feet/DA_TrailShoes1|20
+clo|sd_k_clo|Trail Shoes (TrailShoes2)|Equipment/Clothing/Feet/DA_TrailShoes2|20
+clo|sd_k_clo|Trainers (Trainers1)|Equipment/Clothing/Feet/DA_Trainers1|20
+clo|sd_k_clo|Trainers (Trainers2)|Equipment/Clothing/Feet/DA_Trainers2|20
+clo|sd_k_clo|Trapper Hat (TrapperHat)|Equipment/Headwear/DA_TrapperHat|20
+clo|sd_k_clo|Trapper Hat (TrapperHat2)|Equipment/Headwear/DA_TrapperHat2|20
+clo|sd_k_clo|Wanderer Jacket|Equipment/Clothing/Torso/DA_WandererJacket|20
+clo|sd_k_clo|Wanderer Pants|Equipment/Clothing/Legs/DA_WandererPants|20
+clo|sd_k_clo|Welders Mask|Equipment/Facewear/DA_WeldersMask|20
+clo|sd_k_clo|Windbreaker Jacket (WindbreakerJacket1)|Equipment/Clothing/Torso/DA_WindbreakerJacket1|20
+clo|sd_k_clo|Windbreaker Jacket (WindbreakerJacket2)|Equipment/Clothing/Torso/DA_WindbreakerJacket2|20
+clo|sd_k_clo|Windbreaker Jacket (WindbreakerJacket3)|Equipment/Clothing/Torso/DA_WindbreakerJacket3|20
+clo|sd_k_clo|Winter Coat|Equipment/Clothing/Torso/DA_WinterCoat|20
+clo|sd_k_clo|Work Boots|Equipment/Clothing/Feet/DA_WorkBoots|20
+clo|sd_k_clo|Work Pants (WorkPants1)|Equipment/Clothing/Legs/DA_WorkPants1|20
+clo|sd_k_clo|Work Pants (WorkPants2)|Equipment/Clothing/Legs/DA_WorkPants2|20
+foo|sd_k_foo|Canned Baked Beans|Consumables/Hunger/DA_CannedBakedBeans|100
+foo|sd_k_foo|Canned Cat Food|Consumables/Hunger/DA_CannedCatFood|100
+foo|sd_k_foo|Canned Sardines|Consumables/Hunger/DA_CannedSardines|100
+foo|sd_k_foo|Canned Soup|Consumables/Hunger/DA_CannedSoup|100
+foo|sd_k_foo|Canned Spaghetti|Consumables/Hunger/DA_CannedSpaghetti|100
+foo|sd_k_foo|Canned Tuna|Consumables/Hunger/DA_CannedTuna|100
+foo|sd_k_foo|Cigarette|Consumables/Other/DA_Cigarette|999
+foo|sd_k_foo|Cooked Black Bay|Consumables/Hunger/Fish/Cooked/CookedMutated/DA_CookedMutatedBlackBay|200
+foo|sd_k_foo|Cooked Blue Gill|Consumables/Hunger/Fish/Cooked/DA_CookedBlueGill|200
+foo|sd_k_foo|Cooked Catfish|Consumables/Hunger/Fish/Cooked/DA_CookedCatfish|200
+foo|sd_k_foo|Cooked Cod|Consumables/Hunger/Fish/Cooked/DA_CookedCod|200
+foo|sd_k_foo|Cooked Crab|Consumables/Hunger/Fish/Cooked/DA_CookedCrab|200
+foo|sd_k_foo|Cooked Crawfish|Consumables/Hunger/Fish/Cooked/DA_CookedCrawfish|200
+foo|sd_k_foo|Cooked Crimson Scalpel|Consumables/Hunger/Fish/Cooked/CookedMutated/DA_CookedMutatedCrimsonScalpel|200
+foo|sd_k_foo|Cooked Dace|Consumables/Hunger/Fish/Cooked/DA_CookedDace|200
+foo|sd_k_foo|Cooked King Mackerel|Consumables/Hunger/Fish/Cooked/DA_CookedKingMackerel|200
+foo|sd_k_foo|Cooked Largemouth Bass|Consumables/Hunger/Fish/Cooked/DA_CookedLargemouthBass|200
+foo|sd_k_foo|Cooked Lobster|Consumables/Hunger/Fish/Cooked/DA_CookedLobster|200
+foo|sd_k_foo|Cooked Meat|Consumables/Hunger/Animals/DA_CookedMeat|100
+foo|sd_k_foo|Cooked Muck Lurker|Consumables/Hunger/Fish/Cooked/CookedMutated/DA_CookedMutatedMuckLurker|200
+foo|sd_k_foo|Cooked Muskellunge|Consumables/Hunger/Fish/Cooked/DA_CookedMuskellunge|200
+foo|sd_k_foo|Cooked Pike|Consumables/Hunger/Fish/Cooked/DA_CookedPike|200
+foo|sd_k_foo|Cooked Red Snapper|Consumables/Hunger/Fish/Cooked/DA_CookedRedSnapper|200
+foo|sd_k_foo|Cooked Salmon|Consumables/Hunger/Fish/Cooked/DA_CookedSalmon|200
+foo|sd_k_foo|Cooked White Crappie|Consumables/Hunger/Fish/Cooked/DA_CookedWhiteCrappie|200
+foo|sd_k_foo|Cooked Yellow Perch|Consumables/Hunger/Fish/Cooked/DA_CookedYellowPerch|200
+foo|sd_k_foo|Dirty Water Bottle|Consumables/Thirst/DA_DirtyWaterBottle|100
+foo|sd_k_foo|Dirty Water Canteen|Consumables/Thirst/DA_DirtyWaterCanteen|100
+foo|sd_k_foo|Dirty Water Jug|Consumables/Thirst/DA_DirtyWaterJug|100
+foo|sd_k_foo|Energy Bar|Consumables/Hunger/DA_EnergyBar|200
+foo|sd_k_foo|Energy Bottle|Consumables/Thirst/DA_EnergyBottle|100
+foo|sd_k_foo|MRE|Consumables/Hunger/DA_MRE|100
+foo|sd_k_foo|Raw Blue Gill|Consumables/Hunger/Fish/Raw/DA_RawBlueGill|200
+foo|sd_k_foo|Raw Catfish|Consumables/Hunger/Fish/Raw/DA_RawCatfish|200
+foo|sd_k_foo|Raw Cod|Consumables/Hunger/Fish/Raw/DA_RawCod|200
+foo|sd_k_foo|Raw Crab|Consumables/Hunger/Fish/Raw/DA_RawCrab|200
+foo|sd_k_foo|Raw Crawfish|Consumables/Hunger/Fish/Raw/DA_RawCrawfish|200
+foo|sd_k_foo|Raw Dace|Consumables/Hunger/Fish/Raw/DA_RawDace|200
+foo|sd_k_foo|Raw King Mackerel|Consumables/Hunger/Fish/Raw/DA_RawKingMackerel|200
+foo|sd_k_foo|Raw Largemouth Bass|Consumables/Hunger/Fish/Raw/DA_RawLargemouthBass|200
+foo|sd_k_foo|Raw Lobster|Consumables/Hunger/Fish/Raw/DA_RawLobster|200
+foo|sd_k_foo|Raw Meat|Consumables/Hunger/Animals/DA_RawMeat|100
+foo|sd_k_foo|Raw Muskellunge|Consumables/Hunger/Fish/Raw/DA_RawMuskellunge|200
+foo|sd_k_foo|Raw Mutated Black Bay|Consumables/Hunger/Fish/Raw/RawMutated/DA_RawMutatedBlackBay|200
+foo|sd_k_foo|Raw Mutated Crimson Scalpel|Consumables/Hunger/Fish/Raw/RawMutated/DA_RawMutatedCrimsonScalpel|200
+foo|sd_k_foo|Raw Mutated Muck Lurker|Consumables/Hunger/Fish/Raw/RawMutated/DA_RawMutatedMuckLurker|200
+foo|sd_k_foo|Raw Pike|Consumables/Hunger/Fish/Raw/DA_RawPike|200
+foo|sd_k_foo|Raw Red Snapper|Consumables/Hunger/Fish/Raw/DA_RawRedSnapper|200
+foo|sd_k_foo|Raw Salmon|Consumables/Hunger/Fish/Raw/DA_RawSalmon|200
+foo|sd_k_foo|Raw White Crappie|Consumables/Hunger/Fish/Raw/DA_RawWhiteCrappie|200
+foo|sd_k_foo|Raw Yellow Perch|Consumables/Hunger/Fish/Raw/DA_RawYellowPerch|200
+foo|sd_k_foo|Rice|Consumables/Hunger/DA_Rice|100
+foo|sd_k_foo|Small Cooked Meat|Consumables/Hunger/Animals/DA_SmallCookedMeat|100
+foo|sd_k_foo|Small Raw Meat|Consumables/Hunger/Animals/DA_SmallRawMeat|100
+foo|sd_k_foo|Water Bottle|Consumables/Thirst/DA_WaterBottle|100
+foo|sd_k_foo|Water Canteen|Consumables/Thirst/DA_WaterCanteen|100
+foo|sd_k_foo|Water Jug|Consumables/Thirst/DA_WaterJug|100
+key|sd_k_key|All Access Keycard|Keycards/DA_AllAccessKeycard|20
+key|sd_k_key|Level 0 Keycard|Keycards/DA_Level0Keycard|200
+key|sd_k_key|Level 1 Keycard|Keycards/DA_Level1Keycard|200
+key|sd_k_key|Level 2 Keycard|Keycards/DA_Level2Keycard|200
+key|sd_k_key|Level 3 Keycard|Keycards/DA_Level3Keycard|200
+mat|sd_k_mat|Armor Repair Kit|CraftingMaterials/Repairing/Equipment/DA_ArmorRepairKit|20
+mat|sd_k_mat|Bag Of Concrete|CraftingMaterials/Resources/DA_BagOfConcrete|999
+mat|sd_k_mat|Bottle Of Alcohol|CraftingMaterials/Resources/DA_BottleOfAlcohol|999
+mat|sd_k_mat|Bottle Of Antiseptic|CraftingMaterials/Resources/DA_BottleOfAntiseptic|999
+mat|sd_k_mat|Bullet Casing|CraftingMaterials/Resources/DA_BulletCasing|999
+mat|sd_k_mat|Car Battery|CraftingMaterials/Resources/DA_CarBattery|200
+mat|sd_k_mat|Charcoal Tablets|CraftingMaterials/Resources/DA_CharcoalTablets|999
+mat|sd_k_mat|Cloth|CraftingMaterials/Resources/DA_Cloth|999
+mat|sd_k_mat|Electronic Parts|CraftingMaterials/Resources/DA_ElectronicParts|999
+mat|sd_k_mat|Electronic Wire|CraftingMaterials/Resources/DA_ElectronicWire|999
+mat|sd_k_mat|Empty Water Bottle|CraftingMaterials/EmptyBottles/DA_EmptyWaterBottle|200
+mat|sd_k_mat|Empty Water Canteen|CraftingMaterials/EmptyBottles/DA_EmptyWaterCanteen|200
+mat|sd_k_mat|Empty Water Jug|CraftingMaterials/EmptyBottles/DA_EmptyWaterJug|200
+mat|sd_k_mat|Gas Can|CraftingMaterials/Vehicle/DA_GasCan|100
+mat|sd_k_mat|Gunpowder|CraftingMaterials/Resources/DA_Gunpowder|999
+mat|sd_k_mat|High Quality Metal|CraftingMaterials/Resources/DA_HighQualityMetal|999
+mat|sd_k_mat|Makeshift Armor Repair Kit|CraftingMaterials/Repairing/Equipment/DA_MakeshiftArmorRepairKit|20
+mat|sd_k_mat|Makeshift Weapon Cleaning Kit|CraftingMaterials/Repairing/Weapons/DA_MakeshiftWeaponCleaningKit|20
+mat|sd_k_mat|Metal Rods|CraftingMaterials/Resources/DA_MetalRods|999
+mat|sd_k_mat|Nails|CraftingMaterials/Resources/DA_Nails|999
+mat|sd_k_mat|Oil|CraftingMaterials/Resources/DA_Oil|999
+mat|sd_k_mat|Plastic|CraftingMaterials/Resources/DA_Plastic|999
+mat|sd_k_mat|Random Tools|CraftingMaterials/Resources/DA_RandomTools|999
+mat|sd_k_mat|Rock|CraftingMaterials/Resources/DA_Rock|999
+mat|sd_k_mat|Rope|CraftingMaterials/Resources/DA_Rope|999
+mat|sd_k_mat|Scrap Metal|CraftingMaterials/Resources/DA_ScrapMetal|999
+mat|sd_k_mat|Sharp Blade|CraftingMaterials/Resources/DA_SharpBlade|999
+mat|sd_k_mat|Shell Casing|CraftingMaterials/Resources/DA_ShellCasing|999
+mat|sd_k_mat|Spark Plug|CraftingMaterials/Resources/DA_SparkPlug|999
+mat|sd_k_mat|Tape|CraftingMaterials/Resources/DA_Tape|999
+mat|sd_k_mat|Vehicle Repair Kit|CraftingMaterials/Vehicle/DA_VehicleRepairKit|100
+mat|sd_k_mat|Water Purification Tablets|CraftingMaterials/Resources/DA_WaterPurificationTablets|999
+mat|sd_k_mat|Weapon Cleaning Kit|CraftingMaterials/Repairing/Weapons/DA_WeaponCleaningKit|20
+mat|sd_k_mat|Wood Plank|CraftingMaterials/Resources/DA_WoodPlank|999
+mat|sd_k_mat|Wooden Log|CraftingMaterials/Resources/DA_WoodenLog|999
+med|sd_k_med|Bandages|Consumables/Medical/DA_Bandages|200
+med|sd_k_med|Infection Cure|Consumables/Medical/DA_InfectionCure|200
+med|sd_k_med|Large Medkit|Consumables/Medical/DA_LargeMedkit|100
+med|sd_k_med|Makeshift Splint|Consumables/Medical/DA_MakeshiftSplint|200
+med|sd_k_med|Painkillers|Consumables/Medical/DA_Painkillers|200
+med|sd_k_med|Radiation Pills|Consumables/Medical/DA_RadiationPills|200
+med|sd_k_med|Rags|Consumables/Medical/DA_Rags|200
+med|sd_k_med|Small Medkit|Consumables/Medical/DA_SmallMedkit|100
+med|sd_k_med|Splint|Consumables/Medical/DA_Splint|200
+mel|sd_k_mel|Baseball Bat|Weapons/Melee/2Handed/DA_BaseballBat|20
+mel|sd_k_mel|Butcher Knife|Weapons/Melee/1Handed/DA_ButcherKnife|20
+mel|sd_k_mel|Crowbar|Weapons/Melee/2Handed/DA_Crowbar|20
+mel|sd_k_mel|Dark Machete|Weapons/Melee/1Handed/DA_DarkMachete|20
+mel|sd_k_mel|Fireman's Axe|Weapons/Melee/2Handed/DA_FiremansAxe|20
+mel|sd_k_mel|Hammer|Weapons/Melee/1Handed/DA_Hammer|20
+mel|sd_k_mel|Ice Axe|Weapons/Melee/1Handed/DA_IceAxe|20
+mel|sd_k_mel|Katana|Weapons/Melee/2Handed/DA_Katana|20
+mel|sd_k_mel|Knife|Weapons/Melee/1Handed/DA_Knife|20
+mel|sd_k_mel|Machete|Weapons/Melee/1Handed/DA_Machete|20
+mel|sd_k_mel|Pickaxe|Weapons/Melee/2Handed/DA_Pickaxe|20
+mel|sd_k_mel|Police Baton|Weapons/Melee/1Handed/DA_PoliceBaton|20
+mel|sd_k_mel|Sledgehammer|Weapons/Melee/2Handed/DA_Sledgehammer|20
+mel|sd_k_mel|Tactical Hatchet|Weapons/Melee/1Handed/DA_TacticalHatchet|20
+oth|sd_k_oth|1v1 Fighting For All|Other/Magazines/DA_ToughnessMagazine|200
+oth|sd_k_oth|Angling For Beginners|Other/Magazines/DA_FishingMagazine|200
+oth|sd_k_oth|Battery|Other/DA_Battery|400
+oth|sd_k_oth|Bear Head|Other/DA_BearHead|20
+oth|sd_k_oth|Binoculars|Equipment/Binoculars/DA_Binoculars|20
+oth|sd_k_oth|Bolt Cutters|Other/DA_BoltCutters|20
+oth|sd_k_oth|Broken Glass|Other/Junk/DA_BrokenGlass|100
+oth|sd_k_oth|Camera|Other/Junk/DA_Camera|100
+oth|sd_k_oth|Can (Can)|Other/Junk/DA_Can|100
+oth|sd_k_oth|Can (Can2)|Other/Junk/DA_Can2|100
+oth|sd_k_oth|Can Opener|Other/DA_CanOpener|20
+oth|sd_k_oth|Clipboard|Other/Junk/DA_Clipboard|100
+oth|sd_k_oth|Compass|Equipment/Tools/DA_Compass|20
+oth|sd_k_oth|Credits|Currency/DA_Credits|999
+oth|sd_k_oth|Criminal Mastermind Magazine|Other/Magazines/DA_ThiefMagazine|200
+oth|sd_k_oth|Deer Antlers|Other/DA_DeerAntlers|20
+oth|sd_k_oth|Deer Head|Other/DA_DeerHead|20
+oth|sd_k_oth|Fire Extinguisher|Other/Junk/DA_FireExtinguisher|100
+oth|sd_k_oth|First Aid Made Easy|Other/Magazines/DA_FirstAidMagazine|200
+oth|sd_k_oth|First Aid Vol. 1-3|Other/Books/DA_FirstAidBook|200
+oth|sd_k_oth|Fishing Bait|Other/DA_FishingBait|999
+oth|sd_k_oth|Fishing Rod|Equipment/Tools/DA_FishingRod|20
+oth|sd_k_oth|Fishing Vol. 1-3|Other/Books/DA_FishingBook|200
+oth|sd_k_oth|Fitness Vol. 1-3|Other/Books/DA_FitnessBook|200
+oth|sd_k_oth|Flashlight|Equipment/Flashlight/DA_Flashlight|20
+oth|sd_k_oth|GPS|Equipment/Tools/DA_GPS|20
+oth|sd_k_oth|High Powered Flashlight|Equipment/Flashlight/DA_HighPoweredFlashlight|20
+oth|sd_k_oth|How To Be Lightfooted For Dummies|Other/Magazines/DA_SneakingMagazine|200
+oth|sd_k_oth|Infestation Sample|Other/DA_InfestationSample|200
+oth|sd_k_oth|Lockpick|Other/DA_Lockpick|200
+oth|sd_k_oth|Marksmanship 101|Other/Magazines/DA_MarksmanshipMagazine|200
+oth|sd_k_oth|Marksmanship Vol. 1-3|Other/Books/DA_MarksmanshipBook|200
+oth|sd_k_oth|Metal Loot Crate|Other/LootBox/DA_Tier2LootBox|100
+oth|sd_k_oth|Military Grade Binoculars|Equipment/Binoculars/DA_MilitaryGradeBinoculars|20
+oth|sd_k_oth|Money|Currency/DA_Money|999
+oth|sd_k_oth|Notepad|Other/Junk/DA_Notepad|100
+oth|sd_k_oth|One man's trash is another man's gold|Other/Magazines/DA_ScavengingMagazine|200
+oth|sd_k_oth|Pencil|Other/Junk/DA_Pencil|100
+oth|sd_k_oth|Plastic Bottle|Other/Junk/DA_PlasticBottle|200
+oth|sd_k_oth|Polymer Loot Crate|Other/LootBox/DA_Tier3LootBox|100
+oth|sd_k_oth|Post-it Notes|Other/Junk/DA_PostItNotes|100
+oth|sd_k_oth|Pot|Other/DA_Pot|20
+oth|sd_k_oth|Radiation Filter|Other/DA_RadiationFilter|200
+oth|sd_k_oth|Reloading Vol. 1-3|Other/Books/DA_ReloadingBook|200
+oth|sd_k_oth|Saw|Other/DA_Saw|20
+oth|sd_k_oth|Scavenging Vol. 1-3|Other/Books/DA_ScavengingBook|200
+oth|sd_k_oth|Smartphone|Other/Junk/DA_Smartphone|100
+oth|sd_k_oth|Sneaking Vol. 1-3|Other/Books/DA_SneakingBook|200
+oth|sd_k_oth|Speedloader Special Edition|Other/Magazines/DA_ReloadingMagazine|200
+oth|sd_k_oth|Strength Vol. 1-3|Other/Books/DA_StrengthBook|200
+oth|sd_k_oth|Syringe Casing|Other/DA_SyringeCasing|200
+oth|sd_k_oth|The Gym For Beginners|Other/Magazines/DA_StrengthMagazine|200
+oth|sd_k_oth|Thief Vol. 1-3|Other/Books/DA_ThiefBook|200
+oth|sd_k_oth|Toilet Roll|Other/Junk/DA_ToiletRoll|100
+oth|sd_k_oth|Toothbrush|Other/Junk/DA_Toothbrush|100
+oth|sd_k_oth|Toughness Vol. 1-3|Other/Books/DA_ToughnessBook|200
+oth|sd_k_oth|Training For A Marathon|Other/Magazines/DA_FitnessMagazine|200
+oth|sd_k_oth|Turret Gun|Other/DA_TurretGun|20
+oth|sd_k_oth|Used Cigarettes|Other/Junk/DA_UsedCigarettes|100
+oth|sd_k_oth|Wire Cutters|Other/DA_WireCutters|20
+oth|sd_k_oth|Wolf Head|Other/DA_WolfHead|20
+oth|sd_k_oth|Wooden Loot Crate|Other/LootBox/DA_Tier1LootBox|100
+wea|sd_k_wea|ACR|Weapons/Firearms/Rifles/DA_ACR|20
+wea|sd_k_wea|AK15|Weapons/Firearms/Rifles/DA_AK15|20
+wea|sd_k_wea|AK74|Weapons/Firearms/Rifles/DA_AK74|20
+wea|sd_k_wea|AR15|Weapons/Firearms/Rifles/DA_AR15|20
+wea|sd_k_wea|AR45|Weapons/Firearms/SMG/DA_AR45|20
+wea|sd_k_wea|Barrett M82|Weapons/Firearms/Sniper/DA_BarrettM821|20
+wea|sd_k_wea|Battle Ready G18|Weapons/Firearms/Named/DA_BattleReadyGlock|20
+wea|sd_k_wea|Benelli M4|Weapons/Firearms/Shotgun/DA_BenelliM4|20
+wea|sd_k_wea|Black Ops MP5|Weapons/Firearms/SMG/DA_BlackOpsMP5|20
+wea|sd_k_wea|Black Ops USP|Weapons/Firearms/Sidearm/DA_BlackOpsUSP|20
+wea|sd_k_wea|Cerberus|Weapons/Firearms/Named/DA_Cerberus|20
+wea|sd_k_wea|Colonel's Revenge|Weapons/Firearms/Named/DA_ColonelsRevenge|20
+wea|sd_k_wea|CR308|Weapons/Firearms/Marksman/DA_CR308|20
+wea|sd_k_wea|Crossbow|Weapons/Firearms/Special/DA_Crossbow|20
+wea|sd_k_wea|Crusher|Weapons/Firearms/Named/DA_Crusher|20
+wea|sd_k_wea|Deadeye|Weapons/Firearms/Named/DA_Deadeye|20
+wea|sd_k_wea|Deagle|Weapons/Firearms/Sidearm/DA_Deagle|20
+wea|sd_k_wea|Exterminator|Weapons/Firearms/Named/DA_Exterminator|20
+wea|sd_k_wea|Flare Gun|Weapons/Firearms/Special/DA_FlareGun|20
+wea|sd_k_wea|FN FAL|Weapons/Firearms/Marksman/DA_FNFal|20
+wea|sd_k_wea|Frag Grenade|Weapons/Throwables/DA_FragGrenade|200
+wea|sd_k_wea|G18|Weapons/Firearms/Sidearm/DA_G18|20
+wea|sd_k_wea|Guardian|Weapons/Firearms/Named/DA_Guardian|20
+wea|sd_k_wea|HK416|Weapons/Firearms/Rifles/DA_HK416|20
+wea|sd_k_wea|Hunting Rifle|Weapons/Firearms/Sniper/DA_HuntingRifle|20
+wea|sd_k_wea|Kriss Vector|Weapons/Firearms/SMG/DA_KrissVector|20
+wea|sd_k_wea|KS1|Weapons/Firearms/Rifles/DA_KS1|20
+wea|sd_k_wea|Lechie|Weapons/Firearms/Named/DA_Lechie|20
+wea|sd_k_wea|M2010|Weapons/Firearms/Sniper/DA_M2010|20
+wea|sd_k_wea|M249|Weapons/Firearms/LMG/DA_M249|20
+wea|sd_k_wea|M32 Grenade Launcher|Weapons/Firearms/Special/DA_GrenadeLauncher|20
+wea|sd_k_wea|M4CQB|Weapons/Firearms/Rifles/DA_M4CQB|20
+wea|sd_k_wea|M9|Weapons/Firearms/Sidearm/DA_M9|20
+wea|sd_k_wea|Marksman's Legacy|Weapons/Firearms/Named/DA_MarksmansLegacy|20
+wea|sd_k_wea|Molotov Cocktail|Weapons/Throwables/DA_MolotovCocktail|200
+wea|sd_k_wea|Mosin Nagant|Weapons/Firearms/Sniper/DA_MosinNagant|20
+wea|sd_k_wea|MP5|Weapons/Firearms/SMG/DA_MP5|20
+wea|sd_k_wea|MP7|Weapons/Firearms/Sidearm/DA_MP7|20
+wea|sd_k_wea|Noise Maker|Weapons/Throwables/DA_NoiseMaker|200
+wea|sd_k_wea|P90|Weapons/Firearms/SMG/DA_P90|20
+wea|sd_k_wea|Phantasm|Weapons/Firearms/Named/DA_Phantasm|20
+wea|sd_k_wea|Pipe Bomb|Weapons/Throwables/DA_PipeBomb|200
+wea|sd_k_wea|Pump Action Shotgun|Weapons/Firearms/Shotgun/DA_PumpActionShotgun|20
+wea|sd_k_wea|Radian Mod 1|Weapons/Firearms/Rifles/DA_RadianMod1|20
+wea|sd_k_wea|Rocket Launcher|Weapons/Firearms/Special/DA_RocketLauncher|20
+wea|sd_k_wea|Sawn Off Shotgun|Weapons/Firearms/Sidearm/DA_SawnOffShotgun|20
+wea|sd_k_wea|Scar-H|Weapons/Firearms/Rifles/DA_ScarH|20
+wea|sd_k_wea|Steyr Aug|Weapons/Firearms/Rifles/DA_SteyrAug|20
+wea|sd_k_wea|Survivor|Weapons/Firearms/Named/DA_Survivor|20
+wea|sd_k_wea|SVD|Weapons/Firearms/Marksman/DA_SVD|20
+wea|sd_k_wea|Valkyrie|Weapons/Firearms/Named/DA_Valkyrie|20
+wea|sd_k_wea|Winchester .45|Weapons/Firearms/Sidearm/DA_Winchester45|20
+wea|sd_k_wea|XM250|Weapons/Firearms/LMG/DA_XM250|20

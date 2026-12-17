@@ -1,4 +1,4 @@
-![GameBuddy: de alles-in-één-trainer voor 17 spellen](docs/gorsel/nl/afis.webp)
+![GameBuddy: de alles-in-één-trainer voor 19 spellen](docs/gorsel/nl/afis.webp)
 
 # GameBuddy
 
@@ -40,6 +40,7 @@ GameBuddy is een Windows-programma waarmee je cheats gebruikt in singleplayerspe
   <img src="docs/gorsel/oyun-sh2.webp" width="132" alt="Silent Hill 2">
   <img src="docs/gorsel/oyun-repo.webp" width="132" alt="R.E.P.O.">
   <img src="docs/gorsel/oyun-ind.webp" width="132" alt="INDUSTRIA 2 (Playtest)">
+  <img src="docs/gorsel/oyun-sd.webp" width="132" alt="SurrounDead">
 </p>
 
 **Simulatie**
@@ -47,6 +48,7 @@ GameBuddy is een Windows-programma waarmee je cheats gebruikt in singleplayerspe
 <p>
   <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
+  <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
 </p>
 
 De spellen zitten er niet bij; het spel dat je wilt spelen moet op je pc staan.

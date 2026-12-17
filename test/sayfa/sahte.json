@@ -276,5 +276,65 @@
       "pos": true,
       "tog": {"fgod": true, "fsta": true, "fsan": false, "fmag": false, "fdur": false, "fone": false}
     }
+  },
+  "tbg": {
+    "yok": true,
+    "ad": "The Boss Gangster",
+    "op": "bmon bpre bres brel bheal barm bskl bskt ball bday bhour btimes bspeed bsave bgo bcar bitem",
+    "esya": "tbg_esya.txt",
+    "durum": {
+      "hp": 164,
+      "max": 220,
+      "money": 48250,
+      "prest": 120,
+      "res": 12,
+      "day": 14,
+      "speed": 100,
+      "gspeed": 100,
+      "pos": true,
+      "tog": {"bgod": true, "bteam": false, "bsta": true, "bamm": false, "bdur": false, "bpol": true, "bdmg": false}
+    }
+  },
+  "sd": {
+    "ad": "SurrounDead",
+    "op": "sdxp sdlvl sdlvmax sdskp sdpas sdheal sdcur sdmon sditem sdkit sdrepair sdveh sdflip sdhour sdwea sdspeed sdgame sdjump sdsave sdgo sdtp sdkillz sdup sdmags sdskills sdair sdmoon sdday",
+    "esya": "sd_esya.txt",
+    "durum": {
+      "hp": 72,
+      "max": 100,
+      "hun": 64,
+      "thi": 48,
+      "sta": 90,
+      "rad": 100,
+      "lvl": 12,
+      "skp": 3,
+      "time": "18:20",
+      "car": false,
+      "speed": 100,
+      "gspeed": 100,
+      "jump": 100,
+      "pos": true,
+      "tog": {
+        "sdgod": true,
+        "sdsta": false,
+        "sdhun": true,
+        "sdamm": false,
+        "sdrec": false,
+        "sdone": false,
+        "sdzom": true,
+        "sddur": false,
+        "sdrad": false,
+        "sdfrz": false,
+        "sdcar": false,
+        "sdtime": false,
+        "sdhone": false,
+        "sdrel": false,
+        "sdfly": false,
+        "sdwei": false,
+        "sdcraft": false,
+        "sdtrd": false
+      },
+      "day": 100
+    }
   }
 }

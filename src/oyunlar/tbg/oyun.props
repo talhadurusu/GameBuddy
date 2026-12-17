@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>The Boss Gangster Trainer</Ad>
+    <Dosya>TheBossGangsterTrainer</Dosya>
+    <Klasor>The Boss Gangster</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

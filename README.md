@@ -1,4 +1,4 @@
-![GameBuddy: 17 oyun için hepsi bir arada trainer](docs/gorsel/tr/afis.webp)
+![GameBuddy: 19 oyun için hepsi bir arada trainer](docs/gorsel/tr/afis.webp)
 
 # GameBuddy
 
@@ -40,6 +40,7 @@ GameBuddy, tek kişilik oyunlarda hile açmanı sağlayan bir Windows programı.
   <img src="docs/gorsel/oyun-sh2.webp" width="132" alt="Silent Hill 2">
   <img src="docs/gorsel/oyun-repo.webp" width="132" alt="R.E.P.O.">
   <img src="docs/gorsel/oyun-ind.webp" width="132" alt="INDUSTRIA 2 (Playtest)">
+  <img src="docs/gorsel/oyun-sd.webp" width="132" alt="SurrounDead">
 </p>
 
 **Simülasyon**
@@ -47,6 +48,7 @@ GameBuddy, tek kişilik oyunlarda hile açmanı sağlayan bir Windows programı.
 <p>
   <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
+  <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
 </p>
 
 Oyunlar programın içinde gelmez; oynamak istediğin oyun bilgisayarında kurulu olmalı.
