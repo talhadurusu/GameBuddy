@@ -92,7 +92,7 @@ function paket(d) {
           const c = document.createElement('div');
           c.className = 'card in' + (full ? ' full' : '');
           c.style.setProperty('--n', ++n);
-          c.innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:${desc ? 4 : 10}px"><h2 style="margin:0" data-t="${title}"></h2>${key ? `<span class="key pc-only">${key}</span>` : ''}</div>${desc && T[desc] ? `<p data-t="${desc}"></p>` : ''}`;
+          c.innerHTML = `<div class="row" style="margin-bottom:${desc ? 4 : 10}px"><h2 style="margin:0" data-t="${title}"></h2>${key ? `<span class="key pc-only">${key}</span>` : ''}</div>${desc && T[desc] ? `<p data-t="${desc}"></p>` : ''}`;
           G().append(c);
           return c;
         };

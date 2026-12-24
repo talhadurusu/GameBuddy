@@ -20,11 +20,13 @@
   width: 250px;
   height: 6px;
   margin-top: 6px;
+  border-radius: 3px;
   background: #16181b1f;
   overflow: hidden;
 }
 .mbar i {
   display: block;
+  border-radius: 3px;
   height: 100%;
   width: 100%;
   background: var(--ink);

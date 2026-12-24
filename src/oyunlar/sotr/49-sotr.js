@@ -14,7 +14,7 @@ paket({
   introMs: 6300,
   titleMs: 4600,
   scene: sotrScene,
-  css: '--bg:#0E130E;--card:#1A211A;--card2:#262F25;--hover:#333E31;--line:#334031;--ink:#F3EEDF;--mute:#AEB5A0;--hot:#D9A047;--hot2:#ECB962;--onhot:#1D1204;--rust:#A5482C;--field:#090D09;--track:#36422F;--knob:#EADFC6;--tile:linear-gradient(100deg,#55401A,#242D22);--tilemute:#E3CB9B;--hero:#10160F;--herocap:#CFD1B8;--navbg:#131913;--disp:"Gill Sans MT","Gill Sans","Trebuchet MS",sans-serif;--st:100%;--bar:#C2502F',
+  css: '--bg:#0E130E;--card:#1A211A;--line:#334031;--ink:#F3EEDF;--mute:#AEB5A0;--hot:#D9A047;--onhot:#1D1204;--rust:#A5482C;--field:#090D09;--track:#36422F;--knob:#EADFC6;--hero:#10160F;--herocap:#CFD1B8;--navbg:#131913;--disp:"Gill Sans MT","Gill Sans","Trebuchet MS",sans-serif;--st:100%;--bar:#C2502F',
   cssc: '--cf:"Gill Sans MT","Gill Sans","Trebuchet MS",sans-serif;--cs:100%;--ci:#FFF3D6;--cl:.1em;--csh:0 0 34px #D9A04788,0 2px 22px #000C',
   texts: {
     n_lrun: ['Hileler', 'Cheats', 'Cheats'],

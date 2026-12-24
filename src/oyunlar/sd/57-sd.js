@@ -7,9 +7,9 @@ paket({
   introMs: 6600,
   titleMs: 4900,
   scene: sdScene,
-  css: '--bg:#191424;--card:#231C32;--card2:#2D2440;--hover:#382D50;--line:#40345A;--ink:#FBF3F0;--mute:#B9AEC6;--hot:#FF8A75;--hot2:#FFD2A0;--onhot:#22100C;--rust:#F2677A;--field:#120E1C;--track:#4A3D68;--knob:#FBF3F0;--tile:linear-gradient(100deg,#7A3F4E,#2D2440);--tilemute:#FFD9C4;--hero:#191424;--herocap:#D4CADF;--navbg:#1E1730;--disp:"Bahnschrift","Segoe UI",sans-serif;--st:87.5%;--bar:#FF8A75',
+  css: '--bg:#191424;--card:#231C32;--line:#40345A;--ink:#FBF3F0;--mute:#B9AEC6;--hot:#FF8A75;--onhot:#22100C;--rust:#F2677A;--field:#120E1C;--track:#4A3D68;--knob:#FBF3F0;--hero:#191424;--herocap:#D4CADF;--navbg:#1E1730;--disp:"Bahnschrift","Segoe UI",sans-serif;--st:87.5%;--bar:#FF8A75',
   cssc: '--cf:"Bahnschrift","Segoe UI",sans-serif;--cs:semi-condensed;--ci:#FFE3D3;--cl:-.01em;--csh:0 3px 0 #3A1F2E,0 8px 28px #0008',
-  more: ':root[data-g=sd] h2,:root[data-g=sd] .pk .v,:root[data-g=sd] .pks b{font-weight:800;letter-spacing:-.01em}:root[data-g=sd] #s-sditm .seg{flex-wrap:wrap;gap:3px}:root[data-g=sd] #s-sditm .seg button{flex:1 0 auto}:root[data-g=sd] #s-sditm .seg i{display:none}:root[data-g=sd] #s-sditm .seg button.on{background:var(--hot)}',
+  more: ':root[data-g=sd] h2,:root[data-g=sd] .pk .v,:root[data-g=sd] .pks b{font-weight:800;letter-spacing:-.01em}',
   texts: {
     sdhone: ['İnsan düşmanlar tek vuruşta ölür', 'Human enemies die in one hit', 'Menselijke vijanden sneuvelen in één klap'],
     sdhoned: ['Haydut, yağmacı ve askerlerin canı 1 olur', 'Bandits, scavengers and soldiers are left at 1 health', 'Bandieten, plunderaars en soldaten houden 1 leven'],

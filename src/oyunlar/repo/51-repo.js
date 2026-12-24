@@ -14,7 +14,7 @@ paket({
   introMs: 6300,
   titleMs: 4350,
   scene: repoScene,
-  css: '--bg:#090D0A;--card:#131A14;--card2:#1D271E;--hover:#283529;--line:#2B392C;--ink:#EFF5EB;--mute:#9FB09E;--hot:#A6FF5E;--hot2:#BDFF85;--onhot:#0C1706;--rust:#E0503C;--field:#060906;--track:#2D3C2E;--knob:#E6F2DE;--tile:linear-gradient(100deg,#2C4A1A,#1B251C);--tilemute:#BFE39C;--hero:#080B09;--herocap:#BCCDB8;--navbg:#0D130E;--disp:"Lucida Console",Consolas,"Cascadia Mono",monospace;--st:100%;--bar:#E0503C',
+  css: '--bg:#090D0A;--card:#131A14;--line:#2B392C;--ink:#EFF5EB;--mute:#9FB09E;--hot:#A6FF5E;--onhot:#0C1706;--rust:#E0503C;--field:#060906;--track:#2D3C2E;--knob:#E6F2DE;--hero:#080B09;--herocap:#BCCDB8;--navbg:#0D130E;--disp:"Lucida Console",Consolas,"Cascadia Mono",monospace;--st:100%;--bar:#E0503C',
   cssc: '--cf:"Lucida Console",Consolas,"Cascadia Mono",monospace;--cs:100%;--ci:#E4FFC9;--cl:.08em;--csh:0 0 26px #A6FF5EAA,0 0 4px #A6FF5E',
   more: ':root[data-g=repo] .pk .v{font-size:34px;letter-spacing:-.02em}:root[data-g=repo] .pks b{font-size:19px;letter-spacing:-.03em}@media(max-width:759px){:root[data-g=repo] .pk .v{font-size:26px}:root[data-g=repo] .pks b{font-size:16px}}',
   texts: {

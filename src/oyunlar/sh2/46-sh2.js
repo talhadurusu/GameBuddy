@@ -14,7 +14,7 @@ paket({
   introMs: 6400,
   titleMs: 4800,
   scene: sh2Scene,
-  css: '--bg:#151817;--card:#1F2422;--card2:#2B312F;--hover:#37403D;--line:#38403D;--ink:#ECEEE9;--mute:#A3ADA8;--hot:#C9583A;--hot2:#DD7350;--onhot:#FFF4EE;--rust:#8A4A34;--field:#0F1211;--track:#3C4542;--knob:#D7DCD6;--tile:linear-gradient(100deg,#55291D,#2A2422);--tilemute:#DDB8AA;--hero:#1B1F1F;--herocap:#C3CBC6;--navbg:#1A1E1D;--disp:Georgia,"Times New Roman",serif;--st:100%;--bar:#C9583A',
+  css: '--bg:#151817;--card:#1F2422;--line:#38403D;--ink:#ECEEE9;--mute:#A3ADA8;--hot:#C9583A;--btn:#AD4C32;--onhot:#FFF4EE;--rust:#8A4A34;--field:#0F1211;--track:#3C4542;--knob:#D7DCD6;--hero:#1B1F1F;--herocap:#C3CBC6;--navbg:#1A1E1D;--disp:Georgia,"Times New Roman",serif;--st:100%;--bar:#C9583A',
   cssc: '--cf:Georgia,"Times New Roman",serif;--cs:100%;--ci:#F3F4EF;--cl:.06em;--csh:0 0 34px #000A,0 2px 22px #000C',
   texts: {
     n_hrun: ['Hileler', 'Cheats', 'Cheats'],

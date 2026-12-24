@@ -117,7 +117,7 @@ def film(t, dil):
 
 
 def kartuslar(t):
-    ac(t, "tr", 1180, 1500, 2)
+    ac(t, "tr", 1180, 1900, 2)
     t.js("""document.head.insertAdjacentHTML('beforeend', `<style>
       html, body, #app, main, #view { background: none !important } #dock, .gc small, .gc .btn { display: none !important }
       .gc .cb { filter: none !important } .gc .fo { padding-top: 4px !important } </style>`); 1""")
@@ -134,10 +134,10 @@ def ekranlar(t, dil):
     ac(t, dil, 1112, 772)
     kutuphane = cek(t)
     t.js(NUMARALA % json.dumps([
-        ["#kat button:not([hidden]):last-of-type", 1, 1.2, 0.5],
+        ["#kat button:not([hidden]):last-of-type", 1, 1.3, 0.5],
         [".gc .btn", 2, 0.9, 0.5],
         ["#snd", 3, -0.35, 0.5],
-        ["#lang", 4, 0.5, 1.15],
+        ["#lang", 4, 0.5, 1.75],
         ["#nav button:nth-of-type(2)", 5, 0.88, 0.5],
     ]))
     yaz(f"{dil}/kutuphane.webp", cek(t))
@@ -147,9 +147,9 @@ def ekranlar(t, dil):
     t.js(NUMARALA % json.dumps([
         ["#status", 1, 1.12, 0.5],
         ["#hero", 2, 0.36, 0.14],
-        ["section.on .tile", 3, 0.015, 0.1],
-        ["section.on .tile .key", 4, -0.4, 0.5],
-        ["section.on .num", 5, 0.03, 0.5],
+        ["section.on .tile .sw", 3, 1.36, 0.5],
+        ["section.on .tile .key", 4, -0.6, 0.5],
+        ["section.on .num", 5, 0.2, 0.5],
     ]))
     yaz(f"{dil}/oyun.webp", cek(t))
 

@@ -14,7 +14,7 @@ paket({
   introMs: 6100,
   titleMs: 4500,
   scene: echoScene,
-  css: '--bg:#0C1322;--card:#151F33;--card2:#1F2C45;--hover:#2A3A58;--line:#2A3852;--ink:#EAF2FB;--mute:#9DB0CB;--hot:#5FE3D4;--hot2:#86F0E3;--onhot:#04201F;--rust:#E88A4E;--field:#080E1A;--track:#2D3C59;--knob:#DCE8F5;--tile:linear-gradient(100deg,#135450,#1A2B44);--tilemute:#A9DFDB;--hero:#0D1526;--herocap:#BFD0E6;--navbg:#101929;--disp:"Palatino Linotype","Book Antiqua",Georgia,serif;--st:100%;--bar:#E8705A',
+  css: '--bg:#0C1322;--card:#151F33;--line:#2A3852;--ink:#EAF2FB;--mute:#9DB0CB;--hot:#5FE3D4;--onhot:#04201F;--rust:#E88A4E;--field:#080E1A;--track:#2D3C59;--knob:#DCE8F5;--hero:#0D1526;--herocap:#BFD0E6;--navbg:#101929;--disp:"Palatino Linotype","Book Antiqua",Georgia,serif;--st:100%;--bar:#E8705A',
   cssc: '--cf:"Palatino Linotype","Book Antiqua",Georgia,serif;--cs:100%;--ci:#E6FFFB;--cl:.05em;--csh:0 0 34px #5FE3D477,0 2px 24px #000',
   texts: {
     n_erun: ['Hileler', 'Cheats', 'Cheats'],

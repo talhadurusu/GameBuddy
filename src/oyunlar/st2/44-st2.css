@@ -1,20 +1,15 @@
 :root[data-g='st2'] {
   --bg: #12150f;
   --card: #1d2119;
-  --card2: #2a2f24;
-  --hover: #363c2e;
   --line: #353b2d;
   --ink: #eeecdd;
   --mute: #a5a890;
   --hot: #d3d94f;
-  --hot2: #e2e777;
   --onhot: #1b1d06;
   --rust: #e08a3c;
   --field: #0d100b;
   --track: #3b4133;
   --knob: #dddcc8;
-  --tile: linear-gradient(100deg, #42451c, #2a2e1f);
-  --tilemute: #d2d3a6;
   --hero: #161a12;
   --herocap: #cfcfb8;
   --navbg: #161a12;
@@ -93,20 +88,6 @@
   padding: 0 16px;
   margin-left: 2px;
 }
-.sgr {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-}
-.sgr h2 {
-  margin-bottom: 8px;
-}
-.sgr p {
-  margin-bottom: 12px;
-}
-.sgr .full {
-  grid-column: 1/-1;
-}
 .sac {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -119,16 +100,20 @@
 }
 .swr button {
   height: 38px;
-  border-radius: 9px;
-  background: var(--card2);
-  font-size: 13px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--ink) 10%, transparent);
+  font-size: 13.5px;
   transition: 0.2s;
 }
 .swr button:hover {
-  background: var(--hover);
+  background: color-mix(in srgb, var(--ink) 18%, transparent);
 }
 .swr button:active {
   transform: scale(0.96);
+}
+.swr button:disabled {
+  opacity: 0.38;
+  pointer-events: none;
 }
 .sfb {
   display: flex;
@@ -136,69 +121,10 @@
   align-items: center;
   margin: 12px 0;
 }
-.sq {
-  flex: 1;
-  min-width: 0;
-  height: 42px;
-  padding: 0 16px;
-  border-radius: 12px;
-  background: var(--field);
-  box-shadow: inset 0 0 0 1px var(--hair);
-  color: var(--ink);
-  font-size: 14px;
-  outline: 0;
-  border: 0;
-}
-.sq:focus {
-  box-shadow: inset 0 0 0 1.5px var(--hot);
-}
-.sq::placeholder {
-  color: var(--mute);
-}
 .sfb .num {
   width: 84px;
   flex: none;
   text-align: center;
-}
-.sli {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-}
-.sli .it {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 10px 10px 16px;
-  border-radius: 13px;
-  background: var(--card);
-  box-shadow: inset 0 0 0 1px var(--hair);
-}
-.sli .it div {
-  flex: 1;
-  min-width: 0;
-}
-.sli b {
-  display: block;
-  font-weight: 600;
-  font-size: 14px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.sli span {
-  font-size: 12.5px;
-  color: var(--mute);
-}
-.sli .btn {
-  height: 36px;
-  padding: 0 14px;
-  flex: none;
-}
-.sno {
-  grid-column: 1/-1;
-  color: var(--mute);
-  padding: 18px 4px;
 }
 @media (max-width: 759px) {
   .sh2 {
@@ -223,9 +149,5 @@
   .sst .btn {
     height: 34px;
     padding: 0 12px;
-  }
-  .sgr,
-  .sli {
-    grid-template-columns: minmax(0, 1fr);
   }
 }

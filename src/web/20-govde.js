@@ -293,7 +293,7 @@ function seg(e) {
     i = e.querySelector('i');
   if (!i) return;
   i.style.width = o ? o.offsetWidth + 'px' : 0;
-  if (o) i.style.transform = `translateX(${o.offsetLeft}px)`;
+  if (o) i.style.transform = `translate(${o.offsetLeft}px, ${o.offsetTop + o.offsetHeight - 3}px)`;
 }
 function mkseg(e, arr, cb) {
   e.innerHTML = '<i></i>';

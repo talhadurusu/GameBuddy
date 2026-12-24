@@ -14,7 +14,7 @@ paket({
   introMs: 6100,
   titleMs: 4550,
   scene: indScene,
-  css: '--bg:#0B1418;--card:#142127;--card2:#1D2E36;--hover:#283D47;--line:#2A3E47;--ink:#EEF5F6;--mute:#9DB3BA;--hot:#F0703C;--hot2:#FF8C5A;--onhot:#1A0A03;--rust:#6FB3C4;--field:#070E11;--track:#2E444E;--knob:#E6EFF1;--tile:linear-gradient(100deg,#6A2D16,#1C2D35);--tilemute:#F3C2AA;--hero:#0B1418;--herocap:#BCD0D6;--navbg:#101B20;--disp:Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif;--st:88%;--bar:#F0703C',
+  css: '--bg:#0B1418;--card:#142127;--line:#2A3E47;--ink:#EEF5F6;--mute:#9DB3BA;--hot:#F0703C;--onhot:#1A0A03;--rust:#6FB3C4;--field:#070E11;--track:#2E444E;--knob:#E6EFF1;--hero:#0B1418;--herocap:#BCD0D6;--navbg:#101B20;--disp:Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif;--st:88%;--bar:#F0703C',
   cssc: '--cf:Bahnschrift,"DIN Condensed","Arial Narrow",sans-serif;--cs:82%;--ci:#FFF3E6;--cl:.1em;--csh:0 2px 22px #0008',
   texts: {
     n_jrun: ['Hileler', 'Cheats', 'Cheats'],

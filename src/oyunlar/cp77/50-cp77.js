@@ -14,7 +14,7 @@ paket({
   introMs: 6100,
   titleMs: 4250,
   scene: cpScene,
-  css: '--bg:#0B0A12;--card:#15131F;--card2:#211D30;--hover:#2D2841;--line:#322C47;--ink:#F3F1F8;--mute:#A9A3BC;--hot:#FCEE0A;--hot2:#FFF65A;--onhot:#14120A;--rust:#FF2E5F;--field:#08070E;--track:#352F4A;--knob:#EDE9F7;--tile:linear-gradient(100deg,#4A4510,#1D1A2A);--tilemute:#E6DF9A;--hero:#0B0A12;--herocap:#CFC8E2;--navbg:#100E19;--disp:"Bahnschrift","Segoe UI Semibold",Rajdhani,sans-serif;--st:75%;--bar:#FF2E5F',
+  css: '--bg:#0B0A12;--card:#15131F;--line:#322C47;--ink:#F3F1F8;--mute:#A9A3BC;--hot:#FCEE0A;--onhot:#14120A;--rust:#FF2E5F;--field:#08070E;--track:#352F4A;--knob:#EDE9F7;--hero:#0B0A12;--herocap:#CFC8E2;--navbg:#100E19;--disp:"Bahnschrift","Segoe UI Semibold",Rajdhani,sans-serif;--st:75%;--bar:#FF2E5F',
   cssc: '--cf:"Bahnschrift","Segoe UI Semibold",Rajdhani,sans-serif;--cs:75%;--ci:#14120A;--cl:.04em;--csh:4px 0 0 #18E0F2,-4px 0 0 #FF2E5F',
   texts: {
     n_vrun: ['Hileler', 'Cheats', 'Cheats'],

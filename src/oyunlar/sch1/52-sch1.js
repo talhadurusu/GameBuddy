@@ -14,7 +14,7 @@ paket({
   introMs: 6000,
   titleMs: 4250,
   scene: sch1Scene,
-  css: '--bg:#10142A;--card:#1A1F3A;--card2:#252B4C;--hover:#313960;--line:#353D64;--ink:#F2F5FD;--mute:#A8B1D0;--hot:#5BC8F5;--hot2:#86D8FA;--onhot:#08202F;--rust:#E25C6E;--field:#0B0E20;--track:#39416A;--knob:#EAF1FC;--tile:linear-gradient(100deg,#1D5373,#232A4A);--tilemute:#B5DCF0;--hero:#10142A;--herocap:#C5CEEA;--navbg:#141931;--disp:"Segoe UI Variable Display","Segoe UI Semibold","Segoe UI",Arial,sans-serif;--st:100%;--bar:#E25C6E',
+  css: '--bg:#10142A;--card:#1A1F3A;--line:#353D64;--ink:#F2F5FD;--mute:#A8B1D0;--hot:#5BC8F5;--onhot:#08202F;--rust:#E25C6E;--field:#0B0E20;--track:#39416A;--knob:#EAF1FC;--hero:#10142A;--herocap:#C5CEEA;--navbg:#141931;--disp:"Segoe UI Variable Display","Segoe UI Semibold","Segoe UI",Arial,sans-serif;--st:100%;--bar:#E25C6E',
   cssc: '--cf:"Segoe UI Black","Segoe UI Variable Display","Segoe UI",Arial,sans-serif;--cs:100%;--ci:#FFFFFF;--cl:.02em;--csh:0 4px 0 #0E2033,0 10px 30px #0E203388',
   texts: {
     n_urun: ['Hileler', 'Cheats', 'Cheats'],

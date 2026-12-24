@@ -114,7 +114,7 @@
     inp = (k, d, m) =>
       `<div class="row"><input class="num" id="a${k}" inputmode="numeric" data-max="${m}" value="${d}"><button class="btn p" id="b${k}" data-t="add"></button></div><div class="chips" id="c${k}"></div>`,
     head = (k, f) =>
-      `<div class="row" style="justify-content:space-between;margin-bottom:10px"><h2 style="margin:0" data-t="${k}"></h2>${f ? `<span class="key pc-only">${f}</span>` : ''}</div>`;
+      `<div class="row" style="margin-bottom:10px"><h2 style="margin:0" data-t="${k}"></h2>${f ? `<span class="key pc-only">${f}</span>` : ''}</div>`;
   $('#view').insertAdjacentHTML(
     'beforeend',
     '<section id="s-nrun"><div class="grid" id="ntiles"></div><div class="card in" style="--n:8;margin-top:12px"><h2 data-t="nspeed"></h2><p data-t="nspeedd" style="margin:4px 0 12px"></p><div class="seg" id="nspd"></div></div></section><section id="s-nadd"><div class="ngr">' +

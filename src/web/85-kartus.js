@@ -6,7 +6,7 @@ Object.assign(T, {
 const CART = { tow2: ['#24525A', '#F6EBD3'], mec: ['#DCE2E6', '#2B3238'], wit3: ['#2E3035', '#DDD6C8'] }; // govde, yazi; yeni oyun kendi paketinde cart:[..] verebilir
 const DOCK =
   '<div class="dk k"><div class="tp"><div class="pl"></div><div class="cl"></div></div><div class="sl"></div></div><div class="dk f"><div class="tp"><div class="pl"></div><div class="cl"></div></div><div class="fr"><div class="ds"><em>GameBuddy</em><span></span><i></i></div></div></div>';
-const INNER = `<div class="cb"><div class="sh"><div class="gr"><i></i><em>GameBuddy</em><i></i></div><div class="lb"><canvas></canvas><b></b></div><div class="fo"><small><i></i><span></span></small>${DESK ? '<button class="btn"></button>' : ''}</div></div><div class="pn"></div></div>`;
+const INNER = `<div class="cb"><div class="sh"><div class="gr"><i></i><i></i></div><div class="lb"><canvas></canvas><b></b></div><div class="fo"><small><i></i><span></span></small>${DESK ? '<button class="btn"></button>' : ''}</div></div><div class="pn"></div></div>`;
 $('#s-lib').insertAdjacentHTML('beforeend', `<div id="dock" aria-hidden="true">${DOCK}</div>`);
 const dockText = () => {
   $('#dock .ds span').textContent = t('d_idle');

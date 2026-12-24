@@ -14,7 +14,7 @@ paket({
   introMs: 6600,
   titleMs: 4900,
   scene: tbgScene,
-  css: '--bg:#12100E;--card:#1C1816;--card2:#262019;--hover:#322A21;--line:#3A3028;--ink:#F3EBDD;--mute:#B3A48F;--hot:#C79A4B;--hot2:#DDB466;--onhot:#1A1208;--rust:#B8353B;--field:#0C0A09;--track:#43372B;--knob:#F3EBDD;--tile:linear-gradient(100deg,#4B3A1E,#2A2018);--tilemute:#E0CDA6;--hero:#12100E;--herocap:#CBBDA6;--navbg:#171311;--disp:"Bodoni MT","Didot",Georgia,serif;--st:100%;--bar:#A52A30',
+  css: '--bg:#12100E;--card:#1C1816;--line:#3A3028;--ink:#F3EBDD;--mute:#B3A48F;--hot:#C79A4B;--onhot:#1A1208;--rust:#B8353B;--field:#0C0A09;--track:#43372B;--knob:#F3EBDD;--hero:#12100E;--herocap:#CBBDA6;--navbg:#171311;--disp:"Bodoni MT","Didot",Georgia,serif;--st:100%;--bar:#A52A30',
   cssc: '--cf:"Bodoni MT","Didot",Georgia,serif;--cs:100%;--ci:#F3E3C2;--cl:.05em;--csh:0 2px 0 #3A0E11,0 8px 28px #000A',
   texts: {
     n_bhil: ['Hileler', 'Cheats', 'Cheats'],

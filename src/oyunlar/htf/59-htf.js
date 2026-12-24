@@ -25,7 +25,7 @@ paket({
     { opacity: 0, transform: 'translateY(34px) scale(.9)', filter: 'blur(8px)' },
     { opacity: 1, transform: 'none', filter: 'blur(0)' },
   ],
-  css: '--bg:#0A1A20;--card:#112830;--card2:#17343E;--hover:#1F434F;--line:#244752;--ink:#F4EEDF;--mute:#9DB8B7;--hot:#FF7A55;--hot2:#FF9672;--onhot:#2A0E06;--rust:#E5483B;--field:#071317;--track:#2C505B;--knob:#F4EEDF;--tile:linear-gradient(100deg,#5E3426,#14303A);--tilemute:#F0CDB8;--hero:#0A1A20;--herocap:#B7D0CD;--navbg:#0D2128;--disp:Candara,"Segoe UI",sans-serif;--st:100%;--bar:#E8503A',
+  css: '--bg:#0A1A20;--card:#112830;--line:#244752;--ink:#F4EEDF;--mute:#9DB8B7;--hot:#FF7A55;--onhot:#2A0E06;--rust:#E5483B;--field:#071317;--track:#2C505B;--knob:#F4EEDF;--hero:#0A1A20;--herocap:#B7D0CD;--navbg:#0D2128;--disp:Candara,"Segoe UI",sans-serif;--st:100%;--bar:#E8503A',
   cssc: '--cf:Candara,"Segoe UI",sans-serif;--cs:100%;--ci:#FFF3DC;--cl:.04em;--csh:0 2px 0 #08323C,0 8px 30px #02161CCC',
   texts: {
     n_fsea: ['Balık', 'Fishing', 'Vissen'],

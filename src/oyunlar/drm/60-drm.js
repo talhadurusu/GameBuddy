@@ -22,10 +22,10 @@ paket({
     { opacity: 0, transform: 'translateY(14px)', filter: 'blur(14px)' },
     { opacity: 1, transform: 'none', filter: 'blur(0)' },
   ],
-  css: `--bg:#070C0C;--card:#0F1716;--card2:#16211F;--hover:#1F2E2A;--line:#24352F;--ink:#DCE3DA;--mute:#93A59C;--hot:#D9C25A;--hot2:#EBD780;--onhot:#17140A;--rust:#C0663F;--field:#050909;--track:#2C3D37;--knob:#DCE3DA;--tile:linear-gradient(100deg,#4A3420,#132420);--tilemute:#D2C3A0;--hero:#070C0C;--herocap:#B4C4BA;--navbg:#0A1211;--disp:${DRM_FONT};--st:100%;--bar:#C0663F`,
+  css: `--bg:#070C0C;--card:#0F1716;--line:#24352F;--ink:#DCE3DA;--mute:#93A59C;--hot:#D9C25A;--onhot:#17140A;--rust:#C0663F;--field:#050909;--track:#2C3D37;--knob:#DCE3DA;--hero:#070C0C;--herocap:#B4C4BA;--navbg:#0A1211;--disp:${DRM_FONT};--st:100%;--bar:#C0663F`,
   cssc: `--cf:${DRM_FONT};--cs:100%;--ci:#E8E4C4;--cl:.16em;--csh:0 0 28px #000,0 2px 14px #000C`,
   // yedi esya turu telefonda alt satira gecer
-  more: ':root[data-g=drm] h2,:root[data-g=drm] .pk .v{letter-spacing:.04em}:root[data-g=drm] #s-dinv .seg{flex-wrap:wrap;gap:3px}:root[data-g=drm] #s-dinv .seg button{flex:1 0 auto}:root[data-g=drm] #s-dinv .seg i{display:none}:root[data-g=drm] #s-dinv .seg button.on{background:var(--hot);color:var(--onhot)}',
+  more: ':root[data-g=drm] h2,:root[data-g=drm] .pk .v{letter-spacing:.04em}',
   texts: {
     n_dsur: ['Hayatta kal', 'Survival', 'Overleven'],
     n_dsea: ['Tekne', 'Boat', 'Boot'],

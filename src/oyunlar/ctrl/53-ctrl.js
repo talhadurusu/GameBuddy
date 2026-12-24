@@ -14,7 +14,7 @@ paket({
   introMs: 6000,
   titleMs: 4250,
   scene: ctrlScene,
-  css: '--bg:#100E10;--card:#1B181B;--card2:#282327;--hover:#352E33;--line:#3A3338;--ink:#F7F3F3;--mute:#B5A9AC;--hot:#DC2A34;--hot2:#EE434C;--onhot:#FFFFFF;--rust:#DC2A34;--field:#0A090A;--track:#40373C;--knob:#F5EEEE;--tile:linear-gradient(100deg,#5E161C,#251F23);--tilemute:#F0BDBD;--hero:#100E10;--herocap:#D9C9CA;--navbg:#161316;--disp:"Helvetica Neue","Arial Nova",Arial,sans-serif;--st:100%;--bar:#DC2A34',
+  css: '--bg:#100E10;--card:#1B181B;--line:#3A3338;--ink:#F7F3F3;--mute:#B5A9AC;--hot:#DC2A34;--onhot:#FFFFFF;--rust:#DC2A34;--field:#0A090A;--track:#40373C;--knob:#F5EEEE;--hero:#100E10;--herocap:#D9C9CA;--navbg:#161316;--disp:"Helvetica Neue","Arial Nova",Arial,sans-serif;--st:100%;--bar:#DC2A34',
   cssc: '--cf:"Arial Black","Helvetica Neue",Arial,sans-serif;--cs:100%;--ci:#FFFFFF;--cl:.02em;--csh:0 2px 24px #0009',
   texts: {
     n_yrun: ['Hileler', 'Cheats', 'Cheats'],
