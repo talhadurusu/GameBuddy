@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>How to Fish Trainer</Ad>
+    <Dosya>HowToFishTrainer</Dosya>
+    <Klasor>How to Fish</Klasor>
+    <Dll>cagir.dll</Dll>
+  </PropertyGroup>
+</Project>

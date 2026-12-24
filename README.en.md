@@ -1,4 +1,4 @@
-![GameBuddy: the all-in-one trainer for 19 games](docs/gorsel/en/afis.webp)
+![GameBuddy: the all-in-one trainer for 20 games](docs/gorsel/en/afis.webp)
 
 # GameBuddy
 
@@ -49,6 +49,7 @@ GameBuddy is a Windows app that lets you use cheats in single-player games. Unli
   <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
   <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
+  <img src="docs/gorsel/oyun-htf.webp" width="132" alt="How to Fish">
 </p>
 
 The games are not included; the game you want to play must be installed on your PC.

@@ -295,6 +295,22 @@
       "tog": {"bgod": true, "bteam": false, "bsta": true, "bamm": false, "bdur": false, "bpol": true, "bdmg": false}
     }
   },
+  "htf": {
+    "ad": "How to Fish",
+    "op": "fcash feuro fbait fheal frare fspeed fboat",
+    "durum": {
+      "hp": 72,
+      "max": 100,
+      "food": 64,
+      "cash": 1250,
+      "euro": 40,
+      "rare": 0,
+      "speed": 100,
+      "boat": 100,
+      "bait": 2,
+      "tog": {"fgod": true, "ffood": false, "fbite": false, "fkeep": true, "fshiny": false, "famm": false, "fone": false}
+    }
+  },
   "sd": {
     "ad": "SurrounDead",
     "op": "sdxp sdlvl sdlvmax sdskp sdpas sdheal sdcur sdmon sditem sdkit sdrepair sdveh sdflip sdhour sdwea sdspeed sdgame sdjump sdsave sdgo sdtp sdkillz sdup sdmags sdskills sdair sdmoon sdday",

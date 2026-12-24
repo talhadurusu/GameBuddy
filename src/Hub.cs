@@ -26,6 +26,7 @@ public sealed class Hub {
     ("repo",()=>new Repo()),
     ("sch1",()=>new Sch1()),
     ("tbg",()=>new Tbg()),
+    ("htf",()=>new Htf()),
     ("sd",()=>new Sd()),
   ];
 

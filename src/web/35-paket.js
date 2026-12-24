@@ -21,7 +21,7 @@ Object.assign(T, {
   ],
 });
 /* d: id, css, cssc(gecis yazisi), texts, icons, hero{big:[alan,metin],bar:[hp,max,metin],stats:[[alan,metin,ek]],btn}, nav:[[ad,[parcalar]]]
-   parca: {tiles:[[op,tus]]} | {add:op,def,max,chips,key} | {acts:baslik,btns:[[op,a,metin,vurgu]],key,full,arm} | {speed:op,vals,title} | {items:op,kinds,max,def,note} ; hk: op listesi (toggle / 'add:op' / 'act:op') */
+   parca: {tiles:[[op,tus]]} | {add:op,def,max,chips,key} | {acts:baslik,btns:[[op,a,metin,vurgu]],key,full,arm} | {speed:op,vals,title,f,names,desc} | {items:op,kinds,max,def,note} ; hk: op listesi (toggle / 'add:op' / 'act:op') */
 function paket(d) {
   for (const k in d.texts) if (T[k] && T[k].join() !== d.texts[k].join()) console.error('cift ad', d.id, k);
   Object.assign(T, d.texts);
@@ -134,7 +134,7 @@ function paket(d) {
           fire['act:' + op] = () => b.click();
         });
       } else if (p.speed) {
-        const c = card(true, p.title || 'p_spd', null, p.key),
+        const c = card(true, p.title || 'p_spd', p.desc, p.key),
           g = document.createElement('div');
         g.className = 'seg';
         c.append(g);
@@ -142,7 +142,7 @@ function paket(d) {
         tx.push(() => {
           mkseg(
             g,
-            p.vals.map(v => [v, (v / 100).toLocaleString(LOC[li]) + 'x']),
+            p.vals.map((v, j) => [v, p.names ? t(p.names[j]) : (v / 100).toLocaleString(LOC[li]) + 'x']),
             async v => {
               hold[p.speed] = Date.now() + 4000;
               const old = g.querySelector('.on')?.dataset.v;

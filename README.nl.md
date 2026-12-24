@@ -1,4 +1,4 @@
-![GameBuddy: de alles-in-één-trainer voor 19 spellen](docs/gorsel/nl/afis.webp)
+![GameBuddy: de alles-in-één-trainer voor 20 spellen](docs/gorsel/nl/afis.webp)
 
 # GameBuddy
 
@@ -49,6 +49,7 @@ GameBuddy is een Windows-programma waarmee je cheats gebruikt in singleplayerspe
   <img src="docs/gorsel/oyun-niv.webp" width="132" alt="Nivalis Nights">
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
   <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
+  <img src="docs/gorsel/oyun-htf.webp" width="132" alt="How to Fish">
 </p>
 
 De spellen zitten er niet bij; het spel dat je wilt spelen moet op je pc staan.
