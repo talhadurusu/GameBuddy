@@ -1,0 +1,132 @@
+mat|dm_k_mat|Alcohol|IDA_Alcohol|99
+mat|dm_k_mat|Armored Plate|IDA_ArmoredPlate|99
+mat|dm_k_mat|Battery|IDA_Battery|99
+mat|dm_k_mat|Bolt|IDA_Bolt|99
+mat|dm_k_mat|Bone Plate|IDA_BonePlate|99
+mat|dm_k_mat|Cable|IDA_Cable|99
+mat|dm_k_mat|Carburetor|IDA_Carburetor|99
+mat|dm_k_mat|Chameleon Scales|IDA_ChameleonScales|99
+mat|dm_k_mat|Chitin Lamellar|IDA_ChitinLamellar|99
+mat|dm_k_mat|Clay|IDA_Clay|99
+mat|dm_k_mat|Cloth|IDA_Cloth|99
+mat|dm_k_mat|Coil Spring|IDA_CoilSpring|99
+mat|dm_k_mat|Coral Fiber|IDA_CoralFiber|99
+mat|dm_k_mat|Coral Tail|IDA_CoralTail|99
+mat|dm_k_mat|Duralumin Panels|IDA_DuraluminPanels|99
+mat|dm_k_mat|Ebonite Coating|IDA_EboniteCoating|99
+mat|dm_k_mat|Fan Impeller|IDA_FanImpeller|99
+mat|dm_k_mat|Gear|IDA_Gear|99
+mat|dm_k_mat|Ghoul Tentacle|IDA_Ghoul_Tentacle|99
+mat|dm_k_mat|Gunpowder|IDA_Gunpowder|99
+mat|dm_k_mat|Jaws|IDA_Jaws|99
+mat|dm_k_mat|Lead Sheet|IDA_Lead_Sheet|99
+mat|dm_k_mat|Leather|IDA_Leather|99
+mat|dm_k_mat|Lily|IDA_Lily|99
+mat|dm_k_mat|Machine Oil|IDA_MachineOil|99
+mat|dm_k_mat|Membrane|IDA_Membrane|99
+mat|dm_k_mat|Metal Scrap|IDA_MetalScrap|99
+mat|dm_k_mat|Metal Scrap II|IDA_MetalScrapType2|99
+mat|dm_k_mat|Metal Scrap III|IDA_MetalScrapType3|99
+mat|dm_k_mat|Microchip|IDA_Microchip|99
+mat|dm_k_mat|Motor Carburetor|IDA_MotoCarburetor|99
+mat|dm_k_mat|Murkwater Powder|IDA_MurkwaterPowder|99
+mat|dm_k_mat|Paraffin Wax|IDA_ParaffinWax|99
+mat|dm_k_mat|Propeller Shaft|IDA_PropellerShaft|99
+mat|dm_k_mat|Relay Tubes|IDA_RelayTubes|99
+mat|dm_k_mat|Resonin|IDA_Resonin|99
+mat|dm_k_mat|Rope|IDA_Rope|99
+mat|dm_k_mat|Rubber|IDA_Rubber|99
+mat|dm_k_mat|Sturdy Horn|IDA_SturdyHorn|99
+mat|dm_k_mat|Tentacle|IDA_Tentacle|99
+mat|dm_k_mat|Wire|IDA_Wire|99
+mat|dm_k_mat|Wood|IDA_Wood|99
+med|dm_k_med|Aid Kit|IDA_Aid_Kit|20
+med|dm_k_med|Crude Lockpick|IDA_Lockpick_Crude|20
+med|dm_k_med|Gas Cylinder|IDA_GasCylinder|20
+med|dm_k_med|Isolat|IDA_Isolat|20
+med|dm_k_med|Master Lockpick|IDA_Lockpick_Master|20
+med|dm_k_med|Oxygen Cylinder|IDA_OxygenCylinder|20
+med|dm_k_med|Standard Lockpick|IDA_Lockpick_Standard|20
+bait|dm_k_bait|Earthworm|IDA_Earthworm|50
+bait|dm_k_bait|Electric Tentacle|IDA_Electric_Tentacle|50
+bait|dm_k_bait|Electrofluidizer|IDA_Electrofluidizer|50
+bait|dm_k_bait|Fish Guts|IDA_Fish_Guts|50
+bait|dm_k_bait|Glowbug Lure|IDA_GlowbugLure|50
+bait|dm_k_bait|Glowing Tail|IDA_Glowing_Tail|50
+bait|dm_k_bait|Greasechar Bite|IDA_Greasechar_Bite|50
+bait|dm_k_bait|Leeches|IDA_Leeches|50
+bait|dm_k_bait|Stink Eye|IDA_Stink_Eye|50
+part|dm_k_part|Fish Flesh I|IDA_FishFleshType1|99
+part|dm_k_part|Fish Flesh II|IDA_FishFleshType2|99
+part|dm_k_part|Fish Flesh III|IDA_FishFleshType3|99
+part|dm_k_part|Guts I|IDA_GutsType1|99
+part|dm_k_part|Guts II|IDA_GutsType2|99
+part|dm_k_part|Guts III|IDA_GutsType3|99
+ammo|dm_k_ammo|Harpoon Projectile|IDA_HarpoonProjectile|99
+gear|dm_k_gear|Advanced Hook Reel|IDA_HookReel_Adv|1
+gear|dm_k_gear|Advanced Hook Reel III|IDA_HookReel_Adv_T3|1
+gear|dm_k_gear|Advanced Line|IDA_LineAdvanced|1
+gear|dm_k_gear|Advanced Reel|IDA_ReelAdvanced|1
+gear|dm_k_gear|Advanced Rod|IDA_RodAdvanced|1
+gear|dm_k_gear|Advanced Sickle Blade|IDA_SickleBlade_Adv|1
+gear|dm_k_gear|Advanced Sickle Blade III|IDA_SickleBlade_Adv_T3|1
+gear|dm_k_gear|Basic Hook Reel|IDA_HookReel_Base|1
+gear|dm_k_gear|Basic Line|IDA_LineBase|1
+gear|dm_k_gear|Basic Reel|IDA_ReelBase|1
+gear|dm_k_gear|Basic Rod|IDA_RodBase|1
+gear|dm_k_gear|Basic Sickle Blade|IDA_SickleBlade_Base|1
+gear|dm_k_gear|Coral Line|IDA_LineCoral|1
+gear|dm_k_gear|Coral Reel|IDA_ReelCoral|1
+gear|dm_k_gear|Coral Rod|IDA_RodCoral|1
+fish|dm_k_fish|Bellybulge|IDA_Bellybulge|10
+fish|dm_k_fish|Bloodgill|IDA_Bloodgill|10
+fish|dm_k_fish|Bonescar|IDA_Bonescar|10
+fish|dm_k_fish|Bristler|IDA_Bristler|10
+fish|dm_k_fish|Bully|IDA_Bully|10
+fish|dm_k_fish|Crackback|IDA_Crackback|10
+fish|dm_k_fish|Cryptmaw|IDA_Cryptmaw|10
+fish|dm_k_fish|Frostwitch|IDA_Frostwitch|10
+fish|dm_k_fish|Gleamer|IDA_Gleamer|10
+fish|dm_k_fish|Glowbug|IDA_Glowbug|10
+fish|dm_k_fish|Gravedigger|IDA_Gravedigger|10
+fish|dm_k_fish|Greasechar|IDA_Greasechar|10
+fish|dm_k_fish|Harpooner|IDA_Harpooner|10
+fish|dm_k_fish|Harpy|IDA_Harpy|10
+fish|dm_k_fish|Hornhead|IDA_Hornhead|10
+fish|dm_k_fish|Necrosoft|IDA_Necrosoft|10
+fish|dm_k_fish|Peaceful Fish E|IDA_PeacefulFish_E|10
+fish|dm_k_fish|Peaceful Fish F|IDA_PeacefulFish_F|10
+fish|dm_k_fish|Peaceful Fish G|IDA_PeacefulFish_G|10
+fish|dm_k_fish|Peaceful Fish H|IDA_PeacefulFish_H|10
+fish|dm_k_fish|Peaceful Fish I|IDA_PeacefulFish_I|10
+fish|dm_k_fish|Peaceful Fish J|IDA_PeacefulFish_J|10
+fish|dm_k_fish|Peaceful Fish K|IDA_PeacefulFish_K|10
+fish|dm_k_fish|Peaceful Fish L|IDA_PeacefulFish_L|10
+fish|dm_k_fish|Peaceful Fish M|IDA_PeacefulFish_M|10
+fish|dm_k_fish|Peaceful Fish N|IDA_PeacefulFish_N|10
+fish|dm_k_fish|Peaceful Fish O|IDA_PeacefulFish_O|10
+fish|dm_k_fish|Plasmling|IDA_Plasmling|10
+fish|dm_k_fish|Predatory Fish E|IDA_PredatoryFish_E|10
+fish|dm_k_fish|Predatory Fish F|IDA_PredatoryFish_F|10
+fish|dm_k_fish|Predatory Fish G|IDA_PredatoryFish_G|10
+fish|dm_k_fish|Predatory Fish H|IDA_PredatoryFish_H|10
+fish|dm_k_fish|Predatory Fish I|IDA_PredatoryFish_I|10
+fish|dm_k_fish|Predatory Fish J|IDA_PredatoryFish_J|10
+fish|dm_k_fish|Predatory Fish K|IDA_PredatoryFish_K|10
+fish|dm_k_fish|Predatory Fish L|IDA_PredatoryFish_L|10
+fish|dm_k_fish|Predatory Fish M|IDA_PredatoryFish_M|10
+fish|dm_k_fish|Predatory Fish N|IDA_PredatoryFish_N|10
+fish|dm_k_fish|Predatory Fish O|IDA_PredatoryFish_O|10
+fish|dm_k_fish|Rammfish|IDA_Rammfish|10
+fish|dm_k_fish|Rivetback|IDA_Rivetback|10
+fish|dm_k_fish|Sawfin|IDA_Sawfin|10
+fish|dm_k_fish|Shardback|IDA_Shardback|10
+fish|dm_k_fish|Sharpfin|IDA_Sharpfin|10
+fish|dm_k_fish|Shovelnose|IDA_Shovelnose|10
+fish|dm_k_fish|Snapper|IDA_Snapper|10
+fish|dm_k_fish|Softgrazer|IDA_Softgrazer|10
+fish|dm_k_fish|Stonegnawer|IDA_Stonegnawer|10
+fish|dm_k_fish|Stormfin|IDA_Stormfin|10
+fish|dm_k_fish|Swallower|IDA_Swallower|10
+fish|dm_k_fish|Tileback|IDA_Tileback|10
+fish|dm_k_fish|Toadling|IDA_Toadling|10

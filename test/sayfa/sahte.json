@@ -352,5 +352,47 @@
       },
       "day": 100
     }
+  },
+  "drm": {
+    "ad": "DREADMOOR",
+    "op": "drmoney drheal drrepair drrefuel drmat drimp drspeed drboat drjump drgame drsave drgo",
+    "esya": "drm_esya.txt",
+    "durum": {
+      "hp": 76,
+      "max": 100,
+      "sta": 84,
+      "oxy": -1,
+      "rad": 12,
+      "fuel": 58,
+      "hull": 71,
+      "money": 1240,
+      "mode": 0,
+      "speed": 100,
+      "boat": 100,
+      "jump": 100,
+      "game": 100,
+      "pos": true,
+      "tog": {"drgod": true, "drsta": false, "droxy": false, "drrad": false, "drhull": false, "drfuel": false, "drten": false}
+    }
+  },
+  "qz": {
+    "ad": "Quarantine Zone: The Last Check",
+    "op": "qmoney qsyr qrp qfill qpow qrep qheal qspeed qgame",
+    "durum": {
+      "hp": 74,
+      "max": 100,
+      "money": 12450,
+      "syr": 6,
+      "rp": 85,
+      "speed": 100,
+      "game": 100,
+      "state": 1,
+      "who": 3,
+      "wsym": 3,
+      "wmark": 1,
+      "inf": 2,
+      "low": 1,
+      "tog": {"qgod": true, "qres": false, "qmark": false, "qauto": false, "qamm": false, "qbase": false, "qturn": false, "qshock": false, "qlas": false}
+    }
   }
 }

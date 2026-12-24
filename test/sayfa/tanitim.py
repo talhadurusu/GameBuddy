@@ -10,9 +10,9 @@ from tarayici import Tarayici
 
 HEDEF = BURASI.parents[1] / "docs" / "gorsel"
 DILLER = {  # afişteki yazılar
-    "tr": ("Oyunların için<br>hepsi bir arada trainer", "20 oyun", "Telefondan kontrol"),
-    "en": ("The all-in-one trainer<br>for your games", "20 games", "Phone control"),
-    "nl": ("De alles-in-één-trainer<br>voor je spellen", "20 spellen", "Bediening via telefoon"),
+    "tr": ("Oyunların için<br>hepsi bir arada trainer", "22 oyun", "Telefondan kontrol"),
+    "en": ("The all-in-one trainer<br>for your games", "22 games", "Phone control"),
+    "nl": ("De alles-in-één-trainer<br>voor je spellen", "22 spellen", "Bediening via telefoon"),
 }
 HAZIR = "new Promise(r => { (function f() { typeof bootOn !== 'undefined' && !bootOn && CARDS.length ? r(1) : setTimeout(f, 100) })(); })"
 HEPSI_YUKLU = "for (const k in OYUN) delete OYUN[k].yok; push(); document.activeElement.blur(); 1"

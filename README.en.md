@@ -1,4 +1,4 @@
-![GameBuddy: the all-in-one trainer for 20 games](docs/gorsel/en/afis.webp)
+![GameBuddy: the all-in-one trainer for 22 games](docs/gorsel/en/afis.webp)
 
 # GameBuddy
 
@@ -41,6 +41,7 @@ GameBuddy is a Windows app that lets you use cheats in single-player games. Unli
   <img src="docs/gorsel/oyun-repo.webp" width="132" alt="R.E.P.O.">
   <img src="docs/gorsel/oyun-ind.webp" width="132" alt="INDUSTRIA 2 (Playtest)">
   <img src="docs/gorsel/oyun-sd.webp" width="132" alt="SurrounDead">
+  <img src="docs/gorsel/oyun-drm.webp" width="132" alt="DREADMOOR">
 </p>
 
 **Simulation**
@@ -50,6 +51,7 @@ GameBuddy is a Windows app that lets you use cheats in single-player games. Unli
   <img src="docs/gorsel/oyun-sch1.webp" width="132" alt="Schedule I">
   <img src="docs/gorsel/oyun-tbg.webp" width="132" alt="The Boss Gangster">
   <img src="docs/gorsel/oyun-htf.webp" width="132" alt="How to Fish">
+  <img src="docs/gorsel/oyun-qz.webp" width="132" alt="Quarantine Zone: The Last Check">
 </p>
 
 The games are not included; the game you want to play must be installed on your PC.

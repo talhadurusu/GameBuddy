@@ -28,6 +28,8 @@ public sealed class Hub {
     ("tbg",()=>new Tbg()),
     ("htf",()=>new Htf()),
     ("sd",()=>new Sd()),
+    ("drm",()=>new Drm()),
+    ("qz",()=>new Qz()),
   ];
 
     /// Tek oyunluk surumde o oyunun kimligi (GameBuddy.csproj yazar), yoksa null

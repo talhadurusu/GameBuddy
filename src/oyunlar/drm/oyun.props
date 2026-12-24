@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>DREADMOOR Trainer</Ad>
+    <Dosya>DreadmoorTrainer</Dosya>
+    <Klasor>DREADMOOR</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

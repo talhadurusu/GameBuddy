@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <Ad>Quarantine Zone Trainer</Ad>
+    <Dosya>QuarantineZoneTrainer</Dosya>
+    <Klasor>Quarantine Zone</Klasor>
+    <Dll>ue.dll</Dll>
+  </PropertyGroup>
+</Project>

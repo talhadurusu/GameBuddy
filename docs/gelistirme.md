@@ -26,6 +26,8 @@ Kodla ilgilenenler için. Programı kullanmak için [README](../README.md) yeter
 | The Boss Gangster | `tbg` | Unity | Gerçek oyunda denenmedi |
 | How to Fish | `htf` | Unity | Gerçek oyunda denenmedi |
 | SurrounDead | `sd` | Unreal | Gerçek kayıtta denenmedi |
+| DREADMOOR | `drm` | Unreal | Gerçek oyunda denenmedi |
+| Quarantine Zone: The Last Check | `qz` | Unreal | Gerçek oyunda denenmedi |
 
 ## Klasörler
 
